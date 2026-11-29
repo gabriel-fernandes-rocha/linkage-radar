@@ -1,33 +1,33 @@
 {
- "data": "2026-11-28",
+ "data": "2026-11-29",
  "status": "atencao",
  "checks": [
   {
    "status": "atencao",
    "nome": "LinkedIn logado",
-   "detalhe": "sem varredura com sucesso há 9 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
+   "detalhe": "sem varredura com sucesso há 10 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
   }
  ],
  "fontes": {
   "jobs/adzuna": 0,
   "jobs/remoteok": 100,
-  "jobs/remotive": 255,
+  "jobs/remotive": 240,
   "jobs/greenhouse": 1392,
   "jobs/lever": 305,
   "jobs/ashby": 58,
   "jobs/hn_who_is_hiring": 1,
   "jobs/serpapi_google_jobs": 0,
   "jobs/gupy": 176,
-  "jobs/himalayas": 103,
-  "jobs/jobicy": 135,
+  "jobs/himalayas": 104,
+  "jobs/jobicy": 133,
   "jobs/workable": 280,
-  "jobs/weworkremotely": 485,
-  "jobs/social_posts": 2,
-  "jobs/linkedin_guest": 38,
+  "jobs/weworkremotely": 518,
+  "jobs/social_posts": 8,
+  "jobs/linkedin_guest": 28,
   "papers/arxiv": 7,
   "papers/openalex": 175,
   "linkedin/posts": 10,
-  "network/perfis": 6
+  "network/perfis": 10
  },
  "falhas": [
   "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)"

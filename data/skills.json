@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28",
+ "atualizado_em": "2026-11-29",
  "geral": {
   "vagas_analisadas": 250,
   "ranking": [
@@ -180,19 +180,19 @@
     "voce": "parcial"
    },
    {
-    "nome": "Deterministic Matching",
-    "vagas": 7,
-    "pct": 3,
-    "obrigatorio": 7,
-    "desejavel": 0,
-    "voce": "tem"
-   },
-   {
     "nome": "Probabilistic Matching",
     "vagas": 7,
     "pct": 3,
     "obrigatorio": 6,
     "desejavel": 1,
+    "voce": "tem"
+   },
+   {
+    "nome": "Deterministic Matching",
+    "vagas": 7,
+    "pct": 3,
+    "obrigatorio": 7,
+    "desejavel": 0,
     "voce": "tem"
    },
    {
@@ -252,20 +252,20 @@
     "voce": "nao"
    },
    {
-    "nome": "NumPy",
-    "vagas": 6,
-    "pct": 2,
-    "obrigatorio": 6,
-    "desejavel": 0,
-    "voce": "parcial"
-   },
-   {
     "nome": "Kubernetes",
     "vagas": 6,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 3,
     "voce": "nao"
+   },
+   {
+    "nome": "NumPy",
+    "vagas": 6,
+    "pct": 2,
+    "obrigatorio": 6,
+    "desejavel": 0,
+    "voce": "parcial"
    },
    {
     "nome": "Machine Learning",
@@ -340,20 +340,20 @@
     "voce": "nao"
    },
    {
-    "nome": "matching",
-    "vagas": 4,
-    "pct": 2,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "tem"
-   },
-   {
     "nome": "Informatica",
     "vagas": 4,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 1,
     "voce": "parcial"
+   },
+   {
+    "nome": "matching",
+    "vagas": 4,
+    "pct": 2,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "tem"
    },
    {
     "nome": "scikit-learn",
@@ -436,19 +436,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Power BI",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "Tableau",
     "vagas": 3,
     "pct": 1,
     "obrigatorio": 1,
     "desejavel": 2,
+    "voce": "nao"
+   },
+   {
+    "nome": "Power BI",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 2,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -524,20 +524,20 @@
     "voce": "nao"
    },
    {
-    "nome": "JSON",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 1,
-    "voce": "parcial"
-   },
-   {
     "nome": "Azure Data Factory",
     "vagas": 3,
     "pct": 1,
     "obrigatorio": 1,
     "desejavel": 2,
     "voce": "nao"
+   },
+   {
+    "nome": "JSON",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 2,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "pandas",
@@ -604,6 +604,14 @@
     "voce": "parcial"
    },
    {
+    "nome": "IBM MDM",
+    "vagas": 2,
+    "pct": 1,
+    "obrigatorio": 1,
+    "desejavel": 1,
+    "voce": "nao"
+   },
+   {
     "nome": "Delta Lake",
     "vagas": 2,
     "pct": 1,
@@ -612,7 +620,15 @@
     "voce": "parcial"
    },
    {
-    "nome": "IBM MDM",
+    "nome": "Identity Graph",
+    "vagas": 2,
+    "pct": 1,
+    "obrigatorio": 1,
+    "desejavel": 1,
+    "voce": "parcial"
+   },
+   {
+    "nome": "CCPA",
     "vagas": 2,
     "pct": 1,
     "obrigatorio": 1,
@@ -626,22 +642,6 @@
     "obrigatorio": 1,
     "desejavel": 1,
     "voce": "nao"
-   },
-   {
-    "nome": "CCPA",
-    "vagas": 2,
-    "pct": 1,
-    "obrigatorio": 1,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
-    "nome": "Identity Graph",
-    "vagas": 2,
-    "pct": 1,
-    "obrigatorio": 1,
-    "desejavel": 1,
-    "voce": "parcial"
    }
   ],
   "familias": [
@@ -767,8 +767,8 @@
     "vagas": 5,
     "pct": 2,
     "exemplos": [
-     "Power BI",
      "Tableau",
+     "Power BI",
      "Looker"
     ],
     "voce": "nao"
@@ -987,19 +987,19 @@
     "voce": "parcial"
    },
    {
-    "nome": "Deterministic Matching",
-    "vagas": 7,
-    "pct": 3,
-    "obrigatorio": 7,
-    "desejavel": 0,
-    "voce": "tem"
-   },
-   {
     "nome": "Probabilistic Matching",
     "vagas": 7,
     "pct": 3,
     "obrigatorio": 6,
     "desejavel": 1,
+    "voce": "tem"
+   },
+   {
+    "nome": "Deterministic Matching",
+    "vagas": 7,
+    "pct": 3,
+    "obrigatorio": 7,
+    "desejavel": 0,
     "voce": "tem"
    },
    {
@@ -1059,20 +1059,20 @@
     "voce": "nao"
    },
    {
-    "nome": "NumPy",
-    "vagas": 6,
-    "pct": 2,
-    "obrigatorio": 6,
-    "desejavel": 0,
-    "voce": "parcial"
-   },
-   {
     "nome": "Kubernetes",
     "vagas": 6,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 3,
     "voce": "nao"
+   },
+   {
+    "nome": "NumPy",
+    "vagas": 6,
+    "pct": 2,
+    "obrigatorio": 6,
+    "desejavel": 0,
+    "voce": "parcial"
    },
    {
     "nome": "Machine Learning",
@@ -1147,20 +1147,20 @@
     "voce": "nao"
    },
    {
-    "nome": "matching",
-    "vagas": 4,
-    "pct": 2,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "tem"
-   },
-   {
     "nome": "Informatica",
     "vagas": 4,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 1,
     "voce": "parcial"
+   },
+   {
+    "nome": "matching",
+    "vagas": 4,
+    "pct": 2,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "tem"
    },
    {
     "nome": "scikit-learn",
@@ -1243,19 +1243,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Power BI",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "Tableau",
     "vagas": 3,
     "pct": 1,
     "obrigatorio": 1,
     "desejavel": 2,
+    "voce": "nao"
+   },
+   {
+    "nome": "Power BI",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 2,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -1331,20 +1331,20 @@
     "voce": "nao"
    },
    {
-    "nome": "JSON",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 1,
-    "voce": "parcial"
-   },
-   {
     "nome": "Azure Data Factory",
     "vagas": 3,
     "pct": 1,
     "obrigatorio": 1,
     "desejavel": 2,
     "voce": "nao"
+   },
+   {
+    "nome": "JSON",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 2,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "pandas",
@@ -1411,6 +1411,14 @@
     "voce": "parcial"
    },
    {
+    "nome": "IBM MDM",
+    "vagas": 2,
+    "pct": 1,
+    "obrigatorio": 1,
+    "desejavel": 1,
+    "voce": "nao"
+   },
+   {
     "nome": "Delta Lake",
     "vagas": 2,
     "pct": 1,
@@ -1419,7 +1427,15 @@
     "voce": "parcial"
    },
    {
-    "nome": "IBM MDM",
+    "nome": "Identity Graph",
+    "vagas": 2,
+    "pct": 1,
+    "obrigatorio": 1,
+    "desejavel": 1,
+    "voce": "parcial"
+   },
+   {
+    "nome": "CCPA",
     "vagas": 2,
     "pct": 1,
     "obrigatorio": 1,
@@ -1433,22 +1449,6 @@
     "obrigatorio": 1,
     "desejavel": 1,
     "voce": "nao"
-   },
-   {
-    "nome": "CCPA",
-    "vagas": 2,
-    "pct": 1,
-    "obrigatorio": 1,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
-    "nome": "Identity Graph",
-    "vagas": 2,
-    "pct": 1,
-    "obrigatorio": 1,
-    "desejavel": 1,
-    "voce": "parcial"
    }
   ],
   "familias": [
@@ -1574,8 +1574,8 @@
     "vagas": 5,
     "pct": 2,
     "exemplos": [
-     "Power BI",
      "Tableau",
+     "Power BI",
      "Looker"
     ],
     "voce": "nao"
@@ -2058,14 +2058,6 @@
     "voce": "nao"
    },
    {
-    "nome": "Dataproc",
-    "vagas": 7,
-    "pct": 3,
-    "obrigatorio": 7,
-    "desejavel": 0,
-    "voce": "parcial"
-   },
-   {
     "nome": "Dataflow",
     "vagas": 7,
     "pct": 3,
@@ -2080,6 +2072,14 @@
     "obrigatorio": 7,
     "desejavel": 0,
     "voce": "pendente"
+   },
+   {
+    "nome": "Dataproc",
+    "vagas": 7,
+    "pct": 3,
+    "obrigatorio": 7,
+    "desejavel": 0,
+    "voce": "parcial"
    },
    {
     "nome": "Unity Catalog",
@@ -2138,20 +2138,20 @@
     "voce": "parcial"
    },
    {
-    "nome": "Claude",
-    "vagas": 6,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 4,
-    "voce": "parcial"
-   },
-   {
     "nome": "Amazon Redshift",
     "vagas": 6,
     "pct": 2,
     "obrigatorio": 4,
     "desejavel": 2,
     "voce": "pendente"
+   },
+   {
+    "nome": "Claude",
+    "vagas": 6,
+    "pct": 2,
+    "obrigatorio": 2,
+    "desejavel": 4,
+    "voce": "parcial"
    },
    {
     "nome": "Microsoft Fabric",
@@ -2170,12 +2170,12 @@
     "voce": "parcial"
    },
    {
-    "nome": "Vertex AI",
+    "nome": "NoSQL",
     "vagas": 6,
     "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 3,
-    "voce": "nao"
+    "obrigatorio": 2,
+    "desejavel": 4,
+    "voce": "tem"
    },
    {
     "nome": "Dataform",
@@ -2186,12 +2186,12 @@
     "voce": "pendente"
    },
    {
-    "nome": "NoSQL",
+    "nome": "Vertex AI",
     "vagas": 6,
     "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 4,
-    "voce": "tem"
+    "obrigatorio": 3,
+    "desejavel": 3,
+    "voce": "nao"
    },
    {
     "nome": "NLP",

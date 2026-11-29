@@ -1,92 +1,86 @@
 {
- "data": "2026-11-22",
- "perfis_analisados": 91,
- "diagnostico": "Gabriel tem um posicionamento de nicho muito raro e valioso: experiência real em produção com entity resolution e record linkage em escala de bilhões de registros, em um projeto de infraestrutura nacional de saúde pública, algo que poucos candidatos júnior/pleno conseguem comprovar. O stack técnico central (Spark, Python, SQL, Elasticsearch, Splink, matching probabilístico e determinístico) está alinhado com os requisitos mais pedidos pelo mercado. Faltam, porém, evidências quantificadas de impacto (volumes, taxas de match, redução de tempo de processamento), exposição a cloud (AWS/Azure/GCP) e a plataformas como Databricks e Snowflake, que aparecem em grande parte das vagas comparáveis. Também há uma lacuna em MDM formal, graph databases/Neo4j e LLMs aplicados a matching, temas que os perfis de especialistas internacionais destacam com frequência. O currículo está descritivo demais e pouco orientado a resultados mensuráveis, o que reduz a conversão em entrevistas para vagas remotas internacionais.",
+ "data": "2026-11-29",
+ "perfis_analisados": 94,
+ "diagnostico": "Gabriel já tem um nicho raro e valioso (entity resolution / record linkage em escala de bilhões de registros, saúde pública) e isso é exatamente o que diferencia perfis fortes nesse mercado, então o posicionamento central está certo. O currículo, porém, é muito curto em evidências quantitativas (nenhum número de volume, latência, precisão/recall, redução de duplicatas) e a experiência prévia em suporte técnico dilui a narrativa de especialista. Faltam sinais de nuvem (AWS/Azure/GCP), ferramentas de MDM comerciais (Reltio, Informatica) e menção a LLMs/embeddings, que aparecem com frequência crescente nas vagas e nos perfis de especialistas mais seniores. A seção Sobre é boa tecnicamente mas lê como descrição de projeto, não como narrativa pessoal de carreira, e falta prova social (não há menção a resultados de negócio, impacto em políticas públicas, ou reconhecimento). O headline do LinkedIn já é forte, mas o restante do perfil (experiência, featured, recomendações) precisa ser construído para sustentar esse headline.",
  "headlines_en": [
-  "Data Engineer | Entity Resolution & Record Linkage at Scale | Probabilistic & Deterministic Matching | Spark, Python, SQL, Elasticsearch | Billions-Scale Public Health Data Pipelines",
-  "Entity & Identity Resolution Engineer | Record Linkage, Deduplication, Fuzzy Matching | Spark, Python, SQL | National-Scale Data Integration in Public Health",
-  "Data Engineer specialized in Entity Resolution, Record Linkage & Data Matching | Spark, Python, Elasticsearch, Splink | Open to Remote Opportunities"
+  "Entity Resolution & Record Linkage Engineer | Probabilistic & Deterministic Matching at Billion-Record Scale | Spark, Python, Elasticsearch | Public Health Data",
+  "Data Engineer specialized in Identity Resolution & Deduplication | Large-Scale Matching Pipelines (Spark/Python/SQL) | Healthcare & Public Sector Data",
+  "Entity Resolution Engineer | Record Linkage at Scale (Billions of Records) | Spark · Python · Splink · Elasticsearch | Open to Remote Roles"
  ],
- "headline_pt": "Engenheiro de Dados especializado em Resolução de Entidades e Record Linkage em escala | Matching Probabilístico e Determinístico | Spark, Python, SQL, Elasticsearch",
- "sobre_en": "I design and maintain production-grade entity resolution and record linkage pipelines that process billions of records across heterogeneous administrative datasets, including health, social protection, and civil registry data, without a shared unique key. My work spans the full pipeline: ingestion, normalization, blocking, scoring, classification, and data quality assurance, using Spark, Python, SQL, Elasticsearch, Splink, and RapidFuzz to handle noisy, incomplete, and inconsistent data at national scale. I combine deterministic and probabilistic matching techniques to resolve identities reliably in one of Brazil's largest public health data infrastructure projects. I'm currently pursuing a Master's in Computer Science (UFBA) alongside an MBA in Big Data, deepening my focus on scalable data matching and identity resolution. I'm looking to bring this specialized expertise to remote and international teams working on entity resolution, identity resolution, master data management, or large-scale data integration problems, and I'm actively expanding into cloud platforms (AWS, Databricks, Snowflake) and graph-based approaches to identity resolution.",
+ "headline_pt": "Engenheiro de Dados especializado em Resolução de Entidades e Record Linkage | Matching Probabilístico e Determinístico em escala de bilhões de registros | Spark, Python, Elasticsearch | Saúde Pública",
+ "sobre_en": "I design and operate entity resolution pipelines that link, deduplicate, and reconcile identities across massive, heterogeneous datasets that have no shared unique key. In one of Brazil's largest public health data infrastructure projects, I work in production with billions of records, applying deterministic and probabilistic matching (Splink, RapidFuzz, scikit-learn) on top of Spark, Python, SQL, and Elasticsearch to integrate national administrative data from health, social protection, and civil registry systems.\n\nMy work spans the full pipeline: ingestion, normalization, blocking, scoring, classification, and quality assurance, dealing daily with noisy, incomplete, and inconsistent real-world data at scale. I'm currently pursuing a Master's in Computer Science (UFBA), after completing an MBA in Big Data and a specialization in Databases.\n\nI'm looking to bring this expertise to teams solving identity resolution, MDM, or data matching challenges, especially in healthcare, fintech, or any domain where connecting fragmented records at scale is mission-critical. Open to remote opportunities in Brazil and internationally.\n\nCore stack: Spark, Python, SQL, Elasticsearch, Splink, RapidFuzz, scikit-learn, Jupyter.",
  "competencias_linkedin": [
   "Entity Resolution",
   "Record Linkage",
   "Identity Resolution",
   "Probabilistic Matching",
   "Deterministic Matching",
-  "Fuzzy Matching",
   "Deduplication",
+  "Fuzzy Matching",
   "Apache Spark",
   "Python",
   "SQL",
   "Elasticsearch",
-  "ETL Pipelines",
-  "Data Quality",
+  "ETL",
+  "Data Pipelines",
   "Master Data Management",
-  "Machine Learning"
+  "Data Quality"
  ],
  "bullets_experiencia": [
   {
    "antes": "Desenvolvimento, manutenção e automação de pipelines de resolução de entidades.",
-   "depois": "Designed, built, and automated end-to-end entity resolution pipelines (ingestion, normalization, blocking, scoring, classification) processing over [X] billion records from national health, social protection, and civil registry datasets."
+   "depois": "Built and automated entity resolution pipelines processing billions of records from national health, social protection, and civil registry systems, combining deterministic and probabilistic matching (Spark, Python, Splink) to link records with no shared unique identifier."
   },
   {
-   "antes": "Integra registros administrativos nacionais com matching probabilístico e determinístico em Spark, Python, SQL e Elasticsearch.",
-   "depois": "Integrated multiple national administrative databases lacking a shared unique key using probabilistic and deterministic matching in Spark, Python, SQL and Elasticsearch, achieving a match precision/recall of [X]% and reducing manual review effort by [X]%."
+   "antes": "(sem bullet específico sobre blocking/scoring)",
+   "depois": "Designed blocking and scoring strategies to reduce candidate pair comparisons by [X]%, enabling matching at billion-record scale within [X] processing time while maintaining precision/recall targets of [X]."
   },
   {
-   "antes": "Projeta e mantém pipelines escaláveis capazes de relacionar, deduplicar e resolver identidades em conjuntos massivos e heterogêneos de dados.",
-   "depois": "Built scalable deduplication and identity resolution pipelines handling [X] million+ noisy, incomplete records daily, cutting duplicate rates from [X]% to [X]% and improving downstream data quality for public health analytics."
+   "antes": "(sem bullet sobre qualidade de dados)",
+   "depois": "Implemented data quality and QA checks across ingestion and normalization stages, reducing false-positive matches by [X]% and improving downstream data reliability for public health analytics."
   },
   {
    "antes": "Manutenção de hardware/software e suporte Office.",
-   "depois": "Provided technical support for hardware, software, and Microsoft Office environments, resolving an average of [X] tickets per month while maintaining a [X]% customer satisfaction rate."
+   "depois": "Provided technical support for hardware, software, and Office tools for internal users, developing strong troubleshooting and systems fundamentals that later supported a transition into data engineering."
   }
  ],
  "ajustes_curriculo": [
-  "Adicionar uma linha de contato completa no topo (e-mail, LinkedIn, GitHub/portfolio, localização com disponibilidade para remoto).",
-  "Quantificar todos os bullets de experiência com números reais: volume de registros, taxa de match, tempo de processamento, redução de erros, tamanho de equipe.",
-  "Separar 'Conhecimentos' em categorias: Linguagens, Big Data/Processamento, Matching & ML, Bancos de Dados/Search, Ferramentas, para facilitar leitura de recrutador e ATS.",
-  "Incluir uma seção de Projetos ou Destaques Técnicos, mesmo que internos, descrevendo arquitetura do pipeline de record linkage em mais detalhe técnico.",
-  "Adicionar nível de inglês de forma mais específica (ex: 'Intermediate, working proficiency for technical reading/writing') e indicar planos de evolução, já que grande parte das vagas-alvo é internacional.",
-  "Mencionar explicitamente 'Master Data Management' e 'Data Governance' mesmo que de forma introdutória, pois aparecem em 14% e 2% das vagas respectivamente e são buscados por ATS.",
-  "Remover ou resumir a experiência de Suporte Técnico (2015-2018) ou reposicioná-la como 'experiência inicial' já que está distante do foco atual e pode diluir a narrativa de especialista."
+  "Adicionar métricas concretas em todas as entregas: volume de registros/dia, latência, precisão/recall, % de redução de duplicatas, tamanho dos clusters resolvidos.",
+  "Reduzir ou resumir a experiência de Suporte Técnico (2015-2018) para 1-2 linhas, já que não é relevante para o posicionamento atual; focar o espaço no cargo de Engenheiro de Dados.",
+  "Incluir uma seção de Projetos ou Destaques com 1-2 estudos de caso de matching (mesmo anonimizados) mostrando abordagem, desafio e resultado.",
+  "Adicionar linha de contato (email, LinkedIn, GitHub) no topo do currículo.",
+  "Padronizar formatação de datas e separar claramente 'Formação' de 'Cursos complementares'.",
+  "Incluir uma linha objetiva de 'Target roles' no topo (ex: Entity Resolution Engineer / Data Engineer, Remote) para recrutadores escanearem rápido.",
+  "Adicionar uma certificação ou curso leve em AWS/Azure (mesmo que básico) para sinalizar aprendizado em cloud."
  ],
  "lacunas_prioritarias": [
   {
-   "habilidade": "Cloud (AWS/Azure/GCP)",
-   "por_que": "Aparece em 10% (AWS), 5% (Azure) e 4% (GCP) das vagas e é frequentemente citado pelos perfis de especialistas como parte do stack de produção (ex: Nikola Markovic menciona 'billion-row scale on AWS').",
-   "como_fechar": "Fazer um projeto pessoal ou curso prático migrando um pipeline existente de record linkage para AWS (S3 + Glue/EMR) ou GCP (BigQuery + Dataflow), documentando no GitHub e mencionando no currículo e LinkedIn."
+   "habilidade": "Cloud (AWS, Azure ou GCP)",
+   "por_que": "Aparece em 11%+5%+4% das vagas combinadas e é frequentemente pré-requisito implícito para rodar Spark/Databricks em produção fora de ambientes on-premise.",
+   "como_fechar": "Fazer o AWS Cloud Practitioner ou um curso prático de Spark/Databricks on AWS, e migrar um projeto pessoal de matching para rodar em S3 + EMR ou Databricks Community Edition, documentando no GitHub."
   },
   {
-   "habilidade": "Databricks e Snowflake",
-   "por_que": "Combinados aparecem em 16% das vagas e são citados por especialistas como Tomasz Pilawa e Arundhati Ray como parte do stack moderno de MDM e entity resolution.",
-   "como_fechar": "Fazer o curso gratuito Databricks Academy (Data Engineering with Databricks) e replicar um pipeline Spark existente em notebooks Databricks, além de testar Snowflake via trial gratuito para um pequeno projeto de deduplicação."
+   "habilidade": "Master Data Management (ferramentas comerciais: Reltio, Informatica MDM)",
+   "por_que": "15% das vagas pedem MDM e aparece forte entre os perfis seniores mais bem posicionados do nicho (Arundhati Ray, Vincent Tran, SHASHANK S).",
+   "como_fechar": "Fazer um curso introdutório gratuito ou trial do Informatica MDM ou Reltio, e adicionar um projeto de MDM conceitual conectando os conceitos de survivorship e match/merge já dominados em entity resolution."
   },
   {
-   "habilidade": "Graph Databases / Knowledge Graphs (Neo4j)",
-   "por_que": "5% das vagas pedem graph databases e 4% knowledge graphs; múltiplos especialistas (Adrien Jamelot, Matthew Evans, Cam Fortin) descrevem entity resolution combinada com knowledge graphs como diferencial competitivo.",
-   "como_fechar": "Fazer um projeto curto modelando entidades resolvidas (clusters de matching) como grafo no Neo4j, demonstrando como resultados de record linkage alimentam um knowledge graph de identidades."
+   "habilidade": "LLMs e Embeddings aplicados a matching",
+   "por_que": "Tendência crescente (6% LLMs, 2% RAG, 2% embeddings) e diferencial competitivo que aparece em perfis como Tomasz Pilawa e Pankaj Shinde, que combinam entity resolution com IA generativa.",
+   "como_fechar": "Testar embeddings de sentence-transformers para blocking semântico em vez de blocking tradicional, e publicar um post/projeto no LinkedIn mostrando ganho de recall com esse approach."
   },
   {
-   "habilidade": "LLMs aplicados a matching/entity resolution",
-   "por_que": "6% das vagas mencionam LLMs; é uma tendência crescente em entity resolution (uso de embeddings e LLMs para blocking e matching semântico), citada por perfis como Hanan Ather e Pankaj Shinde.",
-   "como_fechar": "Estudar e aplicar embeddings (ex: sentence-transformers) combinados com Splink ou scikit-learn para um protótipo de matching semântico, documentando comparação com abordagens puramente determinísticas/probabilísticas."
-  },
-  {
-   "habilidade": "Master Data Management (MDM) formal",
-   "por_que": "14% das vagas pedem MDM; perfis como Arundhati Ray e Vincent Tran têm MDM como eixo central de carreira, incluindo plataformas como Reltio e Informatica.",
-   "como_fechar": "Fazer um curso introdutório de MDM (ex: Informatica MDM fundamentals ou Reltio basics, muitos com trial gratuito) e relacionar explicitamente seu trabalho de entity resolution como componente de MDM no currículo e LinkedIn."
+   "habilidade": "Graph Databases (Neo4j) e Knowledge Graphs",
+   "por_que": "4%+4% das vagas e cada vez mais usado para representar clusters de identidade resolvidos, especialmente em fraude e MDM avançado.",
+   "como_fechar": "Fazer o curso gratuito Neo4j GraphAcademy e modelar os clusters de entidades já resolvidos como grafo, comparando com a abordagem atual baseada em Elasticsearch."
   }
  ],
  "padroes_dos_especialistas": [
-  "Quantificam escala com números concretos no headline ou resumo (ex: '250M companies from 50+ sources', 'billion-row scale'), enquanto Gabriel usa apenas 'bilhões de registros' sem contexto de precisão/recall ou impacto de negócio.",
-  "Mencionam explicitamente plataformas cloud e ferramentas de MDM/Enterprise (AWS, Databricks, Snowflake, Reltio, Informatica) junto com entity resolution, posicionando-se como full-stack no domínio.",
-  "Combinam entity resolution com um domínio de aplicação claro e de alto valor comercial (fraude, saúde, fintech, adtech), o que Gabriel já tem (saúde pública) mas pode explorar mais no headline e about.",
-  "Muitos citam certificações ou especializações específicas em ferramentas de matching (Informatica Identity Resolution, Quantexa, Reltio), algo que Gabriel pode buscar para ganhar credibilidade adicional.",
-  "Destacam resultados de negócio (redução de fraude, aumento de match rate, economia de custo) em vez de apenas descrever atividades técnicas.",
-  "Vários combinam entity resolution com graph analytics ou knowledge graphs como evolução natural da especialidade, um caminho ainda não explorado por Gabriel."
+  "Quase todos os perfis fortes citam volume numérico concreto (ex: '250M companies', 'million records', 'billion-row scale'), enquanto o currículo de Gabriel usa 'bilhões' sem número específico associado a uma métrica de impacto.",
+  "Perfis seniores combinam entity resolution com um domínio de negócio claro (fraude, fintech, saúde, M&A), reforçando autoridade; Gabriel já tem isso (saúde pública) mas pode explorar mais esse enquadramento.",
+  "Muitos mencionam ferramentas comerciais de MDM (Reltio, Informatica, Quantexa) além do stack open source, ampliando empregabilidade em empresas enterprise.",
+  "Perfis mais avançados citam liderança técnica ou arquitetura ('I design and build', 'I lead') em vez de apenas descrição de tarefas, o que fortalece percepção de senioridade.",
+  "Vários combinam entity resolution com tendências emergentes (LLMs, agentic AI, knowledge graphs), posicionando-se à frente da curva."
  ],
  "palavras_chave_ats": [
   "Entity Resolution",
@@ -101,26 +95,30 @@
   "Python",
   "SQL",
   "Elasticsearch",
-  "Databricks",
-  "Snowflake",
-  "AWS",
   "ETL",
+  "Data Pipelines",
+  "Blocking",
   "Data Quality",
   "Data Governance",
-  "Knowledge Graphs",
-  "Machine Learning"
+  "Databricks",
+  "Snowflake",
+  "AWS"
  ],
  "plano_30_dias": [
-  "Semana 1: Reescrever headline, About e experiência no LinkedIn seguindo as sugestões deste diagnóstico, incluindo métricas estimadas onde aplicável (marcar como aproximação até ter números exatos confirmados).",
-  "Semana 1: Atualizar currículo com seção de contato completa, categorização de skills e bullets quantificados.",
-  "Semana 2: Completar um curso introdutório de AWS (ex: AWS Cloud Practitioner) ou Databricks Lakehouse Fundamentals, documentando aprendizado em um post no LinkedIn.",
-  "Semana 2: Criar repositório público no GitHub com um projeto pessoal de record linkage usando Splink ou RapidFuzz sobre um dataset público (ex: dados abertos de saúde ou censo), demonstrando blocking, scoring e avaliação de qualidade.",
-  "Semana 3: Prototipar uma extensão do projeto pessoal incluindo Neo4j para modelar entidades resolvidas como grafo, ou embeddings para matching semântico com LLM/sentence-transformers.",
-  "Semana 3: Aplicar para as vagas mais compatíveis identificadas (Upwork Senior Data Engineer Entity Resolution, FullStack Latin America, KPMG Data Engineer Entity Resolution), personalizando a carta de apresentação com os termos exatos da vaga.",
-  "Semana 4: Buscar 3 a 5 conversas informais (coffee chats) com profissionais de entity resolution/MDM no LinkedIn (ex: perfis citados como Tomasz Pilawa, Arundhati Ray) para entender gaps reais de mercado e pedir feedback no perfil.",
-  "Semana 4: Revisar e medir resultados do mês: número de visualizações de perfil, convites recebidos, respostas a candidaturas, e ajustar headline/About com base no que gerou mais engajamento."
+  "Semana 1: Reescrever headline, About e Experience do LinkedIn usando as sugestões deste diagnóstico, incluindo métricas estimadas onde faltarem dados exatos (marcar [X] e buscar os números reais com o time atual).",
+  "Semana 1: Atualizar currículo com contato, seção de projetos/destaques e ajuste da experiência de suporte técnico.",
+  "Semana 2: Criar um repositório público no GitHub com um pipeline de entity resolution simplificado usando Splink ou RapidFuzz sobre dataset público (ex: Febrl ou dados abertos de saúde), documentando metodologia e métricas de precisão/recall.",
+  "Semana 2: Iniciar o AWS Cloud Practitioner (curso gratuito/pago) e registrar progresso no LinkedIn como post de aprendizado.",
+  "Semana 3: Testar embeddings (sentence-transformers) para blocking semântico no mesmo projeto do GitHub, comparando resultados com blocking tradicional; publicar um post curto sobre o experimento.",
+  "Semana 3: Fazer o Neo4j GraphAcademy introdutório e modelar os clusters de entidades resolvidos como grafo de exemplo.",
+  "Semana 4: Aplicar para as 10 vagas mais compatíveis listadas, personalizando o resumo de cada candidatura com os termos de match da descrição da vaga.",
+  "Semana 4: Pedir 2-3 recomendações no LinkedIn de colegas ou supervisores do projeto atual, reforçando prova social da experiência em escala."
  ],
  "historico": [
+  {
+   "data": "2026-11-22",
+   "diagnostico": "Gabriel tem um posicionamento de nicho muito raro e valioso: experiência real em produção com entity resolution e record linkage em escala de bilhões de registros, em um projeto de infraestrutura nacional de saúde pública, algo que poucos candidatos júnior/pleno conseguem comprovar. O stack técnico central (Spark, Python, SQL, Elasticsearch, Splink, matching probabilístico e determinístico) está alinhado com os requisitos mais pedidos pelo mercado. Faltam, porém, evidências quantificadas de impacto (volumes, taxas de match, redução de tempo de processamento), exposição a cloud (AWS/Azure/GCP) e a plataformas como Databricks e Snowflake, que aparecem em grande parte das vagas comparáveis. Também há uma lacuna em MDM formal, graph databases/Neo4j e LLMs aplicados a matching, temas que os perfis de especialistas internacionais destacam com frequência. O currículo está descritivo demais e pouco orientado a resultados mensuráveis, o que reduz a conversão em entrevistas para vagas remotas internacionais."
+  },
   {
    "data": "2026-11-15",
    "diagnostico": "Gabriel já tem um nicho raro e bem definido (entity resolution, record linkage, matching determinístico/probabilístico em escala de bilhões de registros em saúde pública), o que o diferencia da maioria dos candidatos genéricos de dados. O stack técnico central (Spark, Python, SQL, Elasticsearch, Splink, RapidFuzz) está alinhado com o que o mercado pede e ele já usa a terminologia certa (entity resolution, record linkage, deduplication, fuzzy matching, probabilistic/deterministic matching). Falta, porém, prova de impacto quantificado (volumes, tempo, precisão, custo) nas bullets de experiência, e lacunas em nuvem (AWS/Azure/GCP), Databricks, graph databases/knowledge graphs e MDM, que aparecem com frequência relevante nas vagas e nos perfis de especialistas mais fortes. O currículo e o LinkedIn também carecem de uma narrativa de carreira mais ampla (ele só tem uma experiência formal na área, de 2024, e um gap de suporte técnico de 2015-2018), o que pode ser compensado com projetos pessoais, publicações, contribuições open source ou certificações. Comparado aos perfis públicos mais fortes (Olivier Binette, Tom Hepworth, Edwin Lotero), falta ainda evidência pública de thought leadership (posts, artigos, GitHub, Kaggle) e menção a cloud/MDM que reforçaria empregabilidade internacional."

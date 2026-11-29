@@ -1,5 +1,49 @@
 [
  {
+  "data": "2026-11-29",
+  "habilidade": "Informatica",
+  "pct_vagas": 2,
+  "nivel_atual": "nao",
+  "o_que_e": "Informatica é uma suíte comercial de gestão de dados que inclui ferramentas como PowerCenter/IICS (integração/ETL), MDM (Master Data Management), e mais recentemente CDGC (Cloud Data Governance and Catalog). No contexto de MDM, a Informatica oferece módulos próprios de match/merge de entidades, hierarquias e governança de dados mestres, concorrendo com soluções open-source que você já domina.",
+  "por_que_pedem": "Empresas grandes (bancos, farmacêuticas, indústria) já compraram licenças da Informatica há anos e construíram toda a governança de dados mestres em cima dela. Vagas de MDM e Data Governance pedem a ferramenta porque é ela que está rodando em produção lá dentro, não porque a técnica seja superior ao que você já faz com Splink.",
+  "ponte_com_o_que_voce_sabe": "Você já entende profundamente os conceitos que a Informatica MDM tenta abstrair em GUI: blocking (eles chamam de 'match rules' e 'match paths'), scoring probabilístico, merge/survivorship de registros, e QA de matches. Isso significa que você não precisa aprender a teoria, só o vocabulário e a interface da ferramenta. Seu desafio é tradução de conceito, não aprendizado do zero.",
+  "minimo_para_ficar_apto": [
+   "Saber explicar o que é MDM hub, golden record, survivorship rules e match/merge no vocabulário Informatica",
+   "Conhecer a diferença entre Informatica MDM (Multidomain/SaaS), IICS (integração) e CDGC (catálogo e governança)",
+   "Entender o fluxo básico: landing table, staging, match rules, consolidation, golden record, e como isso mapeia pro que você faz com Splink",
+   "Ter navegado ao menos pela versão trial/sandbox da Informatica Cloud (free trial) para falar com confiança na entrevista"
+  ],
+  "plano_rapido": [
+   "2h: ler a documentação oficial introdutória do Informatica MDM e do CDGC no site da Informatica",
+   "3h: criar conta gratuita no Informatica Cloud (trial) e explorar a interface de Data Quality e MDM",
+   "3h: assistir vídeos oficiais do canal Informatica no YouTube sobre 'Match and Merge' e 'Golden Record'",
+   "2h: montar um glossário pessoal traduzindo termos Informatica para os termos que você já usa em Splink (blocking=match rules, scoring=match score, clusters=consolidation groups)",
+   "2h: simular respostas de entrevista explicando como seu conhecimento de record linkage se aplica diretamente ao MDM"
+  ],
+  "mini_projeto": "Não compensa construir um projeto completo em Informatica (ferramenta paga, difícil de hospedar em portfólio). Em vez disso, crie um documento de uma página comparando seu pipeline Splink com o fluxo equivalente em Informatica MDM, mapeando cada etapa (ingestão, blocking, match rules, scoring, merge, golden record). Isso serve como prova de entendimento conceitual para entrevistas, sem precisar de licença.",
+  "como_colocar_no_curriculo": "Conhecimento conceitual de ferramentas de MDM comercial (Informatica), com experiência prática equivalente em record linkage e resolução de entidades usando Splink, Spark e Elasticsearch em produção.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Você já trabalhou com Informatica MDM?",
+    "resposta": "Não tenho experiência hands-on com a licença comercial, mas tenho experiência profunda e em produção com os mesmos conceitos: blocking, scoring probabilístico, merge e golden record, usando Splink, Spark e Elasticsearch em bases de bilhões de registros. Estudei a documentação e a interface da Informatica e consigo mapear rapidamente meu conhecimento para a ferramenta."
+   },
+   {
+    "pergunta": "Qual a diferença entre match rules determinísticas e probabilísticas na Informatica MDM?",
+    "resposta": "É exatamente a mesma distinção que eu aplico no Splink: regras determinísticas são exact match ou regras fixas (ex: CPF igual), e probabilísticas usam pesos de Fellegi-Sunter para calcular a probabilidade de dois registros serem a mesma entidade, considerando múltiplos atributos com pesos diferentes."
+   },
+   {
+    "pergunta": "O que é golden record e survivorship rule?",
+    "resposta": "Golden record é o registro consolidado e mais confiável de uma entidade após o processo de matching e merge, similar ao cluster final que eu gero no meu pipeline. Survivorship rules são as regras que decidem qual valor de cada atributo prevalece quando há conflito entre registros duplicados, algo que eu já implemento com lógica de prioridade de fontes no meu próprio pipeline de QA."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial Informatica MDM (Multidomain Edition) no site da Informatica",
+   "Documentação oficial do Informatica Cloud Data Governance and Catalog (CDGC)",
+   "Canal oficial Informatica no YouTube, playlists sobre MDM e Data Quality",
+   "Informatica Cloud Free Trial (sandbox para explorar a interface)"
+  ]
+ },
+ {
   "data": "2026-11-28",
   "habilidade": "NLP",
   "pct_vagas": 2,

@@ -1,0 +1,77 @@
+{
+  "data": "2026-11-29",
+  "gerado_em": "2026-11-29T00:44-03:00",
+  "llm": true,
+  "serpapi_orcamento": 8,
+  "vagas": [],
+  "eventos": [],
+  "papers": [],
+  "linkedin": [],
+  "vagas_abertas_total": 127,
+  "vagas_arquivadas_total": 251,
+  "rede": {
+    "pessoas_novas": 1,
+    "empresas_novas": 0
+  },
+  "pilula_mercado": "Informatica",
+  "brasil": {
+    "novas": 2,
+    "abertas": 37,
+    "arquivadas": 89,
+    "rede": {
+      "pessoas_novas": 0,
+      "empresas_novas": 0
+    }
+  },
+  "aula": {
+    "dia": 59,
+    "semana": 9,
+    "tema": "Codificações fonéticas e standard blocking",
+    "tipo": "conceito",
+    "titulo": "Fuzzy Soundex e outras codificações",
+    "modulo": "Semana 9: Codificações fonéticas e standard blocking",
+    "versao": 2,
+    "objetivo": "Entender como o Fuzzy Soundex (e variantes como Caverphone e o Statistics Canada Modified Soundex) estende a lógica do Soundex clássico com substituições multi-caractere antes do agrupamento, e saber quando essa técnica ajuda ou prejudica o blocking.",
+    "conceito": "O Soundex clássico (Christen 2012, sec. 4.3, p.77-78) mapeia cada nome para uma letra inicial seguida de três dígitos, agrupando consoantes foneticamente parecidas e descartando vogais. O problema é que ele trata cada letra isoladamente: sequências como 'PH' ou 'KN' não são reconhecidas como unidades fonéticas, então 'Phillips' e 'Filips' acabam em blocos diferentes mesmo soando quase igual.\n\nO Fuzzy Soundex (Lait e Randell, citado no contexto das extensões ao Soundex discutidas por Christen 2012) resolve isso adicionando uma etapa de pré-processamento: antes de aplicar o agrupamento tipo Soundex, uma tabela de substituição troca dígrafos e trígrafos comuns (PH por F, KN por N no início, SCH por S, letras dobradas por uma só) por sua forma fonética equivalente. Só depois disso o código de letra+dígitos é gerado, do mesmo jeito que no Soundex.\n\nOutras codificações da mesma família, como Caverphone (criada para sobrenomes neozelandeses) e o Statistics Canada Modified Soundex, seguem a mesma ideia geral mas com tabelas de substituição e tamanhos de código diferentes. Todas competem no mesmo trade-off: mais substituições aumentam recall (juntam mais variações) mas também aumentam o tamanho dos blocos.",
+    "como_funciona": "1. Pré-processar a string: aplicar substituições de dígrafos/trígrafos comuns (ex.: PH->F, KN->N no início, SCH->S, letras dobradas colapsadas).\n2. Manter a primeira letra do resultado pré-processado como está.\n3. Mapear as letras restantes em grupos: b,f,p,v=1; c,g,j,k,q,s,x,z=2; d,t=3; l=4; m,n=5; r=6; vogais, h, w, y não geram dígito.\n4. Remover dígitos consecutivos repetidos (mesma regra do Soundex).\n5. Formar o código: primeira letra + os 3 primeiros dígitos obtidos, completando com zeros se faltar.",
+    "exemplo": "Comparando 'Phillips' e 'Filips' sem pré-processamento (Soundex puro): Phillips -> P,H(ignora),I(ignora),L(4),L(4,duplicado removido),I(ignora),P(1),S(2) = P412 (aprox). Filips -> F,I(ignora),L(4),I(ignora),P(1),S(2) = F412. Primeiras letras diferentes (P vs F), então os blocos nunca se encontram.\n\nCom Fuzzy Soundex: passo 1 troca PH por F em 'Phillips' -> 'Fillips'. Passo 2: primeira letra F. Passo 3/4: i(0) l(4) l(4,duplicado removido) i(0) p(1) s(2) -> dígitos 4,1,2. Código final F412. Para 'Filips': primeira letra F, dígitos i(0) l(4) i(0) p(1) s(2) -> 4,1,2 -> F412. Agora os dois caem no mesmo BKV e entram no mesmo bloco.",
+    "na_pratica": "Em pipelines reais isso vira uma coluna de blocking key calculada antes do blocking. Em Elasticsearch o analyzer phonetic plugin já oferece soundex, refined_soundex, double_metaphone e caverphone nativamente (não fuzzy_soundex), então para Fuzzy Soundex normalmente se implementa o pré-processamento em Python e aplica jellyfish.soundex por cima:\n\nimport re, jellyfish\nSUBS = [('PH','F'), ('SCH','S')]\ndef fuzzy_pre(s):\n s = s.upper()\n for a,b in SUBS: s = s.replace(a,b)\n s = re.sub(r'^KN','N', s)\n return s\ndf['bkv'] = df['surname'].map(lambda s: jellyfish.soundex(fuzzy_pre(s)))",
+    "armadilha": "Tabelas de substituição muito agressivas aumentam o recall mas inflam o tamanho dos blocos (mais colisões), elevando c = m*n/b (eq. 4.1 de Christen) quadraticamente em relação ao número de BKVs distintos; sempre medir a distribuição de tamanho de bloco antes de adotar uma variante mais permissiva, como feito no laboratório da aula 55.",
+    "desafio": "Usando as regras simplificadas de Fuzzy Soundex da aula, calcule o código para 'Knight' (aplicando KN->N no início) e para 'Nite', e diga se os dois registros cairiam no mesmo bloco. Depois, suponha que o BKV resultante apareça em m=1200 registros da base A e n=950 registros da base B, distribuídos uniformemente em b=300 BKVs comuns. Quantos pares candidatos o standard blocking geraria no total, usando a eq. 4.1 de Christen (c = m*n/b)?",
+    "gabarito": "Knight: KN->N no início dá 'Night'. Primeira letra N. Restante: i(0) g(2) h(0) t(3) -> dígitos 2,3 -> código N230. Nite: primeira letra N, restante i(0) t(3) e(0) -> dígito 3 -> código N300. Os códigos são diferentes (N230 vs N300) porque o 'gh' de 'Night' ainda gera um dígito 2 que 'Nite' não tem: mesmo com a substituição KN->N, os registros cairiam em blocos diferentes, mostrando que Fuzzy Soundex reduz mas não elimina perdas por blocking.\n\nPara a segunda parte: c = (m*n)/b = (1200*950)/300 = 1.140.000/300 = 3800 pares candidatos.",
+    "fontes": [
+      "Christen (2012), sec. 4.3-4.4, p. 77-81",
+      "Philips (2000), The Double Metaphone Search Algorithm"
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        77,
+        81
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 3343,
+      "pos_palavras_chave": 7,
+      "aprovados": 0
+    },
+    "eventos": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 182,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "linkedin": {
+      "brutos": 10,
+      "pos_palavras_chave": 4,
+      "aprovados": 0
+    }
+  },
+  "saude": "atencao"
+}
