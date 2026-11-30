@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29",
+ "atualizado_em": "2026-11-30",
  "geral": {
   "vagas_analisadas": 89,
   "ranking": [
@@ -268,20 +268,20 @@
     "voce": "nao"
    },
    {
-    "nome": "MarTech",
-    "vagas": 4,
-    "pct": 4,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "fuzzy matching",
     "vagas": 4,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 0,
     "voce": "tem"
+   },
+   {
+    "nome": "MarTech",
+    "vagas": 4,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "nao"
    },
    {
     "nome": "Deduplication",
@@ -412,19 +412,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Excel",
-    "vagas": 3,
-    "pct": 3,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "SAP MDG",
     "vagas": 3,
     "pct": 3,
     "obrigatorio": 0,
     "desejavel": 3,
+    "voce": "nao"
+   },
+   {
+    "nome": "Excel",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -532,7 +532,7 @@
     "voce": "nao"
    },
    {
-    "nome": "cutover",
+    "nome": "mock loads",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -540,7 +540,7 @@
     "voce": "nao"
    },
    {
-    "nome": "mock loads",
+    "nome": "cutover",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -564,14 +564,6 @@
     "voce": "tem"
    },
    {
-    "nome": "Jira",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 1,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "Datahub",
     "vagas": 2,
     "pct": 2,
@@ -580,7 +572,7 @@
     "voce": "nao"
    },
    {
-    "nome": "LGPD",
+    "nome": "Jira",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -593,6 +585,14 @@
     "pct": 2,
     "obrigatorio": 2,
     "desejavel": 0,
+    "voce": "nao"
+   },
+   {
+    "nome": "LGPD",
+    "vagas": 2,
+    "pct": 2,
+    "obrigatorio": 1,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -724,18 +724,9 @@
     "exemplos": [
      "Informatica",
      "SAP MDG",
-     "Profisee",
      "Reltio",
+     "Profisee",
      "Informatica Data Quality"
-    ],
-    "voce": "parcial"
-   },
-   {
-    "nome": "Orquestração (Airflow, Dagster, Prefect)",
-    "vagas": 6,
-    "pct": 7,
-    "exemplos": [
-     "Airflow"
     ],
     "voce": "parcial"
    },
@@ -748,6 +739,15 @@
      "LLMs",
      "LangChain",
      "GenAI"
+    ],
+    "voce": "parcial"
+   },
+   {
+    "nome": "Orquestração (Airflow, Dagster, Prefect)",
+    "vagas": 6,
+    "pct": 7,
+    "exemplos": [
+     "Airflow"
     ],
     "voce": "parcial"
    },
@@ -1063,20 +1063,20 @@
     "voce": "nao"
    },
    {
-    "nome": "MarTech",
-    "vagas": 4,
-    "pct": 4,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "fuzzy matching",
     "vagas": 4,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 0,
     "voce": "tem"
+   },
+   {
+    "nome": "MarTech",
+    "vagas": 4,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "nao"
    },
    {
     "nome": "Deduplication",
@@ -1207,19 +1207,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Excel",
-    "vagas": 3,
-    "pct": 3,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "SAP MDG",
     "vagas": 3,
     "pct": 3,
     "obrigatorio": 0,
     "desejavel": 3,
+    "voce": "nao"
+   },
+   {
+    "nome": "Excel",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -1327,7 +1327,7 @@
     "voce": "nao"
    },
    {
-    "nome": "cutover",
+    "nome": "mock loads",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -1335,7 +1335,7 @@
     "voce": "nao"
    },
    {
-    "nome": "mock loads",
+    "nome": "cutover",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -1359,14 +1359,6 @@
     "voce": "tem"
    },
    {
-    "nome": "Jira",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 1,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "Datahub",
     "vagas": 2,
     "pct": 2,
@@ -1375,7 +1367,7 @@
     "voce": "nao"
    },
    {
-    "nome": "LGPD",
+    "nome": "Jira",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -1388,6 +1380,14 @@
     "pct": 2,
     "obrigatorio": 2,
     "desejavel": 0,
+    "voce": "nao"
+   },
+   {
+    "nome": "LGPD",
+    "vagas": 2,
+    "pct": 2,
+    "obrigatorio": 1,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -1519,18 +1519,9 @@
     "exemplos": [
      "Informatica",
      "SAP MDG",
-     "Profisee",
      "Reltio",
+     "Profisee",
      "Informatica Data Quality"
-    ],
-    "voce": "parcial"
-   },
-   {
-    "nome": "Orquestração (Airflow, Dagster, Prefect)",
-    "vagas": 6,
-    "pct": 7,
-    "exemplos": [
-     "Airflow"
     ],
     "voce": "parcial"
    },
@@ -1543,6 +1534,15 @@
      "LLMs",
      "LangChain",
      "GenAI"
+    ],
+    "voce": "parcial"
+   },
+   {
+    "nome": "Orquestração (Airflow, Dagster, Prefect)",
+    "vagas": 6,
+    "pct": 7,
+    "exemplos": [
+     "Airflow"
     ],
     "voce": "parcial"
    },
@@ -2034,11 +2034,11 @@
     "voce": "nao"
    },
    {
-    "nome": "Dataflow",
+    "nome": "Dataproc",
     "vagas": 7,
     "pct": 3,
-    "obrigatorio": 6,
-    "desejavel": 1,
+    "obrigatorio": 7,
+    "desejavel": 0,
     "voce": "parcial"
    },
    {
@@ -2050,11 +2050,11 @@
     "voce": "pendente"
    },
    {
-    "nome": "Dataproc",
+    "nome": "Dataflow",
     "vagas": 7,
     "pct": 3,
-    "obrigatorio": 7,
-    "desejavel": 0,
+    "obrigatorio": 6,
+    "desejavel": 1,
     "voce": "parcial"
    },
    {
