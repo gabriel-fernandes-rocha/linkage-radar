@@ -1,28 +1,28 @@
 {
- "atualizado_em": "2026-11-30",
+ "atualizado_em": "2026-12-01",
  "geral": {
-  "vagas_analisadas": 89,
+  "vagas_analisadas": 92,
   "ranking": [
    {
     "nome": "SQL",
-    "vagas": 54,
-    "pct": 61,
-    "obrigatorio": 49,
+    "vagas": 57,
+    "pct": 62,
+    "obrigatorio": 52,
     "desejavel": 5,
     "voce": "parcial"
    },
    {
     "nome": "Python",
-    "vagas": 39,
-    "pct": 44,
-    "obrigatorio": 30,
+    "vagas": 41,
+    "pct": 45,
+    "obrigatorio": 32,
     "desejavel": 9,
     "voce": "tem"
    },
    {
     "nome": "Databricks",
     "vagas": 22,
-    "pct": 25,
+    "pct": 24,
     "obrigatorio": 14,
     "desejavel": 8,
     "voce": "nao"
@@ -30,23 +30,23 @@
    {
     "nome": "ETL",
     "vagas": 22,
-    "pct": 25,
+    "pct": 24,
     "obrigatorio": 22,
     "desejavel": 0,
     "voce": "tem"
    },
    {
     "nome": "AWS",
-    "vagas": 16,
-    "pct": 18,
-    "obrigatorio": 9,
-    "desejavel": 7,
+    "vagas": 18,
+    "pct": 20,
+    "obrigatorio": 10,
+    "desejavel": 8,
     "voce": "nao"
    },
    {
     "nome": "Power BI",
     "vagas": 16,
-    "pct": 18,
+    "pct": 17,
     "obrigatorio": 12,
     "desejavel": 4,
     "voce": "nao"
@@ -54,23 +54,23 @@
    {
     "nome": "Data Quality",
     "vagas": 14,
-    "pct": 16,
+    "pct": 15,
     "obrigatorio": 11,
     "desejavel": 3,
     "voce": "tem"
    },
    {
     "nome": "Azure",
-    "vagas": 13,
+    "vagas": 14,
     "pct": 15,
     "obrigatorio": 9,
-    "desejavel": 4,
+    "desejavel": 5,
     "voce": "nao"
    },
    {
     "nome": "Spark",
     "vagas": 13,
-    "pct": 15,
+    "pct": 14,
     "obrigatorio": 12,
     "desejavel": 1,
     "voce": "tem"
@@ -92,20 +92,20 @@
     "voce": "nao"
    },
    {
+    "nome": "GCP",
+    "vagas": 9,
+    "pct": 10,
+    "obrigatorio": 7,
+    "desejavel": 2,
+    "voce": "nao"
+   },
+   {
     "nome": "Git",
     "vagas": 8,
     "pct": 9,
     "obrigatorio": 6,
     "desejavel": 2,
     "voce": "parcial"
-   },
-   {
-    "nome": "GCP",
-    "vagas": 8,
-    "pct": 9,
-    "obrigatorio": 7,
-    "desejavel": 1,
-    "voce": "nao"
    },
    {
     "nome": "modelagem de dados",
@@ -130,6 +130,22 @@
     "obrigatorio": 3,
     "desejavel": 4,
     "voce": "nao"
+   },
+   {
+    "nome": "PostgreSQL",
+    "vagas": 7,
+    "pct": 8,
+    "obrigatorio": 6,
+    "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "SQL Server",
+    "vagas": 7,
+    "pct": 8,
+    "obrigatorio": 6,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "dbt",
@@ -164,6 +180,14 @@
     "voce": "nao"
    },
    {
+    "nome": "APIs",
+    "vagas": 6,
+    "pct": 7,
+    "obrigatorio": 4,
+    "desejavel": 2,
+    "voce": "parcial"
+   },
+   {
     "nome": "SAP S/4HANA",
     "vagas": 6,
     "pct": 7,
@@ -172,25 +196,25 @@
     "voce": "nao"
    },
    {
-    "nome": "PySpark",
-    "vagas": 5,
-    "pct": 6,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "tem"
-   },
-   {
     "nome": "Data Governance",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "obrigatorio": 4,
     "desejavel": 1,
     "voce": "parcial"
    },
    {
+    "nome": "PySpark",
+    "vagas": 5,
+    "pct": 5,
+    "obrigatorio": 4,
+    "desejavel": 1,
+    "voce": "tem"
+   },
+   {
     "nome": "Tableau",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "obrigatorio": 4,
     "desejavel": 1,
     "voce": "nao"
@@ -198,23 +222,15 @@
    {
     "nome": "Data Mapping",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "obrigatorio": 5,
     "desejavel": 0,
     "voce": "parcial"
    },
    {
-    "nome": "APIs",
-    "vagas": 5,
-    "pct": 6,
-    "obrigatorio": 3,
-    "desejavel": 2,
-    "voce": "parcial"
-   },
-   {
     "nome": "Collibra",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "obrigatorio": 2,
     "desejavel": 3,
     "voce": "nao"
@@ -222,26 +238,10 @@
    {
     "nome": "CI/CD",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "obrigatorio": 5,
     "desejavel": 0,
     "voce": "nao"
-   },
-   {
-    "nome": "PostgreSQL",
-    "vagas": 5,
-    "pct": 6,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
-    "nome": "SQL Server",
-    "vagas": 5,
-    "pct": 6,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "parcial"
    },
    {
     "nome": "BigQuery",
@@ -268,6 +268,14 @@
     "voce": "nao"
    },
    {
+    "nome": "Deduplication",
+    "vagas": 4,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "tem"
+   },
+   {
     "nome": "fuzzy matching",
     "vagas": 4,
     "pct": 4,
@@ -282,14 +290,6 @@
     "obrigatorio": 4,
     "desejavel": 0,
     "voce": "nao"
-   },
-   {
-    "nome": "Deduplication",
-    "vagas": 4,
-    "pct": 4,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "tem"
    },
    {
     "nome": "Kafka",
@@ -316,6 +316,14 @@
     "voce": "nao"
    },
    {
+    "nome": "JavaScript",
+    "vagas": 4,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "nao"
+   },
+   {
     "nome": "Delta Lake",
     "vagas": 3,
     "pct": 3,
@@ -324,19 +332,19 @@
     "voce": "parcial"
    },
    {
-    "nome": "Retrieval",
-    "vagas": 3,
-    "pct": 3,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "Amazon Neptune",
     "vagas": 3,
     "pct": 3,
     "obrigatorio": 2,
     "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Retrieval",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -396,19 +404,11 @@
     "voce": "tem"
    },
    {
-    "nome": "SAP Migration Cockpit",
+    "nome": "Excel",
     "vagas": 3,
     "pct": 3,
-    "obrigatorio": 1,
-    "desejavel": 2,
-    "voce": "nao"
-   },
-   {
-    "nome": "SAP Data Services",
-    "vagas": 3,
-    "pct": 3,
-    "obrigatorio": 2,
-    "desejavel": 1,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -420,11 +420,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Excel",
+    "nome": "SAP Data Services",
     "vagas": 3,
     "pct": 3,
-    "obrigatorio": 3,
-    "desejavel": 0,
+    "obrigatorio": 2,
+    "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "SAP Migration Cockpit",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 1,
+    "desejavel": 2,
     "voce": "nao"
    },
    {
@@ -444,7 +452,39 @@
     "voce": "nao"
    },
    {
+    "nome": "Java",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "nao"
+   },
+   {
     "nome": "Oracle",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "parcial"
+   },
+   {
+    "nome": "MySQL",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "parcial"
+   },
+   {
+    "nome": "JSON",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "parcial"
+   },
+   {
+    "nome": "REST",
     "vagas": 3,
     "pct": 3,
     "obrigatorio": 3,
@@ -484,14 +524,6 @@
     "voce": "nao"
    },
    {
-    "nome": "Entity Matching",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 0,
-    "voce": "tem"
-   },
-   {
     "nome": "graph databases",
     "vagas": 2,
     "pct": 2,
@@ -500,7 +532,15 @@
     "voce": "parcial"
    },
    {
-    "nome": "Braze",
+    "nome": "Entity Matching",
+    "vagas": 2,
+    "pct": 2,
+    "obrigatorio": 2,
+    "desejavel": 0,
+    "voce": "tem"
+   },
+   {
+    "nome": "S3",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -508,7 +548,7 @@
     "voce": "nao"
    },
    {
-    "nome": "S3",
+    "nome": "Braze",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -596,47 +636,7 @@
     "voce": "nao"
    },
    {
-    "nome": "Data Profiling",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 0,
-    "voce": "parcial"
-   },
-   {
     "nome": "Salesforce",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 1,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
-    "nome": "ServiceNow",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 1,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
-    "nome": "Microsoft Fabric",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
-    "nome": "LSMW",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 0,
-    "desejavel": 2,
-    "voce": "nao"
-   },
-   {
-    "nome": "SAP S/4HANA Migration Cockpit",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -647,8 +647,8 @@
   "familias": [
    {
     "nome": "Nuvem (AWS, Azure ou GCP)",
-    "vagas": 30,
-    "pct": 34,
+    "vagas": 32,
+    "pct": 35,
     "exemplos": [
      "AWS",
      "Azure",
@@ -661,7 +661,7 @@
    {
     "nome": "Lakehouse (Databricks, Delta, Iceberg)",
     "vagas": 23,
-    "pct": 26,
+    "pct": 25,
     "exemplos": [
      "Databricks",
      "Delta Lake",
@@ -671,8 +671,8 @@
    },
    {
     "nome": "Containers e DevOps (Docker, Kubernetes, CI/CD)",
-    "vagas": 20,
-    "pct": 22,
+    "vagas": 21,
+    "pct": 23,
     "exemplos": [
      "Git",
      "Azure DevOps",
@@ -685,7 +685,7 @@
    {
     "nome": "BI (Tableau, Power BI, Looker)",
     "vagas": 16,
-    "pct": 18,
+    "pct": 17,
     "exemplos": [
      "Power BI",
      "Tableau",
@@ -731,6 +731,15 @@
     "voce": "parcial"
    },
    {
+    "nome": "Orquestração (Airflow, Dagster, Prefect)",
+    "vagas": 6,
+    "pct": 7,
+    "exemplos": [
+     "Airflow"
+    ],
+    "voce": "parcial"
+   },
+   {
     "nome": "LLMs e IA generativa",
     "vagas": 6,
     "pct": 7,
@@ -743,18 +752,9 @@
     "voce": "parcial"
    },
    {
-    "nome": "Orquestração (Airflow, Dagster, Prefect)",
-    "vagas": 6,
-    "pct": 7,
-    "exemplos": [
-     "Airflow"
-    ],
-    "voce": "parcial"
-   },
-   {
     "nome": "Bancos de grafos (Neo4j, GraphFrames)",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "exemplos": [
      "Amazon Neptune",
      "Neo4j",
@@ -775,8 +775,8 @@
    },
    {
     "nome": "Linguagens JVM (Scala, Java)",
-    "vagas": 2,
-    "pct": 2,
+    "vagas": 3,
+    "pct": 3,
     "exemplos": [
      "Java"
     ],
@@ -787,37 +787,37 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
-     "PyTorch",
+     "Deep Learning",
      "TensorFlow",
-     "Deep Learning"
+     "PyTorch"
     ],
     "voce": "parcial"
    }
   ]
  },
  "ultimos_90_dias": {
-  "vagas_analisadas": 89,
+  "vagas_analisadas": 92,
   "ranking": [
    {
     "nome": "SQL",
-    "vagas": 54,
-    "pct": 61,
-    "obrigatorio": 49,
+    "vagas": 57,
+    "pct": 62,
+    "obrigatorio": 52,
     "desejavel": 5,
     "voce": "parcial"
    },
    {
     "nome": "Python",
-    "vagas": 39,
-    "pct": 44,
-    "obrigatorio": 30,
+    "vagas": 41,
+    "pct": 45,
+    "obrigatorio": 32,
     "desejavel": 9,
     "voce": "tem"
    },
    {
     "nome": "Databricks",
     "vagas": 22,
-    "pct": 25,
+    "pct": 24,
     "obrigatorio": 14,
     "desejavel": 8,
     "voce": "nao"
@@ -825,23 +825,23 @@
    {
     "nome": "ETL",
     "vagas": 22,
-    "pct": 25,
+    "pct": 24,
     "obrigatorio": 22,
     "desejavel": 0,
     "voce": "tem"
    },
    {
     "nome": "AWS",
-    "vagas": 16,
-    "pct": 18,
-    "obrigatorio": 9,
-    "desejavel": 7,
+    "vagas": 18,
+    "pct": 20,
+    "obrigatorio": 10,
+    "desejavel": 8,
     "voce": "nao"
    },
    {
     "nome": "Power BI",
     "vagas": 16,
-    "pct": 18,
+    "pct": 17,
     "obrigatorio": 12,
     "desejavel": 4,
     "voce": "nao"
@@ -849,23 +849,23 @@
    {
     "nome": "Data Quality",
     "vagas": 14,
-    "pct": 16,
+    "pct": 15,
     "obrigatorio": 11,
     "desejavel": 3,
     "voce": "tem"
    },
    {
     "nome": "Azure",
-    "vagas": 13,
+    "vagas": 14,
     "pct": 15,
     "obrigatorio": 9,
-    "desejavel": 4,
+    "desejavel": 5,
     "voce": "nao"
    },
    {
     "nome": "Spark",
     "vagas": 13,
-    "pct": 15,
+    "pct": 14,
     "obrigatorio": 12,
     "desejavel": 1,
     "voce": "tem"
@@ -887,20 +887,20 @@
     "voce": "nao"
    },
    {
+    "nome": "GCP",
+    "vagas": 9,
+    "pct": 10,
+    "obrigatorio": 7,
+    "desejavel": 2,
+    "voce": "nao"
+   },
+   {
     "nome": "Git",
     "vagas": 8,
     "pct": 9,
     "obrigatorio": 6,
     "desejavel": 2,
     "voce": "parcial"
-   },
-   {
-    "nome": "GCP",
-    "vagas": 8,
-    "pct": 9,
-    "obrigatorio": 7,
-    "desejavel": 1,
-    "voce": "nao"
    },
    {
     "nome": "modelagem de dados",
@@ -925,6 +925,22 @@
     "obrigatorio": 3,
     "desejavel": 4,
     "voce": "nao"
+   },
+   {
+    "nome": "PostgreSQL",
+    "vagas": 7,
+    "pct": 8,
+    "obrigatorio": 6,
+    "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "SQL Server",
+    "vagas": 7,
+    "pct": 8,
+    "obrigatorio": 6,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "dbt",
@@ -959,6 +975,14 @@
     "voce": "nao"
    },
    {
+    "nome": "APIs",
+    "vagas": 6,
+    "pct": 7,
+    "obrigatorio": 4,
+    "desejavel": 2,
+    "voce": "parcial"
+   },
+   {
     "nome": "SAP S/4HANA",
     "vagas": 6,
     "pct": 7,
@@ -967,25 +991,25 @@
     "voce": "nao"
    },
    {
-    "nome": "PySpark",
-    "vagas": 5,
-    "pct": 6,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "tem"
-   },
-   {
     "nome": "Data Governance",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "obrigatorio": 4,
     "desejavel": 1,
     "voce": "parcial"
    },
    {
+    "nome": "PySpark",
+    "vagas": 5,
+    "pct": 5,
+    "obrigatorio": 4,
+    "desejavel": 1,
+    "voce": "tem"
+   },
+   {
     "nome": "Tableau",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "obrigatorio": 4,
     "desejavel": 1,
     "voce": "nao"
@@ -993,23 +1017,15 @@
    {
     "nome": "Data Mapping",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "obrigatorio": 5,
     "desejavel": 0,
     "voce": "parcial"
    },
    {
-    "nome": "APIs",
-    "vagas": 5,
-    "pct": 6,
-    "obrigatorio": 3,
-    "desejavel": 2,
-    "voce": "parcial"
-   },
-   {
     "nome": "Collibra",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "obrigatorio": 2,
     "desejavel": 3,
     "voce": "nao"
@@ -1017,26 +1033,10 @@
    {
     "nome": "CI/CD",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "obrigatorio": 5,
     "desejavel": 0,
     "voce": "nao"
-   },
-   {
-    "nome": "PostgreSQL",
-    "vagas": 5,
-    "pct": 6,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
-    "nome": "SQL Server",
-    "vagas": 5,
-    "pct": 6,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "parcial"
    },
    {
     "nome": "BigQuery",
@@ -1063,6 +1063,14 @@
     "voce": "nao"
    },
    {
+    "nome": "Deduplication",
+    "vagas": 4,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "tem"
+   },
+   {
     "nome": "fuzzy matching",
     "vagas": 4,
     "pct": 4,
@@ -1077,14 +1085,6 @@
     "obrigatorio": 4,
     "desejavel": 0,
     "voce": "nao"
-   },
-   {
-    "nome": "Deduplication",
-    "vagas": 4,
-    "pct": 4,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "tem"
    },
    {
     "nome": "Kafka",
@@ -1111,6 +1111,14 @@
     "voce": "nao"
    },
    {
+    "nome": "JavaScript",
+    "vagas": 4,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "nao"
+   },
+   {
     "nome": "Delta Lake",
     "vagas": 3,
     "pct": 3,
@@ -1119,19 +1127,19 @@
     "voce": "parcial"
    },
    {
-    "nome": "Retrieval",
-    "vagas": 3,
-    "pct": 3,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "Amazon Neptune",
     "vagas": 3,
     "pct": 3,
     "obrigatorio": 2,
     "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Retrieval",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -1191,19 +1199,11 @@
     "voce": "tem"
    },
    {
-    "nome": "SAP Migration Cockpit",
+    "nome": "Excel",
     "vagas": 3,
     "pct": 3,
-    "obrigatorio": 1,
-    "desejavel": 2,
-    "voce": "nao"
-   },
-   {
-    "nome": "SAP Data Services",
-    "vagas": 3,
-    "pct": 3,
-    "obrigatorio": 2,
-    "desejavel": 1,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -1215,11 +1215,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Excel",
+    "nome": "SAP Data Services",
     "vagas": 3,
     "pct": 3,
-    "obrigatorio": 3,
-    "desejavel": 0,
+    "obrigatorio": 2,
+    "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "SAP Migration Cockpit",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 1,
+    "desejavel": 2,
     "voce": "nao"
    },
    {
@@ -1239,7 +1247,39 @@
     "voce": "nao"
    },
    {
+    "nome": "Java",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "nao"
+   },
+   {
     "nome": "Oracle",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "parcial"
+   },
+   {
+    "nome": "MySQL",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "parcial"
+   },
+   {
+    "nome": "JSON",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "parcial"
+   },
+   {
+    "nome": "REST",
     "vagas": 3,
     "pct": 3,
     "obrigatorio": 3,
@@ -1279,14 +1319,6 @@
     "voce": "nao"
    },
    {
-    "nome": "Entity Matching",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 0,
-    "voce": "tem"
-   },
-   {
     "nome": "graph databases",
     "vagas": 2,
     "pct": 2,
@@ -1295,7 +1327,15 @@
     "voce": "parcial"
    },
    {
-    "nome": "Braze",
+    "nome": "Entity Matching",
+    "vagas": 2,
+    "pct": 2,
+    "obrigatorio": 2,
+    "desejavel": 0,
+    "voce": "tem"
+   },
+   {
+    "nome": "S3",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -1303,7 +1343,7 @@
     "voce": "nao"
    },
    {
-    "nome": "S3",
+    "nome": "Braze",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -1391,47 +1431,7 @@
     "voce": "nao"
    },
    {
-    "nome": "Data Profiling",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 0,
-    "voce": "parcial"
-   },
-   {
     "nome": "Salesforce",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 1,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
-    "nome": "ServiceNow",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 1,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
-    "nome": "Microsoft Fabric",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
-    "nome": "LSMW",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 0,
-    "desejavel": 2,
-    "voce": "nao"
-   },
-   {
-    "nome": "SAP S/4HANA Migration Cockpit",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -1442,8 +1442,8 @@
   "familias": [
    {
     "nome": "Nuvem (AWS, Azure ou GCP)",
-    "vagas": 30,
-    "pct": 34,
+    "vagas": 32,
+    "pct": 35,
     "exemplos": [
      "AWS",
      "Azure",
@@ -1456,7 +1456,7 @@
    {
     "nome": "Lakehouse (Databricks, Delta, Iceberg)",
     "vagas": 23,
-    "pct": 26,
+    "pct": 25,
     "exemplos": [
      "Databricks",
      "Delta Lake",
@@ -1466,8 +1466,8 @@
    },
    {
     "nome": "Containers e DevOps (Docker, Kubernetes, CI/CD)",
-    "vagas": 20,
-    "pct": 22,
+    "vagas": 21,
+    "pct": 23,
     "exemplos": [
      "Git",
      "Azure DevOps",
@@ -1480,7 +1480,7 @@
    {
     "nome": "BI (Tableau, Power BI, Looker)",
     "vagas": 16,
-    "pct": 18,
+    "pct": 17,
     "exemplos": [
      "Power BI",
      "Tableau",
@@ -1526,6 +1526,15 @@
     "voce": "parcial"
    },
    {
+    "nome": "Orquestração (Airflow, Dagster, Prefect)",
+    "vagas": 6,
+    "pct": 7,
+    "exemplos": [
+     "Airflow"
+    ],
+    "voce": "parcial"
+   },
+   {
     "nome": "LLMs e IA generativa",
     "vagas": 6,
     "pct": 7,
@@ -1538,18 +1547,9 @@
     "voce": "parcial"
    },
    {
-    "nome": "Orquestração (Airflow, Dagster, Prefect)",
-    "vagas": 6,
-    "pct": 7,
-    "exemplos": [
-     "Airflow"
-    ],
-    "voce": "parcial"
-   },
-   {
     "nome": "Bancos de grafos (Neo4j, GraphFrames)",
     "vagas": 5,
-    "pct": 6,
+    "pct": 5,
     "exemplos": [
      "Amazon Neptune",
      "Neo4j",
@@ -1570,8 +1570,8 @@
    },
    {
     "nome": "Linguagens JVM (Scala, Java)",
-    "vagas": 2,
-    "pct": 2,
+    "vagas": 3,
+    "pct": 3,
     "exemplos": [
      "Java"
     ],
@@ -1582,9 +1582,9 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
-     "PyTorch",
+     "Deep Learning",
      "TensorFlow",
-     "Deep Learning"
+     "PyTorch"
     ],
     "voce": "parcial"
    }
@@ -1807,7 +1807,7 @@
     "pct": 6,
     "obrigatorio": 6,
     "desejavel": 9,
-    "voce": "pendente"
+    "voce": "parcial"
    },
    {
     "nome": "Looker",
@@ -2146,20 +2146,20 @@
     "voce": "parcial"
    },
    {
-    "nome": "NoSQL",
-    "vagas": 6,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 4,
-    "voce": "tem"
-   },
-   {
     "nome": "Dataform",
     "vagas": 6,
     "pct": 2,
     "obrigatorio": 4,
     "desejavel": 2,
     "voce": "pendente"
+   },
+   {
+    "nome": "NoSQL",
+    "vagas": 6,
+    "pct": 2,
+    "obrigatorio": 2,
+    "desejavel": 4,
+    "voce": "tem"
    },
    {
     "nome": "Vertex AI",
@@ -2403,37 +2403,37 @@
   ]
  },
  "ganhos": {
-  "cobertura_atual": 39.6,
+  "cobertura_atual": 39.1,
   "vagas_completas_hoje": 3,
-  "vagas_analisadas": 89,
+  "vagas_analisadas": 92,
   "habilidades": [
    {
     "nome": "SQL",
-    "ganho_cobertura": 6.2,
+    "ganho_cobertura": 6.1,
     "vagas_completas_a_mais": 9,
     "voce": "parcial",
-    "pct_nicho": 61
+    "pct_nicho": 62
    },
    {
     "nome": "Power BI",
-    "ganho_cobertura": 4.1,
+    "ganho_cobertura": 4.0,
     "vagas_completas_a_mais": 1,
     "voce": "nao",
-    "pct_nicho": 18
+    "pct_nicho": 17
    },
    {
     "nome": "Databricks",
-    "ganho_cobertura": 3.2,
+    "ganho_cobertura": 3.1,
     "vagas_completas_a_mais": 1,
     "voce": "nao",
-    "pct_nicho": 25
+    "pct_nicho": 24
    },
    {
     "nome": "AWS",
-    "ganho_cobertura": 1.9,
+    "ganho_cobertura": 2.0,
     "vagas_completas_a_mais": 0,
     "voce": "nao",
-    "pct_nicho": 18
+    "pct_nicho": 20
    },
    {
     "nome": "SAP",
@@ -2447,7 +2447,7 @@
     "ganho_cobertura": 1.4,
     "vagas_completas_a_mais": 0,
     "voce": "nao",
-    "pct_nicho": 9
+    "pct_nicho": 10
    },
    {
     "nome": "Azure",
@@ -2475,7 +2475,14 @@
     "ganho_cobertura": 0.9,
     "vagas_completas_a_mais": 0,
     "voce": "nao",
-    "pct_nicho": 6
+    "pct_nicho": 5
+   },
+   {
+    "nome": "PostgreSQL",
+    "ganho_cobertura": 0.8,
+    "vagas_completas_a_mais": 1,
+    "voce": "nao",
+    "pct_nicho": 8
    },
    {
     "nome": "Azure DevOps",
@@ -2492,25 +2499,11 @@
     "pct_nicho": 8
    },
    {
-    "nome": "PostgreSQL",
-    "ganho_cobertura": 0.7,
-    "vagas_completas_a_mais": 1,
-    "voce": "nao",
-    "pct_nicho": 6
-   },
-   {
     "nome": "CI/CD",
     "ganho_cobertura": 0.7,
     "vagas_completas_a_mais": 0,
     "voce": "nao",
-    "pct_nicho": 6
-   },
-   {
-    "nome": "Excel",
-    "ganho_cobertura": 0.7,
-    "vagas_completas_a_mais": 0,
-    "voce": "nao",
-    "pct_nicho": 3
+    "pct_nicho": 5
    },
    {
     "nome": "modelagem de dados",
@@ -2524,21 +2517,14 @@
     "ganho_cobertura": 0.6,
     "vagas_completas_a_mais": 0,
     "voce": "parcial",
-    "pct_nicho": 6
+    "pct_nicho": 7
    },
    {
-    "nome": "SAP Data Services",
+    "nome": "Excel",
     "ganho_cobertura": 0.6,
     "vagas_completas_a_mais": 0,
     "voce": "nao",
     "pct_nicho": 3
-   },
-   {
-    "nome": "Git",
-    "ganho_cobertura": 0.5,
-    "vagas_completas_a_mais": 0,
-    "voce": "parcial",
-    "pct_nicho": 9
    },
    {
     "nome": "dbt",
@@ -2552,7 +2538,7 @@
     "ganho_cobertura": 0.5,
     "vagas_completas_a_mais": 0,
     "voce": "parcial",
-    "pct_nicho": 6
+    "pct_nicho": 5
    },
    {
     "nome": "BigQuery",
@@ -2562,11 +2548,25 @@
     "pct_nicho": 4
    },
    {
-    "nome": "Microsoft Fabric",
+    "nome": "SAP Data Services",
     "ganho_cobertura": 0.5,
     "vagas_completas_a_mais": 0,
     "voce": "nao",
-    "pct_nicho": 2
+    "pct_nicho": 3
+   },
+   {
+    "nome": "Git",
+    "ganho_cobertura": 0.4,
+    "vagas_completas_a_mais": 0,
+    "voce": "parcial",
+    "pct_nicho": 9
+   },
+   {
+    "nome": "SQL Server",
+    "ganho_cobertura": 0.4,
+    "vagas_completas_a_mais": 0,
+    "voce": "parcial",
+    "pct_nicho": 8
    },
    {
     "nome": "Snowflake",
@@ -2576,41 +2576,41 @@
     "pct_nicho": 7
    },
    {
-    "nome": "Collibra",
+    "nome": "MarTech",
     "ganho_cobertura": 0.4,
     "vagas_completas_a_mais": 0,
     "voce": "nao",
-    "pct_nicho": 6
+    "pct_nicho": 4
    }
   ],
   "familias": [
    {
     "nome": "Nuvem (AWS, Azure ou GCP)",
-    "ganho_cobertura": 5.3,
+    "ganho_cobertura": 5.5,
     "vagas_completas_a_mais": 0,
     "voce": "nao",
-    "pct_nicho": 34
+    "pct_nicho": 35
    },
    {
     "nome": "BI (Tableau, Power BI, Looker)",
-    "ganho_cobertura": 5.2,
+    "ganho_cobertura": 5.0,
     "vagas_completas_a_mais": 1,
     "voce": "nao",
-    "pct_nicho": 18
+    "pct_nicho": 17
    },
    {
     "nome": "Lakehouse (Databricks, Delta, Iceberg)",
-    "ganho_cobertura": 3.7,
+    "ganho_cobertura": 3.5,
     "vagas_completas_a_mais": 1,
     "voce": "parcial",
-    "pct_nicho": 26
+    "pct_nicho": 25
    },
    {
     "nome": "Containers e DevOps (Docker, Kubernetes, CI/CD)",
-    "ganho_cobertura": 2.3,
+    "ganho_cobertura": 2.2,
     "vagas_completas_a_mais": 0,
     "voce": "parcial",
-    "pct_nicho": 22
+    "pct_nicho": 23
    },
    {
     "nome": "Data warehouse na nuvem (Snowflake, BigQuery, Redshift)",
@@ -2645,7 +2645,7 @@
     "ganho_cobertura": 0.6,
     "vagas_completas_a_mais": 0,
     "voce": "parcial",
-    "pct_nicho": 6
+    "pct_nicho": 5
    },
    {
     "nome": "Orquestração (Airflow, Dagster, Prefect)",
@@ -2663,14 +2663,14 @@
    },
    {
     "nome": "Linguagens JVM (Scala, Java)",
-    "ganho_cobertura": 0.2,
+    "ganho_cobertura": 0.3,
     "vagas_completas_a_mais": 0,
     "voce": "nao",
-    "pct_nicho": 2
+    "pct_nicho": 3
    },
    {
     "nome": "Deep learning (PyTorch, TensorFlow)",
-    "ganho_cobertura": 0.2,
+    "ganho_cobertura": 0.1,
     "vagas_completas_a_mais": 0,
     "voce": "parcial",
     "pct_nicho": 1
@@ -2684,18 +2684,18 @@
   ],
   [
    "senior",
-   29
+   30
   ],
   [
    "pleno",
-   9
-  ],
-  [
-   "staff/principal",
-   2
+   10
   ],
   [
    "junior",
+   3
+  ],
+  [
+   "staff/principal",
    2
   ],
   [
@@ -2714,7 +2714,7 @@
   ],
   [
    "hibrido",
-   16
+   19
   ],
   [
    "presencial",

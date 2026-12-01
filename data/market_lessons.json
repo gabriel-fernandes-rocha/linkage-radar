@@ -1,5 +1,54 @@
 [
  {
+  "data": "2026-12-01",
+  "habilidade": "Docker",
+  "pct_vagas": 2,
+  "nivel_atual": "nao",
+  "o_que_e": "Docker é uma plataforma de containerização que empacota uma aplicação e todas as suas dependências (bibliotecas, versão de Python, configs) em uma unidade isolada e portátil chamada container. Isso garante que o código rode igual no laptop do dev, no servidor de teste e em produção. Para engenheiros de dados, é a forma padrão de empacotar pipelines Spark, APIs de matching, serviços Elasticsearch e notebooks para reprodutibilidade.",
+  "por_que_pedem": "Vagas de entity resolution e MDM frequentemente envolvem deploy de serviços (ex: API de linkage, Elasticsearch, Splink em batch) em ambientes de nuvem ou clusters compartilhados. Docker aparece como desejável porque empregadores querem gente que consiga empacotar seu pipeline sem depender do time de infra para cada ajuste, e porque facilita rodar Elasticsearch localmente para testes, uma ferramenta que você já usa.",
+  "ponte_com_o_que_voce_sabe": "Você já roda Elasticsearch, que tipicamente é distribuído via imagem Docker oficial, e provavelmente já usou algum container sem perceber (ex: ambientes de curso, docker-compose do próprio Elasticsearch). Seu domínio de Spark e Python te dá a parte difícil (lógica do pipeline); falta só aprender a embrulhar isso em um Dockerfile e orquestrar com docker-compose, o que é mecânico e rápido de aprender.",
+  "minimo_para_ficar_apto": [
+   "Entender a diferença entre imagem e container, e entre Docker e máquina virtual",
+   "Escrever um Dockerfile simples para uma aplicação Python (instalar deps, copiar código, definir entrypoint)",
+   "Usar docker-compose para subir múltiplos serviços juntos (ex: app Python + Elasticsearch)",
+   "Saber comandos básicos: build, run, exec, logs, ps, volumes para persistência de dados",
+   "Entender por que se usa Docker em pipelines de dados (reprodutibilidade, isolamento de dependências)"
+  ],
+  "plano_rapido": [
+   "2h: assistir um tutorial introdutório de Docker (conceitos de imagem, container, Dockerfile)",
+   "2h: instalar Docker Desktop e rodar containers prontos (ex: imagem oficial do Elasticsearch, postgres)",
+   "3h: criar um Dockerfile para uma aplicação Python simples sua (ex: um script de matching com RapidFuzz) e buildar/rodar localmente",
+   "2h: criar um docker-compose.yml juntando sua app Python com Elasticsearch, testando comunicação entre containers",
+   "1h: revisar comandos de volumes e redes para persistir dados e portas entre containers"
+  ],
+  "mini_projeto": "Empacote um mini pipeline de entity resolution: um container com Elasticsearch (para indexar registros) e outro container Python rodando um script que faz blocking e scoring com RapidFuzz/Splink, orquestrados via docker-compose. Documente no README como subir tudo com um único comando 'docker-compose up'.",
+  "como_colocar_no_curriculo": "Empacotei componentes de pipeline de entity resolution (Elasticsearch, scripts Python de matching) em containers Docker orquestrados via docker-compose, garantindo ambientes reprodutíveis para desenvolvimento e testes.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre uma imagem e um container Docker?",
+    "resposta": "A imagem é um template imutável (código, dependências, configs) e o container é uma instância em execução dessa imagem, isolada do sistema host mas compartilhando o kernel do SO."
+   },
+   {
+    "pergunta": "Por que usar Docker em vez de uma máquina virtual?",
+    "resposta": "Containers são mais leves porque compartilham o kernel do host em vez de virtualizar hardware completo, o que resulta em start mais rápido e menor consumo de recursos, mantendo isolamento de dependências."
+   },
+   {
+    "pergunta": "Como você garantiria que dados do Elasticsearch persistam mesmo se o container for removido?",
+    "resposta": "Usando volumes Docker (named volumes ou bind mounts) mapeados para o diretório de dados do Elasticsearch, assim os dados ficam fora do ciclo de vida do container."
+   },
+   {
+    "pergunta": "Como vários containers (ex: app e banco) se comunicam no Docker?",
+    "resposta": "Através de uma rede Docker compartilhada, geralmente criada automaticamente pelo docker-compose, onde cada serviço é acessível pelo nome definido no compose como hostname."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Docker Official Documentation (docs.docker.com)",
+   "Docker Curriculum (docker-curriculum.com), tutorial introdutório muito usado",
+   "Documentação oficial da imagem Elasticsearch no Docker Hub",
+   "Curso 'Docker for Beginners' no site oficial da Docker"
+  ]
+ },
+ {
   "data": "2026-11-30",
   "habilidade": "DynamoDB",
   "pct_vagas": 1,

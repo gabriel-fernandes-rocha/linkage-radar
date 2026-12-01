@@ -183,6 +183,11 @@
   "nivel": "parcial",
   "nome": "APIs"
  },
+ "apis .net": {
+  "motivo": "sem evidência de .NET no currículo",
+  "nivel": "nao",
+  "nome": "APIs .NET"
+ },
  "applied statistics": {
   "motivo": "estatística básica usada em matching probabilístico",
   "nivel": "tem",
@@ -202,6 +207,11 @@
   "motivo": "sem evidência",
   "nivel": "nao",
   "nome": "ASP"
+ },
+ "asp.net core": {
+  "motivo": "não mencionado, stack é Python/Spark",
+  "nivel": "nao",
+  "nome": "ASP.NET Core"
  },
  "ataccama": {
   "motivo": "Ferramenta específica não mencionada",
@@ -348,6 +358,11 @@
   "nivel": "nao",
   "nome": "B2B company data"
  },
+ "b2b firmographic data": {
+  "motivo": "Sem evidência, domínio é saúde pública",
+  "nivel": "nao",
+  "nome": "B2B firmographic data"
+ },
  "bamboohr": {
   "motivo": "nunca usado, sem relação",
   "nivel": "nao",
@@ -407,6 +422,11 @@
   "motivo": "sem evidência de uso de BigQuery",
   "nivel": "nao",
   "nome": "BigQuery"
+ },
+ "bigquery graph": {
+  "motivo": "Sem evidência de uso de BigQuery",
+  "nivel": "nao",
+  "nome": "BigQuery Graph"
  },
  "bitbucket": {
   "motivo": "usa Git, ferramenta próxima",
@@ -598,6 +618,11 @@
   "nivel": "nao",
   "nome": "cloud"
  },
+ "cloud data warehouse": {
+  "motivo": "tem DW/SQL, não cloud específico",
+  "nivel": "parcial",
+  "nome": "Cloud Data Warehouse"
+ },
  "cloud integration": {
   "motivo": "Sem evidência de cloud no currículo",
   "nivel": "nao",
@@ -682,6 +707,16 @@
   "motivo": "Trabalha com integração de diferentes bases de dados",
   "nivel": "parcial",
   "nome": "crosswalks"
+ },
+ "css": {
+  "motivo": "sem evidência de front-end",
+  "nivel": "nao",
+  "nome": "CSS"
+ },
+ "css3": {
+  "motivo": "sem evidência de front-end",
+  "nivel": "nao",
+  "nome": "CSS3"
  },
  "ctv": {
   "motivo": "sem relação com connected TV",
@@ -868,6 +903,11 @@
   "nivel": "nao",
   "nome": "data observability dashboards"
  },
+ "data orchestration": {
+  "motivo": "constrói pipelines, sem ferramenta orquestração citada",
+  "nivel": "parcial",
+  "nome": "Data Orchestration"
+ },
  "data pipelines": {
   "motivo": "Constrói e mantém pipelines de resolução de entidades em produção",
   "nivel": "tem",
@@ -967,6 +1007,11 @@
   "motivo": "usa Spark, próximo do ecossistema Databricks",
   "nivel": "parcial",
   "nome": "Databricks Genie"
+ },
+ "databricks ml": {
+  "motivo": "Usa Spark/ML, falta Databricks específico",
+  "nivel": "parcial",
+  "nome": "Databricks ML"
  },
  "databricks sql": {
   "motivo": "nenhum uso de Databricks SQL mencionado",
@@ -1093,6 +1138,11 @@
   "nivel": "tem",
   "nome": "Deterministic Matching"
  },
+ "devops": {
+  "motivo": "pipelines/automação próximos, mas sem CI/CD explícito",
+  "nivel": "parcial",
+  "nome": "DevOps"
+ },
  "dgl": {
   "motivo": "sem evidência deep learning grafos",
   "nivel": "nao",
@@ -1167,6 +1217,11 @@
   "motivo": "sem evidência de NoSQL além de Elasticsearch",
   "nivel": "nao",
   "nome": "DynamoDB"
+ },
+ "ec2": {
+  "motivo": "sem evidência de AWS/EC2",
+  "nivel": "nao",
+  "nome": "EC2"
  },
  "ecs": {
   "motivo": "sem uso AWS",
@@ -1703,6 +1758,16 @@
   "nivel": "parcial",
   "nome": "householding"
  },
+ "html": {
+  "motivo": "sem evidência de front-end",
+  "nivel": "nao",
+  "nome": "HTML"
+ },
+ "html5": {
+  "motivo": "sem evidência de front-end",
+  "nivel": "nao",
+  "nome": "HTML5"
+ },
  "hubspot": {
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
@@ -1792,6 +1857,11 @@
   "motivo": "sem evidência de Informatica Cloud",
   "nivel": "nao",
   "nome": "IICS"
+ },
+ "iis": {
+  "motivo": "sem evidência de servidores Windows/IIS",
+  "nivel": "nao",
+  "nome": "IIS"
  },
  "infoporter": {
   "motivo": "Nenhuma experiência ou menção ao Infoporter",
@@ -1977,6 +2047,11 @@
   "motivo": "Nenhuma referência no currículo",
   "nivel": "nao",
   "nome": "Kubernetes"
+ },
+ "lakehouse": {
+  "motivo": "experiência com data lake/warehouse próxima",
+  "nivel": "parcial",
+  "nome": "Lakehouse"
  },
  "lambda": {
   "motivo": "sem evidência de AWS Lambda",
@@ -2323,6 +2398,11 @@
   "nivel": "nao",
   "nome": "MuleSoft Certified Developer"
  },
+ "mvc": {
+  "motivo": "sem evidência de frameworks web MVC",
+  "nivel": "nao",
+  "nome": "MVC"
+ },
  "mysql": {
   "motivo": "domina SQL, fácil adaptação",
   "nivel": "parcial",
@@ -2543,6 +2623,11 @@
   "nivel": "nao",
   "nome": "Phoenix"
  },
+ "php": {
+  "motivo": "sem evidência de PHP no currículo",
+  "nivel": "nao",
+  "nome": "PHP"
+ },
  "piano": {
   "motivo": "sem evidência",
   "nivel": "nao",
@@ -2658,6 +2743,11 @@
   "nivel": "tem",
   "nome": "Probabilistic matching"
  },
+ "probabilistic matching frameworks": {
+  "motivo": "Usa Splink, matching probabilístico em produção",
+  "nivel": "tem",
+  "nome": "Probabilistic Matching Frameworks"
+ },
  "probabilistic record linkage": {
   "motivo": "Experiência direta em produção com matching probabilístico",
   "nivel": "tem",
@@ -2712,6 +2802,11 @@
   "motivo": "sem evidência de serialização Protobuf",
   "nivel": "nao",
   "nome": "Protobuf"
+ },
+ "pub/sub": {
+  "motivo": "Sem evidência de mensageria/streaming",
+  "nivel": "nao",
+  "nome": "Pub/Sub"
  },
  "publish/subscribe": {
   "motivo": "sem evidência de mensageria pub/sub no currículo",
@@ -2887,6 +2982,11 @@
   "motivo": "sem menção direta a APIs REST",
   "nivel": "nao",
   "nome": "REST APIs"
+ },
+ "retail domain experience": {
+  "motivo": "Experiência é em saúde pública",
+  "nivel": "nao",
+  "nome": "Retail domain experience"
  },
  "retrieval": {
   "motivo": "blocking/indexação próximo de retrieval de dados",
@@ -3213,10 +3313,20 @@
   "nivel": "nao",
   "nome": "spaCy"
  },
+ "spanner graph": {
+  "motivo": "Sem evidência de Spanner ou grafos",
+  "nivel": "nao",
+  "nome": "Spanner Graph"
+ },
  "spark": {
   "motivo": "usa Spark em produção",
   "nivel": "tem",
   "nome": "Spark"
+ },
+ "spark mllib": {
+  "motivo": "Domina Spark e scikit-learn, falta MLlib específico",
+  "nivel": "parcial",
+  "nome": "Spark MLlib"
  },
  "sparksql": {
   "motivo": "utiliza Spark, inclui SparkSQL nas pipelines",
@@ -3302,6 +3412,11 @@
   "motivo": "conceitos MDM próximos, mas não usa Stibo",
   "nivel": "parcial",
   "nome": "Stibo Systems"
+ },
+ "streaming": {
+  "motivo": "Pipelines são em lote, não streaming",
+  "nivel": "nao",
+  "nome": "Streaming"
  },
  "structured output": {
   "motivo": "pipelines estruturados, não explícito em LLM",
@@ -3512,6 +3627,11 @@
   "motivo": "sem evidência, só scikit-learn/Jupyter local",
   "nivel": "nao",
   "nome": "Vertex AI"
+ },
+ "warehouse-to-lakehouse migration": {
+  "motivo": "Conhece Data Warehouse/Lake, sem migração explícita",
+  "nivel": "parcial",
+  "nome": "Warehouse-to-lakehouse migration"
  },
  "weaviate": {
   "motivo": "similar a Elasticsearch/vector search",
