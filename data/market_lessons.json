@@ -1,5 +1,55 @@
 [
  {
+  "data": "2026-12-02",
+  "habilidade": "Master Data Management",
+  "pct_vagas": 14,
+  "nivel_atual": "parcial",
+  "o_que_e": "Master Data Management (MDM) é a disciplina e o conjunto de processos/ferramentas para criar e manter uma versão única, confiável e governada dos dados mestres de uma organização (clientes, produtos, fornecedores etc). Envolve modelagem de dados mestres, golden record, governança, qualidade de dados, survivorship (regras de sobrevivência de atributos) e integração com sistemas downstream. Entity resolution é o núcleo técnico do MDM, mas MDM vai além: inclui governança, stewardship, arquitetura (hub centralizado, registry, coexistence) e processos organizacionais.",
+  "por_que_pedem": "Vagas de ER/linkage que mencionam MDM querem alguém que entenda o contexto de negócio maior em que o matching se insere: não basta encontrar duplicatas, é preciso decidir qual registro 'vence' (survivorship), governar mudanças, garantir auditabilidade e integrar o golden record com CRMs, data warehouses e aplicações. Empresas como Databricks, Reltio, Informatica MDM e Tamr esperam que o candidato fale a língua de arquitetura MDM (hub, registry, golden record, stewardship) mesmo que a implementação técnica seja feita com ferramentas de ER.",
+  "ponte_com_o_que_voce_sabe": "Você já construiu o coração técnico do MDM: pipelines de normalização, blocking, scoring e classificação em produção com bilhões de registros usando Splink e Elasticsearch. O que falta é a camada conceitual e de governança: como transformar seus clusters de entidades resolvidas em um 'golden record' com regras de survivorship, como expor isso como serviço (registry/hub) e como justificar decisões de governança de dados para auditoria e compliance (algo que você já tangencia trabalhando com dados de saúde e registro civil).",
+  "minimo_para_ficar_apto": [
+   "Saber explicar os 3 estilos de arquitetura MDM: Registry, Consolidation e Centralized Hub (Coexistence)",
+   "Entender e saber explicar 'survivorship rules' (regras de sobrevivência) e como aplicá-las a partir de clusters já resolvidos",
+   "Conhecer o conceito de Golden Record e Data Stewardship",
+   "Saber citar e comparar ao menos 2 ferramentas de mercado (Informatica MDM, Reltio, Tamr, Profisee ou Databricks com Unity Catalog)",
+   "Entender como MDM se conecta a Data Governance, Data Quality e Master Data lifecycle (criar, atualizar, mesclar, arquivar)"
+  ],
+  "plano_rapido": [
+   "2h: ler overview de MDM architecture styles (Registry vs Consolidation vs Centralized) em artigos da Gartner/Informatica/Profisee",
+   "2h: estudar conceito de Golden Record e Survivorship Rules com exemplos práticos",
+   "3h: assistir vídeo/curso introdutório sobre MDM (Coursera ou YouTube de Informatica/Reltio) focando em terminologia e processos de governança",
+   "2h: mapear seu pipeline Splink atual em termos de arquitetura MDM (onde entra ingestão, matching, golden record, stewardship) para criar seu próprio vocabulário de resposta",
+   "1h: revisar como Databricks posiciona Unity Catalog + Delta Live Tables como base de MDM moderno, já que aparece em vaga específica"
+  ],
+  "mini_projeto": "Pegue seu pipeline de record linkage existente (ou um dataset público tipo febrl/Abt-Buy) e estenda-o para virar um mini-MDM: após o clustering do Splink, implemente uma camada de survivorship (regras de prioridade por fonte/completude/recência) para gerar um golden record por entidade, grave isso em uma tabela versionada (Delta Lake) com histórico de merges, e documente o fluxo como se fosse uma arquitetura de Registry MDM, incluindo um diagrama simples da arquitetura.",
+  "como_colocar_no_curriculo": "Projetei e implementei pipeline de resolução de entidades em escala (bilhões de registros) com geração de golden records e regras de survivorship, aplicando conceitos de arquitetura MDM (Registry/Consolidation) sobre stack Spark, Splink e Elasticsearch.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre Registry, Consolidation e Centralized Hub em arquitetura MDM?",
+    "resposta": "Registry mantém apenas referências/IDs para os sistemas de origem sem copiar os dados, usado para visão unificada sem duplicar storage. Consolidation copia e consolida os dados num hub central apenas para leitura/análise (o dado mestre ainda é mantido nos sistemas de origem). Centralized Hub (Coexistence) centraliza a criação e atualização do dado mestre, que depois é distribuído de volta para os sistemas transacionais, sendo o modelo mais completo e mais caro de implementar."
+   },
+   {
+    "pergunta": "O que são survivorship rules e como você as aplicaria após o record linkage?",
+    "resposta": "São regras que definem qual valor de atributo 'sobrevive' quando múltiplos registros são identificados como a mesma entidade, geralmente baseadas em prioridade de fonte, completude, recência ou confiança do dado. Na prática, após o Splink gerar os clusters, eu aplicaria regras determinísticas (ex: prioridade por sistema de origem, timestamp mais recente, menor número de nulos) para montar o golden record."
+   },
+   {
+    "pergunta": "Como você garantiria governança e auditabilidade no processo de MDM?",
+    "resposta": "Mantendo um log versionado de todas as decisões de merge/split, com rastreabilidade de qual registro originou qual atributo no golden record, usando ferramentas como Delta Lake para time travel, e definindo papéis de data steward responsáveis por revisar casos ambíguos sinalizados pelo pipeline de matching."
+   },
+   {
+    "pergunta": "Qual a relação entre MDM e Entity Resolution?",
+    "resposta": "Entity Resolution é a técnica central que identifica quais registros se referem à mesma entidade do mundo real; MDM é o processo de negócio mais amplo que usa essa resolução para criar, governar e distribuir um registro mestre único e confiável através da organização, incluindo regras de negócio, stewardship e integração com sistemas consumidores."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial da Informatica MDM",
+   "Documentação oficial da Profisee sobre MDM Architecture Styles",
+   "Documentação da Reltio sobre Customer 360 e Identity Resolution",
+   "Databricks documentation sobre Unity Catalog e Delta Live Tables para Master Data",
+   "Curso 'Fundamentals of Master Data Management' no Coursera ou LinkedIn Learning"
+  ]
+ },
+ {
   "data": "2026-12-01",
   "habilidade": "Docker",
   "pct_vagas": 2,

@@ -4,3 +4,93 @@ INFO mensagem 2 parte 1/2 enviada
 INFO mensagem 2 parte 2/2 enviada
 INFO envio concluído
 
+===== coleta 2026-12-02 15:27 =====
+INFO serpapi: 210 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 240
+INFO jobs/greenhouse: 1371
+INFO jobs/lever: 302
+INFO jobs/ashby: 61
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'entity matching': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 3
+INFO jobs/gupy: 166
+INFO jobs/himalayas: 103
+INFO jobs/jobicy: 146
+INFO jobs/workable: 280
+INFO jobs/weworkremotely: 629
+INFO jobs/social_linkedin/ddg: 3 aceitos de 3
+INFO jobs/social_posts: 3
+INFO linkedin_guest: 37 vagas, 25 descrições abertas, 31 consultas no total
+INFO jobs/linkedin_guest: 37
+INFO judge: tokens in=2185 out=831
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO requisitos: tokens in=3545 out=1199
+INFO vagas: {'brutos': 3443, 'pos_palavras_chave': 6, 'aprovados': 4}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 8
+INFO papers/openalex: 175
+INFO judge: tokens in=1225 out=197
+INFO papers: {'brutos': 183, 'pos_palavras_chave': 1, 'aprovados': 0}
+INFO linkedin/ddg: 10 aceitos de 10
+INFO linkedin: 10 candidatos
+INFO judge: tokens in=1303 out=286
+INFO requisitos: tokens in=2143 out=149
+INFO linkedin: {'brutos': 10, 'pos_palavras_chave': 2, 'aprovados': 0}
+INFO open_jobs: fechou Product Manager - Data Science/Disambiguation/Ingestion
+INFO open_jobs: 135 abertas (5 novas)
+INFO open_jobs: 1 vagas do LinkedIn completadas pela página pública, 2 encerradas
+INFO requisitos: tokens in=4268 out=173
+INFO requisitos: tokens in=5967 out=827
+INFO requisitos: tokens in=7001 out=985
+INFO requisitos: tokens in=8079 out=881
+INFO requisitos: tokens in=6663 out=680
+INFO requisitos: tokens in=6905 out=938
+INFO requisitos: tokens in=6459 out=747
+INFO requisitos: tokens in=5770 out=875
+INFO requisitos: tokens in=7109 out=729
+INFO mercado amplo: +40 vagas na amostra (total 280)
+INFO mercado: 264 vagas no nicho, 280 no mercado amplo
+INFO network/ddg: 9 aceitos de 9
+INFO network: 9 perfis após a consulta
+INFO judge: tokens in=2283 out=1042
+INFO judge: tokens in=1167 out=156
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 5/8)
+INFO network: 96 pessoas (1 novas), 58 empresas (2 novas)
+INFO carreira: tokens in=1483 out=2369
+INFO brasil/inhire: 206
+INFO brasil/gupy: 298
+INFO google_jobs 'entity resolution': 0 vagas (Google hasn't returned any results for this query.)
+INFO brasil/google_jobs_br: 10
+INFO brasil/linkedin/ddg: 9 aceitos de 9
+INFO brasil/linkedin_jobs_br: 9
+INFO linkedin_guest: 30 vagas, 30 descrições abertas, 78 consultas no total
+INFO brasil/linkedin_guest_br: 30
+INFO brasil/linkedin_local: 0
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 812
+INFO brasil/lever: 140
+INFO brasil/ashby: 112
+INFO brasil: 5060 brutas, 10 candidatas para o juiz
+INFO judge: tokens in=2741 out=1279
+INFO judge: tokens in=1237 out=281
+INFO requisitos: tokens in=3701 out=560
+INFO open_jobs: fechou Selecionada, Data Owner - Sênior - Migração de Dados SAP S/4HANA (vaga verificada)
+INFO open_jobs: fechou Master Data Quality Lead
+INFO open_jobs: 41 abertas (3 novas)
+INFO mercado: 95 vagas no nicho, 280 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network: 52 pessoas (0 novas), 75 empresas (2 novas)
+INFO brasil: {'novas': 5, 'abertas': 41, 'arquivadas': 95, 'rede': {'pessoas_novas': 0, 'empresas_novas': 2}}
+INFO saúde: atencao (1 alertas)
+INFO OK → data/2026-12-02.json
+
