@@ -378,6 +378,11 @@
   "nivel": "tem",
   "nome": "batch processing"
  },
+ "bayesian statistical modeling": {
+  "motivo": "estatística básica via Fellegi-Sunter/EM, não bayesiano avançado",
+  "nivel": "parcial",
+  "nome": "Bayesian statistical modeling"
+ },
  "beam": {
   "motivo": "experiência com pipelines batch similares ao Beam",
   "nivel": "parcial",
@@ -582,6 +587,11 @@
   "motivo": "sem menção a LLMs/Claude",
   "nivel": "nao",
   "nome": "Claude"
+ },
+ "claude agent sdk": {
+  "motivo": "sem evidência de uso de agentes LLM",
+  "nivel": "nao",
+  "nome": "Claude Agent SDK"
  },
  "claude code": {
   "motivo": "ferramenta específica não mencionada",
@@ -1168,6 +1178,11 @@
   "nivel": "parcial",
   "nome": "dimensional modeling"
  },
+ "distillation": {
+  "motivo": "sem evidência de técnicas de distillation de modelos",
+  "nivel": "nao",
+  "nome": "Distillation"
+ },
  "distributed data processing": {
   "motivo": "usa Spark em produção para bilhões de registros",
   "nivel": "tem",
@@ -1378,6 +1393,11 @@
   "nivel": "nao",
   "nome": "Experience Cloud"
  },
+ "experiment design": {
+  "motivo": "avaliação precisão/recall implica noção de design experimental",
+  "nivel": "parcial",
+  "nome": "Experiment design"
+ },
  "exploratory data analysis": {
   "motivo": "uso de Jupyter/scikit-learn sugere EDA",
   "nivel": "parcial",
@@ -1437,6 +1457,11 @@
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
   "nome": "Financial Services Cloud"
+ },
+ "fine-tuning": {
+  "motivo": "sem evidência de fine-tuning de modelos de ML/LLM",
+  "nivel": "nao",
+  "nome": "Fine-tuning"
  },
  "firebird": {
   "motivo": "sem menção a esse banco de dados específico",
@@ -1603,6 +1628,11 @@
   "nivel": "parcial",
   "nome": "golden-record"
  },
+ "google adk": {
+  "motivo": "sem menção a ferramentas Google ADK",
+  "nivel": "nao",
+  "nome": "Google ADK"
+ },
  "google cloud pub/sub": {
   "motivo": "sem experiência em GCP",
   "nivel": "nao",
@@ -1717,6 +1747,11 @@
   "motivo": "sem evidência tag manager",
   "nivel": "nao",
   "nome": "GTM"
+ },
+ "gxp": {
+  "motivo": "sem evidência de compliance regulatório GxP",
+  "nivel": "nao",
+  "nome": "GxP"
  },
  "h2o": {
   "motivo": "sem evidência de uso de H2O.ai",
@@ -2567,6 +2602,16 @@
   "motivo": "sem relação com domínio de energia",
   "nivel": "nao",
   "nome": "Open-source energy modeling tools"
+ },
+ "open-weight model serving": {
+  "motivo": "sem evidência de serving de modelos open-weight",
+  "nivel": "nao",
+  "nome": "Open-weight model serving"
+ },
+ "openai agents sdk": {
+  "motivo": "sem evidência de uso de SDKs de agentes OpenAI",
+  "nivel": "nao",
+  "nome": "OpenAI Agents SDK"
  },
  "opencypher": {
   "motivo": "sem evidência de grafos/Neo4j",

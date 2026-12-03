@@ -1,5 +1,58 @@
 [
  {
+  "data": "2026-12-03",
+  "habilidade": "AWS",
+  "pct_vagas": 10,
+  "nivel_atual": "nao",
+  "o_que_e": "AWS é a plataforma de nuvem da Amazon, com serviços de armazenamento (S3), processamento (EMR, Glue), bancos de dados (RDS, DynamoDB), orquestração (Step Functions, MWAA) e IAM para segurança. Para um engenheiro de dados, o core relevante é um subconjunto: S3, IAM, Glue/EMR (Spark gerenciado), Athena, Lambda e RDS. Não é preciso dominar todo o catálogo, só o pedaço que sustenta pipelines de dados em produção.",
+  "por_que_pedem": "Vagas de ER/linkage em produção geralmente rodam em nuvem porque envolvem volumes grandes e necessidade de escalabilidade, orquestração e armazenamento barato. AWS é a nuvem mais usada no mercado, então empresas pedem familiaridade para garantir que você consiga migrar ou rodar o que já faz em Spark/Python/SQL dentro da infraestrutura delas, sem precisar treinar do zero conceitos de cloud.",
+  "ponte_com_o_que_voce_sabe": "Você já pensa em termos de pipelines distribuídos com Spark, particionamento, formatos colunares e orquestração, isso é exatamente a lógica do EMR e do Glue (que são Spark gerenciado). S3 é só um sistema de arquivos distribuído parecido com o que você já usa em HDFS ou storage local. SQL se traduz direto para Athena/Redshift. O salto conceitual é pequeno, o que falta é vocabulário de serviços e prática de configuração via console/CLI.",
+  "minimo_para_ficar_apto": [
+   "Saber subir e configurar um bucket S3, políticas de acesso básicas e versionamento",
+   "Entender IAM: usuários, roles, policies, e o princípio de least privilege",
+   "Rodar um job Spark no EMR ou um job Glue a partir de um script PySpark existente",
+   "Consultar dados no S3 via Athena com SQL",
+   "Criar uma função Lambda simples disparada por evento no S3",
+   "Noção de VPC, subnets e security groups (o suficiente para não travar em entrevista)",
+   "Saber a diferença entre RDS, DynamoDB e quando usar cada um"
+  ],
+  "plano_rapido": [
+   "2h: criar conta AWS free tier e explorar console (S3, IAM, EC2)",
+   "3h: curso AWS Cloud Practical Essentials (AWS Skill Builder) para vocabulário geral",
+   "4h: tutorial oficial de Glue (converter um script PySpark local para um Glue Job)",
+   "3h: criar bucket S3, subir dados de exemplo, consultar via Athena com SQL",
+   "2h: criar uma Lambda simples (trigger S3 -> processa -> grava resultado)",
+   "2h: estudar IAM roles e policies com exemplos práticos do AWS Well-Architected",
+   "2h: revisar conceitos de VPC/security groups só para não travar em perguntas teóricas"
+  ],
+  "mini_projeto": "Pegue um dataset público de registros (ex: nomes e endereços sintéticos) e monte um pipeline de entity resolution na AWS: dados brutos no S3, normalização e blocking rodando em um Glue Job (PySpark), scoring com Splink rodando no EMR ou em um container Lambda/Fargate, resultados salvos de volta no S3 em Parquet, e consulta final via Athena. Documente no GitHub com arquitetura simples (diagrama) e justifique as escolhas de serviço.",
+  "como_colocar_no_curriculo": "Pipeline de entity resolution (Splink + PySpark) adaptado para rodar em AWS (S3, Glue, Athena), com ingestão, blocking e scoring versionados e consultáveis via SQL serverless.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre EMR e Glue?",
+    "resposta": "Ambos rodam Spark, mas o Glue é serverless e voltado para ETL com catálogo de dados integrado (Glue Data Catalog), enquanto o EMR dá mais controle sobre o cluster (tipo de instância, configuração fina do Spark) e é melhor para jobs pesados e customizados, como os que uso em record linkage com bilhões de registros."
+   },
+   {
+    "pergunta": "Como você garantiria segurança de dados sensíveis de saúde num pipeline na AWS?",
+    "resposta": "Usaria criptografia em repouso e trânsito (S3 com SSE-KMS), IAM roles com least privilege, VPC privada sem acesso público, e logs de auditoria via CloudTrail, seguindo princípios parecidos com LGPD/HIPAA que já aplico em projetos de dados sensíveis de proteção social."
+   },
+   {
+    "pergunta": "Por que usar Athena em vez de subir um banco relacional?",
+    "resposta": "Athena é serverless e consulta direto em S3 via SQL sem precisar provisionar infraestrutura, ótimo para análises ad-hoc sobre dados já processados em Parquet, reduzindo custo comparado a manter um RDS rodando o tempo todo."
+   },
+   {
+    "pergunta": "Como você levaria seu pipeline Splink atual para a AWS?",
+    "resposta": "Empacotaria a lógica de blocking e scoring como um Glue Job ou job Spark no EMR, armazenaria os dados brutos e resultados no S3 em Parquet, usaria o Glue Data Catalog para schema e Athena para QA e validação dos matches."
+   }
+  ],
+  "fontes_para_estudar": [
+   "AWS Skill Builder - AWS Cloud Practical Essentials",
+   "Documentação oficial da AWS: Amazon S3, AWS Glue, Amazon EMR, Amazon Athena, AWS IAM",
+   "AWS Well-Architected Framework (documentação oficial)",
+   "Curso AWS Certified Cloud Practitioner (material oficial de certificação)"
+  ]
+ },
+ {
   "data": "2026-12-02",
   "habilidade": "Master Data Management",
   "pct_vagas": 14,
