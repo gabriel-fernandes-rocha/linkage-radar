@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03",
+ "atualizado_em": "2026-12-04",
  "geral": {
   "vagas_analisadas": 268,
   "ranking": [
@@ -420,7 +420,7 @@
     "voce": "tem"
    },
    {
-    "nome": "dbt",
+    "nome": "CI/CD",
     "vagas": 4,
     "pct": 1,
     "obrigatorio": 3,
@@ -428,7 +428,7 @@
     "voce": "nao"
    },
    {
-    "nome": "CI/CD",
+    "nome": "dbt",
     "vagas": 4,
     "pct": 1,
     "obrigatorio": 3,
@@ -468,19 +468,19 @@
     "voce": "tem"
    },
    {
-    "nome": "S3",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "DynamoDB",
     "vagas": 3,
     "pct": 1,
     "obrigatorio": 1,
     "desejavel": 2,
+    "voce": "nao"
+   },
+   {
+    "nome": "S3",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 2,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -1229,7 +1229,7 @@
     "voce": "tem"
    },
    {
-    "nome": "dbt",
+    "nome": "CI/CD",
     "vagas": 4,
     "pct": 1,
     "obrigatorio": 3,
@@ -1237,7 +1237,7 @@
     "voce": "nao"
    },
    {
-    "nome": "CI/CD",
+    "nome": "dbt",
     "vagas": 4,
     "pct": 1,
     "obrigatorio": 3,
@@ -1277,19 +1277,19 @@
     "voce": "tem"
    },
    {
-    "nome": "S3",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "DynamoDB",
     "vagas": 3,
     "pct": 1,
     "obrigatorio": 1,
     "desejavel": 2,
+    "voce": "nao"
+   },
+   {
+    "nome": "S3",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 2,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -1894,20 +1894,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Lakehouse",
-    "vagas": 15,
-    "pct": 5,
-    "obrigatorio": 6,
-    "desejavel": 9,
-    "voce": "parcial"
-   },
-   {
     "nome": "data modeling",
     "vagas": 15,
     "pct": 5,
     "obrigatorio": 12,
     "desejavel": 3,
     "voce": "nao"
+   },
+   {
+    "nome": "Lakehouse",
+    "vagas": 15,
+    "pct": 5,
+    "obrigatorio": 6,
+    "desejavel": 9,
+    "voce": "parcial"
    },
    {
     "nome": "CatBoost",
@@ -2134,20 +2134,20 @@
     "voce": "parcial"
    },
    {
-    "nome": "Azure Data Factory",
-    "vagas": 8,
-    "pct": 3,
-    "obrigatorio": 6,
-    "desejavel": 2,
-    "voce": "nao"
-   },
-   {
     "nome": "CDC",
     "vagas": 8,
     "pct": 3,
     "obrigatorio": 3,
     "desejavel": 5,
     "voce": "parcial"
+   },
+   {
+    "nome": "Azure Data Factory",
+    "vagas": 8,
+    "pct": 3,
+    "obrigatorio": 6,
+    "desejavel": 2,
+    "voce": "nao"
    },
    {
     "nome": "Scala",
@@ -2190,11 +2190,11 @@
     "voce": "nao"
    },
    {
-    "nome": "Pub/Sub",
+    "nome": "Vertex AI",
     "vagas": 7,
     "pct": 2,
-    "obrigatorio": 5,
-    "desejavel": 2,
+    "obrigatorio": 3,
+    "desejavel": 4,
     "voce": "nao"
    },
    {
@@ -2206,11 +2206,11 @@
     "voce": "pendente"
    },
    {
-    "nome": "Vertex AI",
+    "nome": "Pub/Sub",
     "vagas": 7,
     "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 4,
+    "obrigatorio": 5,
+    "desejavel": 2,
     "voce": "nao"
    },
    {
@@ -2246,20 +2246,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Infrastructure as Code",
-    "vagas": 6,
-    "pct": 2,
-    "obrigatorio": 0,
-    "desejavel": 6,
-    "voce": "nao"
-   },
-   {
     "nome": "Amazon Redshift",
     "vagas": 6,
     "pct": 2,
     "obrigatorio": 4,
     "desejavel": 2,
     "voce": "pendente"
+   },
+   {
+    "nome": "Infrastructure as Code",
+    "vagas": 6,
+    "pct": 2,
+    "obrigatorio": 0,
+    "desejavel": 6,
+    "voce": "nao"
    }
   ],
   "familias": [
@@ -2404,8 +2404,8 @@
     "pct": 2,
     "exemplos": [
      "graph databases",
-     "Neo4j",
      "Amazon Neptune",
+     "Neo4j",
      "TigerGraph"
     ],
     "voce": "parcial"

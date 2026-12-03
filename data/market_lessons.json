@@ -1,5 +1,58 @@
 [
  {
+  "data": "2026-12-04",
+  "habilidade": "Databricks",
+  "pct_vagas": 9,
+  "nivel_atual": "parcial",
+  "o_que_e": "Databricks é uma plataforma unificada de dados e IA construída sobre Spark, que adiciona Delta Lake (armazenamento transacional), Unity Catalog (governança e linhagem), notebooks colaborativos, orquestração de jobs e MLflow para ciclo de vida de modelos. É o ambiente onde empresas rodam pipelines de dados em larga escala, incluindo arquiteturas medallion (bronze/prata/ouro) e workloads de ML/IA integrados ao mesmo lugar onde os dados vivem.",
+  "por_que_pedem": "Vagas de ER/MDM/Customer 360 frequentemente usam Databricks como camada central de dados, porque ele unifica ingestão, transformação em Spark, armazenamento com Delta Lake e deploy de modelos de matching/scoring via MLflow, tudo com governança via Unity Catalog. Para arquiteturas de identity graph e customer 360, isso facilita versionamento de dados, auditoria de merges/matches e escalabilidade de pipelines probabilísticos como os que você já constrói com Splink.",
+  "ponte_com_o_que_voce_sabe": "Você já pensa e escreve em Spark e SQL, que são exatamente a linguagem nativa do Databricks; seus pipelines de blocking, scoring e QA em Spark rodam quase sem alteração em notebooks Databricks. O que muda é o entorno: Delta Lake no lugar de parquet puro, Unity Catalog no lugar de metastore solto, Jobs/Workflows no lugar do seu orquestrador atual, e MLflow para registrar os modelos de classificação que você já treina com scikit-learn. É mais sobre aprender o ecossistema do que aprender engenharia de dados do zero.",
+  "minimo_para_ficar_apto": [
+   "Saber explicar a arquitetura medallion (bronze/prata/ouro) e como implementá-la com Delta Lake",
+   "Entender Unity Catalog: catálogos, schemas, tabelas gerenciadas vs externas, governança e linhagem",
+   "Rodar e otimizar jobs Spark em clusters Databricks (cluster config, autoscaling, photon)",
+   "Usar Delta Lake: ACID transactions, time travel, MERGE INTO, optimize/vacuum, para pipelines de ER com atualização incremental de matches",
+   "Registrar e versionar modelos no MLflow (tracking, model registry) aplicando ao seu classificador de matching",
+   "Criar e agendar Jobs/Workflows no Databricks para orquestrar pipelines de ingestão-matching-QA"
+  ],
+  "plano_rapido": [
+   "2h: fazer tour guiado do Databricks Community Edition ou trial, criar cluster e rodar notebook Spark básico",
+   "3h: estudar Delta Lake (documentação oficial) focando em MERGE INTO e time travel, testando com um dataset de entidades duplicadas",
+   "3h: estudar Unity Catalog, criar catálogo/schema de teste e entender modelo de permissões",
+   "2h: portar um pipeline Splink seu (ou parte dele) para rodar em notebook Databricks usando Delta como storage",
+   "2h: registrar o classificador de matching (scikit-learn) no MLflow, testando tracking e model registry",
+   "2h: criar um Workflow/Job simples encadeando ingestão, blocking/matching e QA",
+   "2h: revisar documentação de Databricks sobre Photon e otimização de clusters, para falar com segurança sobre performance"
+  ],
+  "mini_projeto": "Construa um pipeline de entity resolution em arquitetura medallion no Databricks: bronze (dados brutos de clientes/pacientes simulados com duplicatas), prata (normalização e blocking com Spark), ouro (resultado do matching via Splink com scores, classificado determinístico/probabilístico), tudo em tabelas Delta com MERGE INTO para atualização incremental. Registre o modelo de classificação no MLflow e orquestre as etapas com um Databricks Workflow. Documente no GitHub com notebooks exportados e um README explicando a arquitetura.",
+  "como_colocar_no_curriculo": "Migrei e otimizei pipelines de entity resolution (Splink, Spark) para arquitetura medallion no Databricks, usando Delta Lake para atualizações incrementais e MLflow para versionamento de modelos de matching.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre Delta Lake e Parquet comum, e por que isso importa para pipelines de matching com atualizações incrementais?",
+    "resposta": "Delta Lake adiciona uma camada transacional ACID sobre arquivos Parquet, permitindo operações como MERGE INTO, time travel e controle de concorrência. Para entity resolution, isso é crucial porque permite atualizar registros de matches existentes sem reescrever toda a tabela, versionar o histórico de merges para auditoria, e garantir consistência quando múltiplos jobs escrevem simultaneamente, algo que Parquet puro não oferece nativamente."
+   },
+   {
+    "pergunta": "Como você estruturaria um pipeline de Customer 360 / identity resolution em arquitetura medallion no Databricks?",
+    "resposta": "Na camada bronze eu ingeriria os dados brutos de múltiplas fontes sem transformação, preservando a origem. Na prata eu aplicaria normalização, limpeza e blocking usando Spark, preparando pares candidatos. Na camada ouro eu rodaria o scoring e classificação, seja determinístico ou probabilístico via Splink, consolidando o golden record por entidade, com MERGE INTO para atualizações incrementais conforme novos dados chegam."
+   },
+   {
+    "pergunta": "O que é Unity Catalog e qual problema ele resolve em um ambiente com múltiplos times acessando os mesmos dados de clientes?",
+    "resposta": "Unity Catalog centraliza governança de dados no Databricks: controla permissões granulares por catálogo, schema e tabela, oferece linhagem de dados (de onde vêm e para onde vão as tabelas), e audita acessos. Em um contexto de Customer 360 com dados sensíveis, isso permite que times de ML, analytics e engenharia compartilhem as mesmas tabelas de identidade com controle de acesso adequado e rastreabilidade de quem alterou o quê."
+   },
+   {
+    "pergunta": "Como você usaria MLflow para gerenciar um modelo de classificação de matches (match/não-match) em produção?",
+    "resposta": "Eu usaria o MLflow Tracking para registrar experimentos, logando hiperparâmetros, métricas de precisão/recall e artefatos do modelo scikit-learn a cada treino. Depois promoveria a versão validada para o Model Registry, com estágios como staging e produção, permitindo rollback fácil se uma nova versão do classificador degradar a qualidade dos matches."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial do Databricks (docs.databricks.com)",
+   "Documentação oficial do Delta Lake (delta.io)",
+   "Documentação oficial do MLflow (mlflow.org)",
+   "Curso gratuito Databricks Academy: Data Engineering with Databricks",
+   "Databricks Academy: Lakehouse Fundamentals"
+  ]
+ },
+ {
   "data": "2026-12-03",
   "habilidade": "AWS",
   "pct_vagas": 10,

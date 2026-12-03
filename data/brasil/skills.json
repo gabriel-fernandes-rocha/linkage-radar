@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03",
+ "atualizado_em": "2026-12-04",
  "geral": {
   "vagas_analisadas": 96,
   "ranking": [
@@ -116,19 +116,19 @@
     "voce": "parcial"
    },
    {
-    "nome": "IA",
-    "vagas": 7,
-    "pct": 7,
-    "obrigatorio": 7,
-    "desejavel": 0,
-    "voce": "parcial"
-   },
-   {
     "nome": "modelagem de dados",
     "vagas": 7,
     "pct": 7,
     "obrigatorio": 5,
     "desejavel": 2,
+    "voce": "parcial"
+   },
+   {
+    "nome": "IA",
+    "vagas": 7,
+    "pct": 7,
+    "obrigatorio": 7,
+    "desejavel": 0,
     "voce": "parcial"
    },
    {
@@ -204,20 +204,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Data Governance",
-    "vagas": 5,
-    "pct": 5,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "parcial"
-   },
-   {
     "nome": "PySpark",
     "vagas": 5,
     "pct": 5,
     "obrigatorio": 4,
     "desejavel": 1,
     "voce": "tem"
+   },
+   {
+    "nome": "Data Governance",
+    "vagas": 5,
+    "pct": 5,
+    "obrigatorio": 4,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "Tableau",
@@ -268,6 +268,14 @@
     "voce": "nao"
    },
    {
+    "nome": "fuzzy matching",
+    "vagas": 4,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "tem"
+   },
+   {
     "nome": "Deduplication",
     "vagas": 4,
     "pct": 4,
@@ -282,14 +290,6 @@
     "obrigatorio": 4,
     "desejavel": 0,
     "voce": "nao"
-   },
-   {
-    "nome": "fuzzy matching",
-    "vagas": 4,
-    "pct": 4,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "tem"
    },
    {
     "nome": "Kafka",
@@ -316,19 +316,19 @@
     "voce": "nao"
    },
    {
-    "nome": "SAP Data Services",
-    "vagas": 4,
-    "pct": 4,
-    "obrigatorio": 3,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "SAP Migration Cockpit",
     "vagas": 4,
     "pct": 4,
     "obrigatorio": 2,
     "desejavel": 2,
+    "voce": "nao"
+   },
+   {
+    "nome": "SAP Data Services",
+    "vagas": 4,
+    "pct": 4,
+    "obrigatorio": 3,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -436,19 +436,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Alation",
-    "vagas": 3,
-    "pct": 3,
-    "obrigatorio": 1,
-    "desejavel": 2,
-    "voce": "nao"
-   },
-   {
     "nome": "Great Expectations",
     "vagas": 3,
     "pct": 3,
     "obrigatorio": 2,
     "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Alation",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 1,
+    "desejavel": 2,
     "voce": "nao"
    },
    {
@@ -508,19 +508,19 @@
     "voce": "parcial"
    },
    {
-    "nome": "matching",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 0,
-    "voce": "tem"
-   },
-   {
     "nome": "Record linkage",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
     "desejavel": 1,
+    "voce": "tem"
+   },
+   {
+    "nome": "matching",
+    "vagas": 2,
+    "pct": 2,
+    "obrigatorio": 2,
+    "desejavel": 0,
     "voce": "tem"
    },
    {
@@ -620,7 +620,7 @@
     "voce": "tem"
    },
    {
-    "nome": "Datahub",
+    "nome": "Jira",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -628,7 +628,7 @@
     "voce": "nao"
    },
    {
-    "nome": "Jira",
+    "nome": "Datahub",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -731,15 +731,6 @@
     "voce": "parcial"
    },
    {
-    "nome": "Orquestração (Airflow, Dagster, Prefect)",
-    "vagas": 6,
-    "pct": 6,
-    "exemplos": [
-     "Airflow"
-    ],
-    "voce": "parcial"
-   },
-   {
     "nome": "LLMs e IA generativa",
     "vagas": 6,
     "pct": 6,
@@ -748,6 +739,15 @@
      "LLMs",
      "LangChain",
      "GenAI"
+    ],
+    "voce": "parcial"
+   },
+   {
+    "nome": "Orquestração (Airflow, Dagster, Prefect)",
+    "vagas": 6,
+    "pct": 6,
+    "exemplos": [
+     "Airflow"
     ],
     "voce": "parcial"
    },
@@ -787,9 +787,9 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
-     "PyTorch",
      "Deep Learning",
-     "TensorFlow"
+     "TensorFlow",
+     "PyTorch"
     ],
     "voce": "parcial"
    }
@@ -911,19 +911,19 @@
     "voce": "parcial"
    },
    {
-    "nome": "IA",
-    "vagas": 7,
-    "pct": 7,
-    "obrigatorio": 7,
-    "desejavel": 0,
-    "voce": "parcial"
-   },
-   {
     "nome": "modelagem de dados",
     "vagas": 7,
     "pct": 7,
     "obrigatorio": 5,
     "desejavel": 2,
+    "voce": "parcial"
+   },
+   {
+    "nome": "IA",
+    "vagas": 7,
+    "pct": 7,
+    "obrigatorio": 7,
+    "desejavel": 0,
     "voce": "parcial"
    },
    {
@@ -999,20 +999,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Data Governance",
-    "vagas": 5,
-    "pct": 5,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "parcial"
-   },
-   {
     "nome": "PySpark",
     "vagas": 5,
     "pct": 5,
     "obrigatorio": 4,
     "desejavel": 1,
     "voce": "tem"
+   },
+   {
+    "nome": "Data Governance",
+    "vagas": 5,
+    "pct": 5,
+    "obrigatorio": 4,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "Tableau",
@@ -1063,6 +1063,14 @@
     "voce": "nao"
    },
    {
+    "nome": "fuzzy matching",
+    "vagas": 4,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "tem"
+   },
+   {
     "nome": "Deduplication",
     "vagas": 4,
     "pct": 4,
@@ -1077,14 +1085,6 @@
     "obrigatorio": 4,
     "desejavel": 0,
     "voce": "nao"
-   },
-   {
-    "nome": "fuzzy matching",
-    "vagas": 4,
-    "pct": 4,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "tem"
    },
    {
     "nome": "Kafka",
@@ -1111,19 +1111,19 @@
     "voce": "nao"
    },
    {
-    "nome": "SAP Data Services",
-    "vagas": 4,
-    "pct": 4,
-    "obrigatorio": 3,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "SAP Migration Cockpit",
     "vagas": 4,
     "pct": 4,
     "obrigatorio": 2,
     "desejavel": 2,
+    "voce": "nao"
+   },
+   {
+    "nome": "SAP Data Services",
+    "vagas": 4,
+    "pct": 4,
+    "obrigatorio": 3,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -1231,19 +1231,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Alation",
-    "vagas": 3,
-    "pct": 3,
-    "obrigatorio": 1,
-    "desejavel": 2,
-    "voce": "nao"
-   },
-   {
     "nome": "Great Expectations",
     "vagas": 3,
     "pct": 3,
     "obrigatorio": 2,
     "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Alation",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 1,
+    "desejavel": 2,
     "voce": "nao"
    },
    {
@@ -1303,19 +1303,19 @@
     "voce": "parcial"
    },
    {
-    "nome": "matching",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 0,
-    "voce": "tem"
-   },
-   {
     "nome": "Record linkage",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
     "desejavel": 1,
+    "voce": "tem"
+   },
+   {
+    "nome": "matching",
+    "vagas": 2,
+    "pct": 2,
+    "obrigatorio": 2,
+    "desejavel": 0,
     "voce": "tem"
    },
    {
@@ -1415,7 +1415,7 @@
     "voce": "tem"
    },
    {
-    "nome": "Datahub",
+    "nome": "Jira",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -1423,7 +1423,7 @@
     "voce": "nao"
    },
    {
-    "nome": "Jira",
+    "nome": "Datahub",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -1526,15 +1526,6 @@
     "voce": "parcial"
    },
    {
-    "nome": "Orquestração (Airflow, Dagster, Prefect)",
-    "vagas": 6,
-    "pct": 6,
-    "exemplos": [
-     "Airflow"
-    ],
-    "voce": "parcial"
-   },
-   {
     "nome": "LLMs e IA generativa",
     "vagas": 6,
     "pct": 6,
@@ -1543,6 +1534,15 @@
      "LLMs",
      "LangChain",
      "GenAI"
+    ],
+    "voce": "parcial"
+   },
+   {
+    "nome": "Orquestração (Airflow, Dagster, Prefect)",
+    "vagas": 6,
+    "pct": 6,
+    "exemplos": [
+     "Airflow"
     ],
     "voce": "parcial"
    },
@@ -1582,9 +1582,9 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
-     "PyTorch",
      "Deep Learning",
-     "TensorFlow"
+     "TensorFlow",
+     "PyTorch"
     ],
     "voce": "parcial"
    }
@@ -1866,20 +1866,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Lakehouse",
-    "vagas": 15,
-    "pct": 5,
-    "obrigatorio": 6,
-    "desejavel": 9,
-    "voce": "parcial"
-   },
-   {
     "nome": "data modeling",
     "vagas": 15,
     "pct": 5,
     "obrigatorio": 12,
     "desejavel": 3,
     "voce": "nao"
+   },
+   {
+    "nome": "Lakehouse",
+    "vagas": 15,
+    "pct": 5,
+    "obrigatorio": 6,
+    "desejavel": 9,
+    "voce": "parcial"
    },
    {
     "nome": "CatBoost",
@@ -2106,20 +2106,20 @@
     "voce": "parcial"
    },
    {
-    "nome": "Azure Data Factory",
-    "vagas": 8,
-    "pct": 3,
-    "obrigatorio": 6,
-    "desejavel": 2,
-    "voce": "nao"
-   },
-   {
     "nome": "CDC",
     "vagas": 8,
     "pct": 3,
     "obrigatorio": 3,
     "desejavel": 5,
     "voce": "parcial"
+   },
+   {
+    "nome": "Azure Data Factory",
+    "vagas": 8,
+    "pct": 3,
+    "obrigatorio": 6,
+    "desejavel": 2,
+    "voce": "nao"
    },
    {
     "nome": "Scala",
@@ -2162,11 +2162,11 @@
     "voce": "nao"
    },
    {
-    "nome": "Pub/Sub",
+    "nome": "Vertex AI",
     "vagas": 7,
     "pct": 2,
-    "obrigatorio": 5,
-    "desejavel": 2,
+    "obrigatorio": 3,
+    "desejavel": 4,
     "voce": "nao"
    },
    {
@@ -2178,11 +2178,11 @@
     "voce": "pendente"
    },
    {
-    "nome": "Vertex AI",
+    "nome": "Pub/Sub",
     "vagas": 7,
     "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 4,
+    "obrigatorio": 5,
+    "desejavel": 2,
     "voce": "nao"
    },
    {
@@ -2218,20 +2218,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Infrastructure as Code",
-    "vagas": 6,
-    "pct": 2,
-    "obrigatorio": 0,
-    "desejavel": 6,
-    "voce": "nao"
-   },
-   {
     "nome": "Amazon Redshift",
     "vagas": 6,
     "pct": 2,
     "obrigatorio": 4,
     "desejavel": 2,
     "voce": "pendente"
+   },
+   {
+    "nome": "Infrastructure as Code",
+    "vagas": 6,
+    "pct": 2,
+    "obrigatorio": 0,
+    "desejavel": 6,
+    "voce": "nao"
    }
   ],
   "familias": [
@@ -2376,8 +2376,8 @@
     "pct": 2,
     "exemplos": [
      "graph databases",
-     "Neo4j",
      "Amazon Neptune",
+     "Neo4j",
      "TigerGraph"
     ],
     "voce": "parcial"

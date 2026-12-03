@@ -5,3 +5,80 @@ INFO mensagem 2 parte 2/3 enviada
 INFO mensagem 2 parte 3/3 enviada
 INFO envio concluído
 
+===== coleta 2026-12-03 19:33 =====
+INFO serpapi: 194 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 225
+INFO jobs/greenhouse: 1344
+INFO jobs/lever: 303
+INFO jobs/ashby: 61
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'data matching': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 1
+INFO jobs/gupy: 162
+INFO jobs/himalayas: 103
+INFO jobs/jobicy: 150
+INFO jobs/workable: 280
+INFO jobs/weworkremotely: 692
+INFO jobs/social_linkedin/ddg: 7 aceitos de 7
+INFO jobs/social_posts: 7
+INFO linkedin_guest: 37 vagas, 25 descrições abertas, 53 consultas no total
+INFO jobs/linkedin_guest: 37
+INFO judge: tokens in=1138 out=160
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO vagas: {'brutos': 3467, 'pos_palavras_chave': 1, 'aprovados': 0}
+INFO events: 1 candidatos
+INFO eventos: {'brutos': 1, 'pos_palavras_chave': 0, 'aprovados': 0}
+WARNING papers/arxiv falhou: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28abs%3A%22record+linkage%22+OR+abs%3A%22entity+resolution%22+OR+abs%3A%22entity+matching%22+OR+abs%3A%22address+matching%22+OR+abs%3A%22geocoding%22+OR+abs%3A%22data+linkage%22+OR+abs%3A%22deduplication%22%29+AND+%28cat%3Acs.DB+OR+cat%3Acs.IR+OR+cat%3Acs.LG+OR+cat%3Astat.ME+OR+cat%3Acs.CL+OR+cat%3Acs.AI%29&sortBy=submittedDate&sortOrder=descending&max_results=60
+INFO papers/openalex: 175
+INFO judge: tokens in=1324 out=170
+INFO papers: {'brutos': 175, 'pos_palavras_chave': 1, 'aprovados': 1}
+INFO linkedin/ddg: 10 aceitos de 10
+INFO linkedin: 10 candidatos
+INFO judge: tokens in=1263 out=262
+INFO linkedin: {'brutos': 10, 'pos_palavras_chave': 2, 'aprovados': 0}
+INFO open_jobs: fechou Manager, Data Engineering (Master Data Management) MDM
+INFO open_jobs: fechou Engineering Lead with Healthcare experience - LinkedIn
+INFO open_jobs: 129 abertas (0 novas)
+INFO mercado: 268 vagas no nicho, 280 no mercado amplo
+INFO network/ddg: 11 aceitos de 11
+INFO network: 11 perfis após a consulta
+INFO judge: tokens in=2245 out=1008
+INFO judge: tokens in=1528 out=448
+INFO network: 98 pessoas (1 novas), 58 empresas (0 novas)
+INFO carreira: tokens in=1501 out=2490
+INFO brasil/inhire: 199
+INFO brasil/gupy: 297
+INFO google_jobs 'engenheiro de dados': 0 vagas (Google hasn't returned any results for this query.)
+INFO brasil/google_jobs_br: 10
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin_posts/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin_posts/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 36 vagas, 36 descrições abertas, 123 consultas no total
+INFO brasil/linkedin_guest_br: 36
+INFO brasil/linkedin_local: 0
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 806
+INFO brasil/lever: 141
+INFO brasil/ashby: 110
+INFO brasil: 5066 brutas, 2 candidatas para o juiz
+INFO judge: tokens in=1237 out=295
+INFO open_jobs: fechou Selecionada, Engenheiro de Integração de Dados - Trabalho Remoto | REF#308248 (vaga verificada)
+INFO open_jobs: fechou Analista Data Quality
+INFO open_jobs: 39 abertas (0 novas)
+INFO mercado: 96 vagas no nicho, 280 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO network: 52 pessoas (0 novas), 76 empresas (0 novas)
+INFO brasil: {'novas': 2, 'abertas': 39, 'arquivadas': 96, 'rede': {'pessoas_novas': 0, 'empresas_novas': 0}}
+INFO saúde: atencao (1 alertas)
+INFO OK → data/2026-12-04.json
+

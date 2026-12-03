@@ -1,35 +1,36 @@
 {
- "data": "2026-12-03",
+ "data": "2026-12-04",
  "status": "atencao",
  "checks": [
   {
    "status": "atencao",
    "nome": "LinkedIn logado",
-   "detalhe": "sem varredura com sucesso há 14 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
+   "detalhe": "sem varredura com sucesso há 15 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
   }
  ],
  "fontes": {
   "jobs/adzuna": 0,
   "jobs/remoteok": 100,
-  "jobs/remotive": 240,
-  "jobs/greenhouse": 1368,
-  "jobs/lever": 304,
+  "jobs/remotive": 225,
+  "jobs/greenhouse": 1344,
+  "jobs/lever": 303,
   "jobs/ashby": 61,
   "jobs/hn_who_is_hiring": 2,
-  "jobs/serpapi_google_jobs": 2,
-  "jobs/gupy": 165,
+  "jobs/serpapi_google_jobs": 1,
+  "jobs/gupy": 162,
   "jobs/himalayas": 103,
-  "jobs/jobicy": 145,
+  "jobs/jobicy": 150,
   "jobs/workable": 280,
-  "jobs/weworkremotely": 651,
-  "jobs/social_posts": 4,
-  "jobs/linkedin_guest": 31,
-  "papers/arxiv": 8,
+  "jobs/weworkremotely": 692,
+  "jobs/social_posts": 7,
+  "jobs/linkedin_guest": 37,
+  "papers/arxiv": -1,
   "papers/openalex": 175,
-  "linkedin/posts": 9,
-  "network/perfis": 10
+  "linkedin/posts": 10,
+  "network/perfis": 11
  },
  "falhas": [
+  "papers/arxiv falhou: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28abs%3A%22record+linkage%22+OR+abs%3A%22entity+resolution%22+OR+abs%3A%22entity+matching%22+OR+abs%3A%22addr",
   "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)"
  ]
 }
