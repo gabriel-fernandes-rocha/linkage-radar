@@ -1,5 +1,51 @@
 [
  {
+  "data": "2026-12-05",
+  "habilidade": "Reltio",
+  "pct_vagas": 3,
+  "nivel_atual": "nao",
+  "o_que_e": "Reltio é uma plataforma SaaS de MDM (Master Data Management) em nuvem que centraliza, resolve e enriquece entidades (clientes, produtos, HCPs etc.) usando um modelo de dados flexível baseado em grafo e um motor de match/merge próprio. Ela oferece APIs REST, um mecanismo de matching configurável (Reltio Match IQ) e interfaces de survivorship para consolidar múltiplas fontes em um 'golden record'. É muito usada em farmacêuticas, saúde e varejo para MDM corporativo.",
+  "por_que_pedem": "Empresas que compraram a licença Reltio precisam de gente que saiba configurar modelos de dados, regras de match/merge e integrações via API, porque é uma ferramenta proprietária com curva de aprendizado própria e consultoria cara. Pedem isso para reduzir tempo de ramp-up em projetos de MDM corporativo, especialmente em farma e saúde, onde Reltio é padrão de mercado.",
+  "ponte_com_o_que_voce_sabe": "Você já entende profundamente os conceitos centrais que o Reltio automatiza: blocking, scoring determinístico/probabilístico, merge/survivorship e QA de matching em escala. Isso te dá uma vantagem enorme porque o difícil (entender entity resolution) você já domina; falta só aprender a 'casca' da ferramenta, ou seja, como esses conceitos são expressos na interface, no modelo de dados RDM e nas APIs do Reltio.",
+  "minimo_para_ficar_apto": [
+   "Entender a arquitetura Reltio: Entity, Relation, RDM (Reltio Data Model), Reltio Console",
+   "Saber explicar como funciona o Match IQ (regras de match, tiers, survivorship) comparando com conceitos de Splink",
+   "Conhecer a API REST do Reltio (endpoints de entities, matches, merge/unmerge)",
+   "Saber navegar no Reltio Console e configurar um tenant básico (trial)",
+   "Entender integração com fontes externas (batch loaders, Reltio Integration Hub, Kafka)"
+  ],
+  "plano_rapido": [
+   "2h: assistir vídeos introdutórios oficiais 'Reltio 101' e ler a documentação de arquitetura (Reltio Docs)",
+   "3h: criar conta trial no Reltio (se disponível) ou estudar o sandbox de demonstração e navegar no Console",
+   "4h: estudar a API REST (Reltio API Reference) e testar chamadas básicas de entity/match com Postman",
+   "3h: mapear mentalmente como seus conceitos de Splink (blocking, scoring, clusters) se traduzem em termos Reltio (match rules, tiers, survivorship rules)",
+   "2h: ler cases de uso de MDM em saúde/farma no site da Reltio para contextualizar linguagem de negócio",
+   "2h: preparar um documento comparativo Splink vs Reltio para usar como talking point em entrevista"
+  ],
+  "mini_projeto": "Monte um documento técnico (1-2 páginas) comparando sua arquitetura de entity resolution em produção (Spark+Splink) com a arquitetura Reltio, mapeando cada etapa do seu pipeline (ingestão, normalização, blocking, scoring, merge, QA) para o componente equivalente no Reltio (Integration Hub, RDM, Match IQ, Survivorship Rules, Console). Isso mostra fluência conceitual mesmo sem experiência hands-on na ferramenta.",
+  "como_colocar_no_curriculo": "Conhecimento conceitual de plataformas MDM comerciais (Reltio) por analogia direta com experiência prática em entity resolution (Splink, Spark) em produção com bilhões de registros.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Você já trabalhou com Reltio?",
+    "resposta": "Não diretamente, mas tenho experiência sólida em entity resolution em produção com Splink e Spark, cobrindo blocking, scoring e survivorship, que são os mesmos conceitos centrais do Match IQ do Reltio. Estudei a documentação e a arquitetura da plataforma e consigo mapear rapidamente meu conhecimento para o ambiente Reltio."
+   },
+   {
+    "pergunta": "Como você explicaria o conceito de survivorship rules?",
+    "resposta": "São regras que definem qual valor de atributo 'sobrevive' quando múltiplos registros são mesclados em uma entidade golden record, geralmente baseadas em prioridade de fonte, recência ou confiança. É equivalente ao que eu já implemento manualmente em pipelines de merge pós-clustering no Splink."
+   },
+   {
+    "pergunta": "Qual a diferença entre o matching do Reltio e o Splink?",
+    "resposta": "O Splink é uma biblioteca open-source baseada em Fellegi-Sunter com Spark como engine, dando controle total sobre blocking e scoring probabilístico. O Reltio é uma plataforma SaaS com motor de match proprietário (Match IQ), configurável via regras e tiers na interface, com menos controle fino mas maior produtividade para times de negócio."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Reltio Documentation (docs.reltio.com)",
+   "Reltio API Reference oficial",
+   "Reltio Academy / Reltio University (cursos introdutórios oficiais)",
+   "Vídeos institucionais 'Reltio 101' no canal oficial da Reltio no YouTube"
+  ]
+ },
+ {
   "data": "2026-12-04",
   "habilidade": "Databricks",
   "pct_vagas": 9,

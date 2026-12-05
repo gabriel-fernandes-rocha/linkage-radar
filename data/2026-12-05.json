@@ -1,0 +1,131 @@
+{
+  "data": "2026-12-05",
+  "gerado_em": "2026-12-05T01:20-03:00",
+  "llm": true,
+  "serpapi_orcamento": 8,
+  "vagas": [
+    {
+      "tipo": "vaga",
+      "titulo": "Senior Product Manager - Entity Resolution (OpenData)",
+      "url": "https://himalayas.app/companies/lifelancer/jobs/senior-product-manager-entity-resolution-opendata-7551233334",
+      "empresa": "Lifelancer",
+      "local": "Remoto · Germany",
+      "fonte": "Himalayas",
+      "publicada_em": "2026-12-04",
+      "score": 6,
+      "juiz": "anthropic",
+      "motivo": "Vaga de Senior Product Manager focada especificamente em Entity Resolution tool, com responsabilidade clara sobre roadmap global do produto de matching de dados.",
+      "resumo": "Senior Product Manager para liderar roadmap global de ferramenta de Entity Resolution on-premises da Veeva OpenData. Remoto, Berlin, full-time.",
+      "confianca": 0.95,
+      "requisitos": {
+        "obrigatorios": [
+          "Machine Learning",
+          "LLMs"
+        ],
+        "desejaveis": [
+          "On-premises enterprise software"
+        ]
+      },
+      "senioridade": "senior",
+      "modalidade": "remoto",
+      "local_contratacao": {
+        "escopo": "pais",
+        "paises": [
+          "Germany"
+        ],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "clt_ou_fulltime",
+      "anos_experiencia_min": 5,
+      "ingles": "fluente",
+      "foco_er": 1,
+      "encaixe": 0.05,
+      "compat_detalhe": {
+        "habilidades": 69,
+        "senioridade": 60,
+        "local": 12,
+        "ingles": 85,
+        "foco": 100,
+        "senioridade_txt": "pede 5+ anos (você tem 2.9)",
+        "local_txt": "remoto só para Germany: exige autorização de trabalho lá",
+        "faltam": [],
+        "parciais": [
+          "LLMs"
+        ],
+        "estimado": false
+      }
+    }
+  ],
+  "eventos": [],
+  "papers": [],
+  "linkedin": [],
+  "vagas_abertas_total": 126,
+  "vagas_arquivadas_total": 270,
+  "rede": {
+    "pessoas_novas": 1,
+    "empresas_novas": 1
+  },
+  "pilula_mercado": "Reltio",
+  "brasil": {
+    "novas": 4,
+    "abertas": 39,
+    "arquivadas": 98,
+    "rede": {
+      "pessoas_novas": 0,
+      "empresas_novas": 1
+    }
+  },
+  "aula": {
+    "dia": 65,
+    "semana": 10,
+    "tema": "Sorted neighbourhood, q-grams e suffix arrays",
+    "tipo": "conceito",
+    "titulo": "Variações do sorted neighbourhood (adaptativo, múltiplas passadas)",
+    "modulo": "Semana 10: Sorted neighbourhood, q-grams e suffix arrays",
+    "versao": 2,
+    "objetivo": "Entender e aplicar as variações adaptativa e multi-pass do sorted neighbourhood para reduzir falsos negativos causados pela janela fixa.",
+    "conceito": "A limitação central do sorted neighbourhood clássico é a janela de tamanho fixo w: se duas SKVs (sorting key values) de registros correspondentes estiverem distantes no array ordenado, o par nunca é comparado, mesmo que ambas as strings sejam parecidas entre si (Christen, 2012, seç. 4.5, p. 81). A variação adaptativa resolve isso tornando w dinâmico: em vez de avançar exatamente w posições, o algoritmo expande a janela enquanto SKVs consecutivas no array permanecerem acima de um limiar de similaridade aproximada (ex. edit distance). A janela só termina quando encontra um 'par de fronteira', ou seja, duas SKVs consecutivas cuja similaridade cai abaixo do limiar. Isso produz janelas de tamanho variável, moldadas pelos próprios dados, em vez de um número fixo escolhido a priori (Christen, 2012, p. 81, citando [292]).\n\nA abordagem multi-pass, descrita originalmente por Hernández & Stolfo (1995), ataca o mesmo problema de outro ângulo: em vez de um único SKV, geram-se várias chaves de ordenação diferentes (por exemplo, uma baseada em sobrenome+CEP, outra em nome+data de nascimento), executa-se o sorted neighbourhood separadamente para cada chave, e depois une-se (transitivamente) o conjunto de pares candidatos de todas as passadas. Isso aumenta o recall porque um par que escapa em uma ordenação pode ser capturado em outra, ao custo de mais comparações totais.",
+    "como_funciona": "Adaptativo:\n1. Ordene os registros pela SKV.\n2. Compare SKVs consecutivas no array com uma função de similaridade aproximada (ex. edit distance normalizado, 0 a 1).\n3. Se sim(SKV_i, SKV_i+1) >= limiar t, inclua ambas na janela atual (expanda).\n4. Se sim(SKV_i, SKV_i+1) < t, feche a janela atual (par de fronteira) e inicie uma nova janela a partir de SKV_i+1.\n5. Gere pares candidatos dentro de cada janela resultante (todos contra todos, ou janela deslizante dentro do bloco).\n\nMulti-pass:\n1. Defina k chaves de ordenação diferentes (combinações de atributos distintas).\n2. Para cada chave j = 1..k: ordene e aplique sorted neighbourhood (fixo ou adaptativo) com janela w_j.\n3. Colete o conjunto de pares candidatos C_j de cada passada.\n4. Una todos: C = C_1 ∪ C_2 ∪ ... ∪ C_k (com deduplicação de pares).\n5. Compare todos os pares em C.",
+    "exemplo": "Dez SKVs ordenadas de sobrenomes: smith, smyth, smythe, taylor, taylour, zimmer. Usando edit distance normalizado e limiar t = 0.8:\nsim(smith, smyth) = 1 - (1/6) ≈ 0.83 (uma substituição 'i'->'y' em 6 chars) >= 0.8, expande.\nsim(smyth, smythe) ≈ 1 - (1/7) ≈ 0.86, expande. Janela atual: [smith, smyth, smythe].\nsim(smythe, taylor): muito diferente, sim ≈ 0.14 < 0.8, fecha janela aqui (par de fronteira).\nNova janela começa em taylor.\nsim(taylor, taylour) = 1 - (1/8) ≈ 0.875 >= 0.8, expande. Janela: [taylor, taylour].\nsim(taylour, zimmer) baixo, fecha janela.\nResultado: 3 janelas de tamanhos 3, 2 e 1, em vez de blocos fixos arbitrários de w=3 que poderiam ter cortado 'smythe' e 'taylor' juntos sem necessidade, ou separado 'taylor' de 'taylour' se a janela fixa não alinhasse.",
+    "na_pratica": "Em Python, implementa-se o passo adaptativo como pós-processamento sobre o array ordenado, usando RapidFuzz para a similaridade entre vizinhos:\nfrom rapidfuzz.distance import Levenshtein\nskvs = sorted(df['skv'].tolist())\nwindows = []; current = [skvs[0]]\nfor i in range(1, len(skvs)):\n    s = Levenshtein.normalized_similarity(skvs[i-1], skvs[i])\n    if s >= 0.8: current.append(skvs[i])\n    else: windows.append(current); current = [skvs[i]]\nwindows.append(current)\nPara multi-pass em Spark, basta rodar o mesmo pipeline de blocking com block_on diferentes (ex. block_on('surname') e block_on('given_name','dob')) e fazer union dos pares candidatos antes do predict no Splink.",
+    "armadilha": "Usar edit distance bruto (não normalizado) para decidir expansão da janela adaptativa penaliza injustamente strings longas, fazendo a janela fechar prematuramente; sempre normalize pela comprimento da string antes de comparar ao limiar.",
+    "desafio": "Você tem a SKV ordenada: 'oliveira', 'oliveria', 'oliviera', 'pereira', 'pereyra', 'santos'. Usando edit distance normalizado (1 - distância/max(len1,len2)) e limiar t=0.75, calcule as janelas adaptativas. Dica: oliveira/oliveria tem 2 transposições internas = distância de edição 2 em 8 chars.",
+    "gabarito": "sim(oliveira, oliveria): distância de edição 2 (troca de posição de 'r' e 'i'), len=8, sim = 1-2/8 = 0.75 >= 0.75, expande.\nsim(oliveria, oliviera): distância 2 novamente (troca 'r'/'v' de posição), len=8, sim=0.75, expande. Janela 1: [oliveira, oliveria, oliviera].\nsim(oliviera, pereira): muito diferente, distância alta (>4 em 8 chars), sim < 0.5, fecha janela.\nNova janela: pereira.\nsim(pereira, pereyra): distância 1 (i->y), len=7, sim=1-1/7≈0.857>=0.75, expande. Janela 2: [pereira, pereyra].\nsim(pereyra, santos): muito diferente, fecha. Janela 3: [santos].\nResultado final: 3 janelas de tamanhos 3, 2 e 1, capturando corretamente as variações de 'oliveira' e 'pereira' que uma janela fixa pequena poderia separar.",
+    "fontes": [
+      "Christen (2012), seç. 4.5, p. 81",
+      "Hernández & Stolfo (1995), ACM SIGMOD",
+      "Christen (2012), A survey of indexing techniques, IEEE TKDE 24(9)"
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        81,
+        89
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 3497,
+      "pos_palavras_chave": 8,
+      "aprovados": 1
+    },
+    "eventos": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 184,
+      "pos_palavras_chave": 2,
+      "aprovados": 0
+    },
+    "linkedin": {
+      "brutos": 10,
+      "pos_palavras_chave": 6,
+      "aprovados": 0
+    }
+  },
+  "saude": "atencao"
+}
