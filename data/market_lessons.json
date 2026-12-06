@@ -1,5 +1,51 @@
 [
  {
+  "data": "2026-12-06",
+  "habilidade": "S3",
+  "pct_vagas": 1,
+  "nivel_atual": "nao",
+  "o_que_e": "Amazon S3 é o serviço de armazenamento de objetos da AWS, usado para guardar dados brutos, processados e artefatos (modelos, logs, resultados de matching) em escala, de forma durável e barata. Organiza dados em buckets e prefixos (chaves), e é o backbone de data lakes modernos. Spark, Glue, Athena, EMR e praticamente todo pipeline de dados na AWS lê e escreve em S3.",
+  "por_que_pedem": "Vagas de entity resolution e MDM lidam com volumes massivos de dados (bilhões de registros) que normalmente residem em data lakes na nuvem, e S3 é o padrão de mercado para isso. Pedem porque o candidato precisa saber ingerir dados de fontes diversas, salvar outputs intermediários (blocos, pares candidatos, scores) e integrar com ferramentas de processamento distribuído sem reinventar storage próprio.",
+  "ponte_com_o_que_voce_sabe": "Você já pensa em termos de pipelines Spark com estágios de ingestão, normalização e output, só que hoje provavelmente usa HDFS, disco local ou outro storage. S3 é conceitualmente parecido: você troca o path 'hdfs://...' ou caminho local por 's3://bucket/prefixo/', e o Spark já tem conectores nativos (s3a) para ler/escrever Parquet, CSV, JSON direto de lá. Sua experiência com particionamento, formatos colunares e otimização de leitura em Spark se aplica quase sem alteração.",
+  "minimo_para_ficar_apto": [
+   "Criar e configurar um bucket S3, entender versionamento, permissões (IAM policies, bucket policies) e storage classes (Standard, IA, Glacier)",
+   "Ler e escrever dados Parquet/CSV do Spark usando s3a:// (configurar credenciais via IAM role ou access keys)",
+   "Entender particionamento de dados no S3 (prefixos tipo ano/mes/dia) e como isso afeta performance de leitura",
+   "Saber usar o AWS CLI (aws s3 cp, sync, ls) e o console da AWS para operações básicas",
+   "Conhecer conceitos de custo (requests, storage, transferência) e boas práticas de lifecycle policies"
+  ],
+  "plano_rapido": [
+   "2h: criar conta AWS free tier, criar um bucket, subir e baixar arquivos via console e CLI",
+   "3h: configurar IAM user/role com permissões mínimas para acesso ao bucket, entender política JSON básica",
+   "4h: rodar Spark local ou em container com dependências hadoop-aws, ler/escrever um DataFrame Parquet em S3 usando s3a://",
+   "3h: criar uma estrutura particionada (ex: year=2024/month=01/) e comparar performance de leitura filtrada vs sem partição",
+   "2h: estudar storage classes, lifecycle rules e versionamento no console",
+   "2h: revisar conceitos de segurança (bucket público vs privado, encryption at rest)"
+  ],
+  "mini_projeto": "Pegue um dataset público de registros (ex: dados abertos de saúde ou um dataset sintético de nomes/CPFs fictícios) e construa um pipeline: suba os dados brutos para S3 particionados por data, rode um job Spark que lê do S3, faz normalização e blocking (reaproveitando sua lógica com Splink/RapidFuzz), e escreve os resultados de matching de volta em outro prefixo no S3 em Parquet. Documente no README como seria perguntar sobre custo e segurança dessa arquitetura.",
+  "como_colocar_no_curriculo": "Pipelines de entity resolution em Spark com leitura/escrita de dados particionados em Amazon S3 (Parquet), incluindo configuração de IAM e otimização de custo de armazenamento.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre S3 e um sistema de arquivos tradicional como HDFS?",
+    "resposta": "S3 é um object storage, não um filesystem hierárquico real: as 'pastas' são simuladas por prefixos nas chaves dos objetos. Isso traz alta durabilidade e escalabilidade quase infinita, mas operações como rename são custosas (copy+delete) e não há garantias de append eficiente como no HDFS. Por isso formatos como Parquet e padrões de escrita write-once são preferidos."
+   },
+   {
+    "pergunta": "Como você otimizaria a leitura de um dataset grande no S3 via Spark?",
+    "resposta": "Particionando os dados por colunas de filtro frequente (data, região), usando formato colunar como Parquet com compressão, evitando muitos arquivos pequenos (small files problem) e configurando o Spark para usar committers otimizados para S3, como o S3A committer, para reduzir custos de listagem e consistência."
+   },
+   {
+    "pergunta": "Como você garantiria segurança dos dados sensíveis (ex: dados de saúde) armazenados em S3?",
+    "resposta": "Usaria bucket privado com bloqueio de acesso público, encryption at rest (SSE-S3 ou SSE-KMS), políticas IAM de mínimo privilégio, logging de acesso (S3 access logs ou CloudTrail) e, se necessário, VPC endpoints para evitar tráfego pela internet pública."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial da AWS: Amazon S3 User Guide",
+   "Documentação oficial da AWS: IAM User Guide",
+   "Documentação do Apache Spark: Integration with Cloud Infrastructures (Hadoop-AWS module)",
+   "AWS Skill Builder: cursos gratuitos introdutórios de S3 e IAM"
+  ]
+ },
+ {
   "data": "2026-12-05",
   "habilidade": "Reltio",
   "pct_vagas": 3,

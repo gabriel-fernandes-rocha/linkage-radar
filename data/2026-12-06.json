@@ -1,0 +1,141 @@
+{
+  "data": "2026-12-06",
+  "gerado_em": "2026-12-06T00:56-03:00",
+  "llm": true,
+  "serpapi_orcamento": 8,
+  "vagas": [],
+  "eventos": [],
+  "papers": [
+    {
+      "tipo": "paper",
+      "titulo": "Immunization coverage among Indigenous children in Chile: a record linkage approach",
+      "url": "https://doi.org/10.64898/2026.12.02.26369546",
+      "autores": "Cristian Flores-Peñailillo et al.",
+      "data": "2026-12-03",
+      "fonte": "OpenAlex",
+      "score": 4,
+      "juiz": "anthropic",
+      "motivo": "Paper com foco em record linkage determinístico para reconstruir status indígena em registros de saúde pública, aumentando identificação de 1,77% para 14,34% através de linkage entre registros de imunização, nascimento e dados administrativos.",
+      "resumo": "Estudo de linkage de registros para consolidar status indígena em registros de imunização no Chile (2018-2022), usando abordagem determinística com critérios de descendência materna. Avalia cobertura vacinal e pontualidade entre crianças indígenas e não indígenas através de linkage entre NIR, registros de nascimento e dados administrativos.",
+      "confianca": 0.95
+    },
+    {
+      "tipo": "paper",
+      "titulo": "From Variants to Verdicts: Onomastic Entity Resolution in Forensic Investigation",
+      "url": "https://doi.org/10.5195/names.2026.3016",
+      "autores": "Christopher Arrington et al.",
+      "data": "2026-12-04",
+      "fonte": "OpenAlex",
+      "score": 4,
+      "juiz": "anthropic",
+      "motivo": "Paper sobre algoritmo de entity resolution onomástico para matching de nomes em contexto forense, comparando abordagem sensível a variações de nomes com métodos tradicionais de string comparison.",
+      "resumo": "Propõe algoritmo onomasticamente sensível para resolver variantes de nomes pessoais em investigações forenses, considerando transliteração, diferenças tipográficas e convenções de nomes multiculturais. Avalia 5 mil pares de nomes comparando com algoritmo Jaro-Winkler.",
+      "confianca": 0.9
+    }
+  ],
+  "linkedin": [
+    {
+      "tipo": "linkedin",
+      "titulo": "Why Knowledge Graphs Matter in the Era of AI Agents",
+      "url": "https://ro.linkedin.com/pulse/why-knowledge-graphs-matter-era-ai-agents-moloy-kundu-jzxif?tl=ro",
+      "data": "",
+      "fonte": "LinkedIn",
+      "score": 3,
+      "juiz": "anthropic",
+      "motivo": "Post centra-se em entity resolution como técnica para estabelecer identidade canônica empresarial usando identificadores, normalização e similaridade.",
+      "resumo": "Post sobre knowledge graphs que dedica-se a entity resolution como mecanismo para gerar identidades empresariais canônicas usando identificadores governados, normalização de atributos e evidência de relacionamentos.",
+      "confianca": 0.9
+    },
+    {
+      "tipo": "linkedin",
+      "titulo": "Master Data Management for AI-Driven Enterprises",
+      "url": "https://jp.linkedin.com/pulse/master-data-management-ai-driven-enterprises-sanjeeve-kumar-gajadi-6dfbc?tl=ja",
+      "data": "",
+      "fonte": "LinkedIn",
+      "score": 10,
+      "juiz": "anthropic",
+      "motivo": "Post discute MDM com foco explícito em entity resolution, matching e merging, temas centrais do perfil.",
+      "resumo": "Post sobre Master Data Management que combina integração de dados, entity resolution, matching, merging, regras de survivorship e governança para empresas orientadas por IA.",
+      "confianca": 0.85
+    },
+    {
+      "tipo": "linkedin",
+      "titulo": "AI Ready Data: Why Enterprise Semantics Must Evolve for the Age of AI ...",
+      "url": "https://jp.linkedin.com/pulse/ai-ready-data-why-enterprise-semantics-must-evolve-age-chilima-dnjmf?tl=ja",
+      "data": "",
+      "fonte": "LinkedIn",
+      "score": 3,
+      "juiz": "anthropic",
+      "motivo": "Post aborda entity resolution e validação semântica em contexto de governança de dados e IA, temas relevantes ao perfil.",
+      "resumo": "Discussão sobre preparação de dados para IA que destaca entity resolution, validação semântica e importância contínua de governança mesmo com automação.",
+      "confianca": 0.8
+    }
+  ],
+  "vagas_abertas_total": 125,
+  "vagas_arquivadas_total": 270,
+  "rede": {
+    "pessoas_novas": 0,
+    "empresas_novas": 0
+  },
+  "pilula_mercado": "S3",
+  "brasil": {
+    "novas": 4,
+    "abertas": 41,
+    "arquivadas": 100,
+    "rede": {
+      "pessoas_novas": 0,
+      "empresas_novas": 2
+    }
+  },
+  "aula": {
+    "dia": 66,
+    "semana": 10,
+    "tema": "Sorted neighbourhood, q-grams e suffix arrays",
+    "tipo": "conceito",
+    "titulo": "Indexação baseada em q-grams",
+    "modulo": "Semana 10: Sorted neighbourhood, q-grams e suffix arrays",
+    "versao": 2,
+    "objetivo": "Explicar como a indexação baseada em q-grams gera variações da chave de bloqueio para capturar matches com erros de digitação, e calcular o número de sub-listas geradas por um BKV.",
+    "conceito": "Q-gram based indexing ataca o problema central do standard blocking e do sorted neighbourhood: quando dois registros são o mesmo indivíduo, mas o início da BKV difere (por erro de digitação ou variação), eles acabam em blocos diferentes e o par nunca é comparado. A solução é transformar cada BKV numa lista de q-grams (substrings de tamanho q, tipicamente bigramas ou trigramas) e gerar recursivamente sub-listas dessa lista removendo um q-gram por vez, criando múltiplas 'versões corrompidas' da chave original (Christen, 2012, seç. 4.6, p. 84-85).\n\nCada sub-lista é reconvertida em string e usada como chave de um índice invertido padrão. Como o mesmo registro é inserido em várias chaves (uma para cada variação), aumenta a chance de que duas BKVs diferentes, mas parecidas, compartilhem pelo menos uma variação em comum, caindo no mesmo bloco.\n\nO custo é alto: a geração recursiva de sub-listas é computacionalmente cara, e cada registro acaba em muitos blocos. Christen (2012, p. 85) cita avaliação empírica mostrando que esse custo geralmente supera o ganho de recall, tornando a técnica pouco viável para bases grandes.",
+    "como_funciona": "1. Escolher q (normalmente 2 ou 3) e extrair a lista de q-grams de cada BKV com janela deslizante: uma string de c caracteres gera k = c - q + 1 q-grams.\n2. Definir um limiar t (t < 1) que determina o tamanho mínimo das sub-listas a gerar: l = max(1, piso(k * t)).\n3. Gerar recursivamente todas as sub-listas de tamanho k-1, depois k-2, até chegar a l, removendo um q-gram por vez em cada nível (sem repetir sub-listas já geradas).\n4. Converter cada sub-lista de volta em string e usar como chave de um índice invertido padrão.\n5. Inserir o identificador do registro em todas as listas invertidas correspondentes às chaves geradas a partir de sua BKV.\n6. Gerar pares candidatos combinando registros que compartilham pelo menos uma chave.",
+    "exemplo": "BKV 'miller' (q=2): bigramas = [mi, il, ll, le, er], k=5. Com t=0.75, l = max(1, piso(5*0.75)) = max(1,3) = 3. Logo geramos sub-listas de tamanho 4 e de tamanho 3 (nunca descemos abaixo de l=3).\n\nNível k-1=4: removendo um bigrama por vez obtemos 5 sub-listas de tamanho 4, por exemplo [il,ll,le,er] (removeu 'mi'), [mi,ll,le,er] (removeu 'il'), etc.\n\nNível k-2=3: aplicando o mesmo processo recursivamente a cada sub-lista de tamanho 4, geram-se várias sub-listas de tamanho 3 (removendo duplicatas), como [ll,le,er], [il,le,er], [mi,le,er] etc.\n\nCada sub-lista reconvertida em string (ex.: 'illeer', 'mileer') vira uma chave de índice. O registro r1 ('miller') é inserido em todas essas chaves. Se outro registro tiver BKV 'muller', uma das suas variações ('ulleer', por exemplo) pode coincidir ou ser suficientemente próxima para compartilhar bloco, dependendo de como as chaves foram geradas (ver Fig. 4.7 do livro).",
+    "na_pratica": "Em Python, pode-se gerar os q-grams e sub-listas manualmente antes de alimentar um índice invertido (dict de lista). Não existe suporte nativo no Splink ou recordlinkage para q-gram based indexing recursivo (é raro em produção pelo custo); em vez disso, usa-se block_on combinado com comparações de similaridade (ex.: cl.JaroWinklerAtThresholds) para obter robustez sem explodir o número de blocos:\nfrom splink import block_on\nrules = [block_on('substr(surname,1,3)'), block_on('substr(surname,-3)')]\nIsso aproxima o efeito de q-grams (capturar variações no início/fim) com custo muito menor, delegando a tolerância a erro para a etapa de comparação, não para a indexação.",
+    "armadilha": "Aplicar q-gram indexing completo (com threshold t baixo) em bases com milhões de registros gera explosão combinatória de blocos e memória; profissionais experientes confundem 'mais robusto a erros' com 'sempre melhor', mas Christen (2012, p. 85) mostra que o custo computacional costuma superar o ganho de recall em bases grandes, por isso prefira SNA adaptativo ou q-grams apenas em subconjuntos pequenos/sujos.",
+    "desafio": "Para a BKV 'santos' (6 caracteres, q=2, portanto k=5 bigramas: sa,an,nt,to,os), com threshold t=0.6, calcule o tamanho mínimo das sub-listas l, e diga quantos níveis de recursão (tamanhos de sub-lista distintos) serão gerados entre k e l.",
+    "gabarito": "k=5. l = max(1, piso(5*0.6)) = max(1, piso(3.0)) = max(1,3) = 3. Os níveis gerados vão de tamanho k-1=4 até l=3, ou seja, dois níveis de recursão: sub-listas de tamanho 4 e de tamanho 3 (o nível 5, a lista original completa, também é mantido como chave, totalizando 3 tamanhos distintos de chave: 5, 4 e 3).",
+    "fontes": [
+      "Christen (2012), Data Matching, seç. 4.6, p. 84-85",
+      "Christen (2012), A survey of indexing techniques for scalable record linkage and deduplication, IEEE TKDE 24(9)"
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        81,
+        89
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 3515,
+      "pos_palavras_chave": 4,
+      "aprovados": 0
+    },
+    "eventos": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 183,
+      "pos_palavras_chave": 2,
+      "aprovados": 2
+    },
+    "linkedin": {
+      "brutos": 10,
+      "pos_palavras_chave": 4,
+      "aprovados": 3
+    }
+  },
+  "saude": "atencao"
+}

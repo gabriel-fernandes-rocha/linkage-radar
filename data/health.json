@@ -1,33 +1,33 @@
 {
- "data": "2026-12-05",
+ "data": "2026-12-06",
  "status": "atencao",
  "checks": [
   {
    "status": "atencao",
    "nome": "LinkedIn logado",
-   "detalhe": "sem varredura com sucesso há 16 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
+   "detalhe": "sem varredura com sucesso há 17 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
   }
  ],
  "fontes": {
   "jobs/adzuna": 0,
   "jobs/remoteok": 99,
-  "jobs/remotive": 240,
-  "jobs/greenhouse": 1333,
+  "jobs/remotive": 225,
+  "jobs/greenhouse": 1332,
   "jobs/lever": 302,
   "jobs/ashby": 61,
   "jobs/hn_who_is_hiring": 2,
   "jobs/serpapi_google_jobs": 0,
-  "jobs/gupy": 162,
-  "jobs/himalayas": 100,
+  "jobs/gupy": 160,
+  "jobs/himalayas": 102,
   "jobs/jobicy": 150,
   "jobs/workable": 280,
-  "jobs/weworkremotely": 729,
-  "jobs/social_posts": 7,
-  "jobs/linkedin_guest": 32,
-  "papers/arxiv": 9,
+  "jobs/weworkremotely": 749,
+  "jobs/social_posts": 12,
+  "jobs/linkedin_guest": 41,
+  "papers/arxiv": 8,
   "papers/openalex": 175,
   "linkedin/posts": 10,
-  "network/perfis": 10
+  "network/perfis": 11
  },
  "falhas": [
   "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)"
