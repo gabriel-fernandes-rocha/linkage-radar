@@ -1,5 +1,52 @@
 [
  {
+  "data": "2026-12-07",
+  "habilidade": "Azure",
+  "pct_vagas": 5,
+  "nivel_atual": "nao",
+  "o_que_e": "Azure é a plataforma de nuvem da Microsoft, com serviços de armazenamento (Data Lake, Blob Storage), processamento (Azure Databricks, Synapse Analytics), orquestração (Data Factory) e ML (Azure Machine Learning). Para engenheiros de dados, o foco principal costuma ser Databricks, Data Lake Storage, Data Factory e Synapse, que replicam em nuvem o que você já faz localmente com Spark e SQL.",
+  "por_que_pedem": "Vagas de ER/MDM e engenharia de dados em empresas maiores rodam pipelines em nuvem por escala, governança e integração com outros sistemas corporativos. Pedem Azure como proxy de que você sabe operar Spark, orquestrar pipelines e gerenciar dados em ambiente gerenciado, não porque a nuvem em si seja complexa de aprender.",
+  "ponte_com_o_que_voce_sabe": "Você já domina Spark e SQL em produção com volumes grandes, então Azure Databricks será quase transparente, é o mesmo PySpark/SQL que você escreve hoje, só mudando o ambiente de execução e a camada de armazenamento (ADLS no lugar do seu storage atual). Sua experiência com pipelines completos (ingestão, normalização, QA) mapeia direto para Data Factory + Databricks.",
+  "minimo_para_ficar_apto": [
+   "Saber navegar no portal Azure e criar recursos básicos (storage account, resource group)",
+   "Rodar notebooks PySpark no Azure Databricks e ler/escrever dados no ADLS Gen2",
+   "Entender o papel do Azure Data Factory para orquestração de pipelines (comparar com Airflow)",
+   "Conhecer conceitualmente Azure Synapse Analytics e quando usar vs Databricks",
+   "Noção básica de Azure Machine Learning para deploy de modelos (relevante pras vagas de ML)",
+   "Entender controle de acesso básico (Azure AD, RBAC) o suficiente para discutir em entrevista"
+  ],
+  "plano_rapido": [
+   "2h: criar conta gratuita Azure e explorar portal, criar storage account e resource group",
+   "4h: fazer tutorial oficial de Azure Databricks, criar cluster e rodar notebook PySpark lendo CSV do ADLS",
+   "3h: tutorial de Data Factory, criar um pipeline simples copiando dados entre storages",
+   "2h: ler overview de Synapse Analytics e comparar mentalmente com Databricks",
+   "3h: tutorial de Azure Machine Learning, registrar um modelo scikit-learn simples e fazer deploy",
+   "2h: revisar conceitos de Azure AD, RBAC e Key Vault para citar em entrevista"
+  ],
+  "mini_projeto": "Migre um pedaço do seu pipeline de record linkage para Azure: suba uma amostra de dados sintéticos no ADLS Gen2, rode o blocking e scoring com Splink/PySpark em um cluster Databricks, orquestre a execução via Data Factory, e registre o modelo de classificação final no Azure ML. Documente no GitHub comparando custos/arquitetura com sua stack on-premise atual.",
+  "como_colocar_no_curriculo": "Experiência prática com Azure Databricks, ADLS Gen2 e Data Factory para migração e orquestração de pipelines Spark de resolução de entidades (projeto pessoal aplicando stack de produção em ambiente cloud).",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre Azure Databricks e Azure Synapse Analytics?",
+    "resposta": "Databricks é otimizado para engenharia de dados e ML com Spark, com notebooks colaborativos e Delta Lake nativo. Synapse é mais voltado a data warehousing e BI, integrando SQL pools e Spark pools numa única plataforma analítica. Na prática, para pipelines complexos de transformação e ML eu usaria Databricks, para analytics e relatórios corporativos, Synapse."
+   },
+   {
+    "pergunta": "Como você orquestraria um pipeline de ingestão e matching de dados no Azure?",
+    "resposta": "Usaria Azure Data Factory para orquestrar a ingestão incremental dos dados brutos no ADLS Gen2, disparando um job Databricks com PySpark e Splink para normalização, blocking e scoring, salvando os resultados em Delta Lake, e monitoraria via Azure Monitor, de forma equivalente ao que já faço hoje com Spark e Airflow."
+   },
+   {
+    "pergunta": "Você tem experiência real com Azure em produção?",
+    "resposta": "Minha experiência de produção é com Spark, Elasticsearch e Splink on-premise/cloud agnóstico em bilhões de registros de saúde e proteção social. Estudei e pratiquei Azure Databricks e Data Factory replicando esses pipelines, e a transição é direta já que a lógica de Spark e SQL é a mesma, mudando só a camada de infraestrutura gerenciada."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Microsoft Learn (documentação oficial e trilhas gratuitas de Azure Databricks, Data Factory e Synapse)",
+   "Azure Databricks documentation (databricks.com/azure)",
+   "Curso Microsoft Learn: DP-203 Data Engineering on Microsoft Azure",
+   "Documentação oficial do Azure Machine Learning"
+  ]
+ },
+ {
   "data": "2026-12-06",
   "habilidade": "S3",
   "pct_vagas": 1,
