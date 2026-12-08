@@ -49,7 +49,7 @@
       "estimado": false
     },
     "desde": "2026-11-30",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -113,71 +113,12 @@
       "estimado": false
     },
     "desde": "2026-11-22",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-19",
     "local": "San José, San José, Costa Rica",
     "empresa": "FullStack"
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Manager, Data Science (m/f/d) - LinkedIn Brasil",
-    "url": "https://br.linkedin.com/jobs/view/senior-manager-data-science-m-f-d-at-bain-company-4488378260",
-    "data": "",
-    "fonte": "LinkedIn Jobs",
-    "score": 3,
-    "juiz": "anthropic",
-    "motivo": "Vaga de Senior Manager, Data Science (LinkedIn Brasil) citando entity resolution em dados enterprise como requisito relevante para o cargo.",
-    "resumo": "Vaga de Senior Manager, Data Science (LinkedIn Brasil) exigindo experiência com entity resolution em dados enterprise desorganizados e sistemas agentic.",
-    "confianca": 0.88,
-    "requisitos": {
-      "obrigatorios": [
-        "Bayesian statistical modeling",
-        "Experiment design",
-        "Entity resolution"
-      ],
-      "desejaveis": []
-    },
-    "senioridade": "senior",
-    "modalidade": "nao_informado",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "Brazil"
-      ],
-      "cidades": [
-        "São Paulo"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": null,
-    "ingles": "nao_informado",
-    "foco_er": 0.2,
-    "encaixe": 0.39,
-    "compat_detalhe": {
-      "habilidades": 67,
-      "senioridade": 75,
-      "local": 75,
-      "ingles": 100,
-      "foco": 88,
-      "senioridade_txt": "nível senior",
-      "local_txt": "modalidade não informada, no Brasil (talvez mudança de cidade)",
-      "faltam": [],
-      "parciais": [
-        "Bayesian statistical modeling",
-        "Experiment design"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-12-03",
-    "verificada_em": "2026-12-07",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-12",
-    "local": "São Paulo e Região",
-    "empresa": "Bain & Company"
   },
   {
     "tipo": "vaga",
@@ -238,7 +179,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -314,7 +255,7 @@
       "estimado": false
     },
     "desde": "2026-10-26",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -374,7 +315,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -416,7 +357,7 @@
       "estimado": false
     },
     "desde": "2026-10-30",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -458,8 +399,75 @@
       "estimado": false
     },
     "desde": "2026-10-29",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Principal ML Engineer – Graph Analytics",
+    "url": "https://us.jobrapido.com/jobpreview/4051947756724420608",
+    "empresa": "Danta Technologies",
+    "local": "Atlanta, GA",
+    "fonte": "Google Jobs",
+    "publicada_em": "2026-12-05",
+    "score": 17,
+    "juiz": "anthropic",
+    "motivo": "Vaga explícita de Principal Identity Resolution & Graph ML Lead com foco em matching probabilístico, graph clustering e probabilistic record linkage.",
+    "resumo": "Danta Technologies busca Principal ML Engineer para Identity Resolution e Graph Analytics, com experiência em Fellegi-Sunter, probabilistic record linkage, embeddings e constrained graph clustering, em contrato de 6+ meses em Atlanta.",
+    "confianca": 0.92,
+    "requisitos": {
+      "obrigatorios": [
+        "Fellegi-Sunter",
+        "Expectation-Maximization",
+        "entity resolution",
+        "record linkage",
+        "graph clustering",
+        "Louvain",
+        "Leiden",
+        "embeddings",
+        "IDF weighting",
+        "NLP"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "staff/principal",
+    "modalidade": "hibrido",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "United States"
+      ],
+      "cidades": [
+        "Atlanta"
+      ]
+    },
+    "patrocina_visto": false,
+    "contratacao": "contractor_global",
+    "anos_experiencia_min": null,
+    "ingles": "fluente",
+    "foco_er": 1,
+    "encaixe": 0.27,
+    "compat_detalhe": {
+      "habilidades": 75,
+      "senioridade": 45,
+      "local": 85,
+      "ingles": 85,
+      "foco": 100,
+      "senioridade_txt": "nível staff/principal",
+      "local_txt": "freelance/contractor (United States)",
+      "faltam": [],
+      "parciais": [
+        "Fellegi-Sunter",
+        "Louvain",
+        "Leiden",
+        "embeddings",
+        "NLP"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-08",
+    "verificada_em": "2026-12-08",
+    "nova": true
   },
   {
     "tipo": "vaga",
@@ -518,7 +526,7 @@
       "estimado": false
     },
     "desde": "2026-11-21",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-20",
@@ -576,7 +584,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -639,7 +647,7 @@
       "estimado": false
     },
     "desde": "2026-11-21",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-19",
@@ -702,7 +710,7 @@
       "estimado": false
     },
     "desde": "2026-10-22",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -761,8 +769,70 @@
       "estimado": false
     },
     "desde": "2026-10-16",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Remote Senior Software Engineer: Identity Resolution",
+    "url": "https://www.jobleads.com/us/job/remote-senior-software-engineer-identity-resolution--salt-lake-city--ebe028d66a4df3a485a41cf58d1b12ed4",
+    "empresa": "Acxiom",
+    "local": "Anywhere",
+    "fonte": "Google Jobs",
+    "publicada_em": "2026-12-02",
+    "score": 6,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Senior Software Engineer focada em identity resolution e entity resolution systems em larga escala, real-time APIs e batch processing, stack tecnológico alinhado (Spark, Python, Scala, SQL, AWS, Databricks).",
+    "resumo": "Acxiom busca Senior Software Engineer remoto para design e desenvolvimento de sistemas high-scale de identity resolution e entity resolution, com APIs real-time e processamento batch, stack: Java, Python, Scala, Spark, SQL, AWS, Databricks.",
+    "confianca": 0.9,
+    "requisitos": {
+      "obrigatorios": [
+        "Java",
+        "Python",
+        "Scala",
+        "Spark",
+        "SQL",
+        "AWS",
+        "Databricks",
+        "entity resolution"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "nao_informado",
+      "paises": [],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": null,
+    "ingles": "fluente",
+    "foco_er": 0.7,
+    "encaixe": 0.23,
+    "compat_detalhe": {
+      "habilidades": 44,
+      "senioridade": 75,
+      "local": 60,
+      "ingles": 85,
+      "foco": 96,
+      "senioridade_txt": "nível senior",
+      "local_txt": "local de contratação não informado",
+      "faltam": [
+        "Java",
+        "Scala",
+        "AWS",
+        "Databricks"
+      ],
+      "parciais": [
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-08",
+    "verificada_em": "2026-12-08",
+    "nova": true
   },
   {
     "tipo": "vaga",
@@ -832,77 +902,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-07",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Data Quality Analytics Engineer",
-    "url": "https://www.gravityitresources.com/job/9870-data-quality-analytics-engineer-miami-florida/",
-    "empresa": "Gravity IT Resources",
-    "local": "Miami, FL",
-    "fonte": "Google Jobs",
-    "publicada_em": null,
-    "score": 7,
-    "juiz": "anthropic",
-    "motivo": "Vaga de Data Quality Analytics Engineer que situa MDM como responsabilidade central, design e operação de frameworks de data quality e MDM em escala empresarial.",
-    "resumo": "Gravity IT Resources procura Data Quality Analytics Engineer que combine data quality, master data management, data protection e analytics, operacionalizando frameworks MDM em escala empresarial.",
-    "confianca": 0.85,
-    "requisitos": {
-      "obrigatorios": [
-        "SQL",
-        "Python",
-        "Snowflake",
-        "AWS"
-      ],
-      "desejaveis": [
-        "Ataccama ONE",
-        "Reltio",
-        "Varonis",
-        "AWS Bedrock",
-        "S3",
-        "Glue",
-        "Lambda",
-        "Step Functions"
-      ]
-    },
-    "senioridade": "pleno",
-    "modalidade": "hibrido",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "United States"
-      ],
-      "cidades": [
-        "Miami",
-        "Irving"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "contractor_global",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.5,
-    "encaixe": 0.21,
-    "compat_detalhe": {
-      "habilidades": 28,
-      "senioridade": 60,
-      "local": 85,
-      "ingles": 85,
-      "foco": 92,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "freelance/contractor (United States)",
-      "faltam": [
-        "Snowflake",
-        "AWS"
-      ],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-03",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -971,7 +971,7 @@
       "estimado": false
     },
     "desde": "2026-10-29",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -1035,8 +1035,76 @@
       "estimado": false
     },
     "desde": "2026-11-06",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Identity Resolution Engineer | Real-Time, Remote",
+    "url": "https://www.jobleads.com/us/job/senior-identity-resolution-engineer-real-time-remote--united-states--ed0d69b65fa2938c18af53c5820771554",
+    "empresa": "Acxiom",
+    "local": "Anywhere",
+    "fonte": "Google Jobs",
+    "publicada_em": "2026-12-01",
+    "score": 11,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Senior Engineer focada explicitamente em identity resolution, entity resolution, data matching e match/linking, com stack técnico alinhado (Java, Python, Scala, Spark, SQL, AWS, Databricks), remota.",
+    "resumo": "Acxiom contrata Senior Software Engineer remoto para design e suporte de sistemas high-scale de identity resolution e data matching em real-time e batch, exigindo Java, Python, Scala, Spark, SQL, AWS e Databricks.",
+    "confianca": 0.9,
+    "requisitos": {
+      "obrigatorios": [
+        "Java",
+        "Python",
+        "Scala",
+        "Spark",
+        "SQL",
+        "AWS",
+        "Databricks",
+        "entity resolution",
+        "REST APIs",
+        "Git",
+        "CI/CD"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "nao_informado",
+      "paises": [],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0.7,
+    "encaixe": 0.17,
+    "compat_detalhe": {
+      "habilidades": 36,
+      "senioridade": 60,
+      "local": 60,
+      "ingles": 85,
+      "foco": 96,
+      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
+      "local_txt": "local de contratação não informado",
+      "faltam": [
+        "Java",
+        "Scala",
+        "AWS",
+        "Databricks",
+        "REST APIs",
+        "CI/CD"
+      ],
+      "parciais": [
+        "SQL",
+        "Git"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-08",
+    "verificada_em": "2026-12-08",
+    "nova": true
   },
   {
     "tipo": "vaga",
@@ -1105,7 +1173,7 @@
       "estimado": false
     },
     "desde": "2026-11-18",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -1172,7 +1240,7 @@
       "estimado": false
     },
     "desde": "2026-10-31",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -1241,7 +1309,7 @@
       "estimado": false
     },
     "desde": "2026-11-18",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-18",
@@ -1318,7 +1386,7 @@
       "estimado": false
     },
     "desde": "2026-11-15",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-16",
@@ -1379,7 +1447,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -1421,7 +1489,7 @@
       "estimado": false
     },
     "desde": "2026-10-31",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -1491,7 +1559,7 @@
       "estimado": false
     },
     "desde": "2026-10-24",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -1574,7 +1642,7 @@
       "estimado": false
     },
     "desde": "2026-11-16",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-13",
@@ -1641,7 +1709,7 @@
       "estimado": false
     },
     "desde": "2026-10-30",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -1700,7 +1768,7 @@
       "estimado": false
     },
     "desde": "2026-11-30",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -1756,7 +1824,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -1813,7 +1881,7 @@
       "estimado": false
     },
     "desde": "2026-10-13",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-19",
@@ -1878,8 +1946,8 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-07",
-    "nova": true,
+    "verificada_em": "2026-12-08",
+    "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-04",
     "local": "Londres e Região, Reino Unido",
@@ -1950,7 +2018,7 @@
       "estimado": false
     },
     "desde": "2026-11-28",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -2005,7 +2073,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -2062,7 +2130,7 @@
       "estimado": false
     },
     "desde": "2026-11-22",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -2117,7 +2185,7 @@
       "estimado": false
     },
     "desde": "2026-11-18",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -2171,7 +2239,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -2247,7 +2315,7 @@
       "estimado": false
     },
     "desde": "2026-10-28",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-28",
@@ -2314,8 +2382,8 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-07",
-    "nova": true,
+    "verificada_em": "2026-12-08",
+    "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-23",
     "local": "Nova Jersey, Estados Unidos",
@@ -2373,7 +2441,7 @@
       "estimado": false
     },
     "desde": "2026-12-05",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -2426,7 +2494,7 @@
       "estimado": false
     },
     "desde": "2026-12-03",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-03",
@@ -2485,7 +2553,7 @@
       "estimado": false
     },
     "desde": "2026-12-02",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -2544,7 +2612,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -2607,7 +2675,7 @@
       "estimado": false
     },
     "desde": "2026-11-21",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -2687,7 +2755,7 @@
       "estimado": false
     },
     "desde": "2026-11-19",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -2745,7 +2813,7 @@
       "estimado": false
     },
     "desde": "2026-11-17",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-17",
@@ -2804,7 +2872,7 @@
       "estimado": false
     },
     "desde": "2026-11-15",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-11",
@@ -2868,8 +2936,135 @@
       "estimado": false
     },
     "desde": "2026-11-11",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Identity Resolution Engineer – Real-Time & Batch",
+    "url": "https://www.jobleads.com/us/job/senior-identity-resolution-engineer-real-time-batch--conway--e8b522569bb1cf1893b6778388f212e5d",
+    "empresa": "C0001 Acxiom LLC",
+    "local": "Conway, AR",
+    "fonte": "Google Jobs",
+    "publicada_em": "2026-12-01",
+    "score": 6,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Senior Engineer focada em Identity Resolution e Entity Resolution systems, match and resolve identities em larga escala, real-time e batch workflows, stack alinhado (Java, Python, Scala, Spark, AWS, Databricks).",
+    "resumo": "Acxiom em Conway, AR, busca Senior Software Engineer para design e construção de sistemas high-scale de Identity Resolution e Entity Resolution, real-time e batch workflows com Java, Python, Scala, Spark, AWS e Databricks.",
+    "confianca": 0.9,
+    "requisitos": {
+      "obrigatorios": [
+        "Java",
+        "Python",
+        "Scala",
+        "Spark",
+        "AWS",
+        "Databricks"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "United States"
+      ],
+      "cidades": [
+        "Conway, AR"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": null,
+    "ingles": "fluente",
+    "foco_er": 0.8,
+    "encaixe": 0.04,
+    "compat_detalhe": {
+      "habilidades": 33,
+      "senioridade": 75,
+      "local": 12,
+      "ingles": 85,
+      "foco": 97,
+      "senioridade_txt": "nível senior",
+      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "faltam": [
+        "Java",
+        "Scala",
+        "AWS",
+        "Databricks"
+      ],
+      "parciais": [],
+      "estimado": false
+    },
+    "desde": "2026-12-08",
+    "verificada_em": "2026-12-08",
+    "nova": true
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Identity Resolution Engineer Remote, Real-Time & Scalable",
+    "url": "https://bebee.com/us/jobs/senior-identity-resolution-engineer-remote-real-time-scalable-acxiom-albany--lensa-7428_1c30c1480de852d6b092c311ed4d0c6e9733b9d9560d39d9727908a249dcd535",
+    "empresa": "Acxiom",
+    "local": "New York",
+    "fonte": "Google Jobs",
+    "publicada_em": "2026-11-12",
+    "score": 3,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Senior Engineer em identity resolution systems focada em match, link e resolve de identidades em larga escala com APIs real-time, stack técnico alinhado (Java, Python, Scala, Spark, SQL, AWS, Databricks).",
+    "resumo": "Acxiom busca Senior Software Engineer para design e desenvolvimento de sistemas high-scale de identity resolution com matching, linking e identity resolution real-time, usando Java, Python, Scala, Spark, SQL, AWS e Databricks.",
+    "confianca": 0.9,
+    "requisitos": {
+      "obrigatorios": [
+        "Java",
+        "Python",
+        "Scala",
+        "Spark",
+        "SQL",
+        "AWS",
+        "Databricks"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "United States"
+      ],
+      "cidades": [
+        "New York"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": null,
+    "ingles": "fluente",
+    "foco_er": 0.8,
+    "encaixe": 0.04,
+    "compat_detalhe": {
+      "habilidades": 36,
+      "senioridade": 75,
+      "local": 12,
+      "ingles": 85,
+      "foco": 97,
+      "senioridade_txt": "nível senior",
+      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "faltam": [
+        "Java",
+        "Scala",
+        "AWS",
+        "Databricks"
+      ],
+      "parciais": [
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-08",
+    "verificada_em": "2026-12-08",
+    "nova": true
   },
   {
     "tipo": "vaga",
@@ -2931,8 +3126,8 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-07",
-    "nova": true,
+    "verificada_em": "2026-12-08",
+    "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-02",
     "local": "Sydney, Nova Gales do Sul, Austrália",
@@ -3003,7 +3198,7 @@
       "estimado": false
     },
     "desde": "2026-11-27",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-26",
@@ -3081,7 +3276,7 @@
       "estimado": false
     },
     "desde": "2026-11-26",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -3144,7 +3339,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-20",
@@ -3206,7 +3401,7 @@
       "estimado": false
     },
     "desde": "2026-11-16",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-11",
@@ -3265,7 +3460,7 @@
       "estimado": false
     },
     "desde": "2026-11-15",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-11",
@@ -3333,7 +3528,7 @@
       "estimado": false
     },
     "desde": "2026-11-10",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-20",
@@ -3397,7 +3592,7 @@
       "estimado": false
     },
     "desde": "2026-11-10",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -3463,7 +3658,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-04",
@@ -3521,7 +3716,7 @@
       "estimado": false
     },
     "desde": "2026-11-05",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -3596,7 +3791,7 @@
       "estimado": false
     },
     "desde": "2026-10-29",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-28",
@@ -3657,7 +3852,7 @@
       "estimado": false
     },
     "desde": "2026-10-21",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-11",
@@ -3715,7 +3910,7 @@
       "estimado": false
     },
     "desde": "2026-10-16",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-12",
@@ -3771,9 +3966,74 @@
       "estimado": false
     },
     "desde": "2026-10-10",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "publicada_em": "2026-10-09"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Principal Identity Resolution & Graph ML Architect",
+    "url": "https://www.jobleads.com/us/job/principal-identity-resolution-graph-ml-architect--atlanta--ef9e36470516d91d5d5dc682ec0a1eee0",
+    "empresa": "Danta Technologies",
+    "local": "Atlanta, GA",
+    "fonte": "Google Jobs",
+    "publicada_em": "2026-12-04",
+    "score": 14,
+    "juiz": "anthropic",
+    "motivo": "Vaga centralizada em identity resolution, probabilistic record linkage (Fellegi-Sunter), embeddings, graph clustering e entity matching em larga escala.",
+    "resumo": "Danta Technologies contrata Principal ML Engineer ou Identity Resolution & Graph ML Lead para desenvolver probabilistic matching engines, constrained graph clustering e entity matching avançado, contrato de 6 meses em Atlanta com possível extensão.",
+    "confianca": 0.93,
+    "requisitos": {
+      "obrigatorios": [
+        "Fellegi-Sunter",
+        "Expectation-Maximization",
+        "entity resolution",
+        "record linkage",
+        "graph clustering",
+        "Louvain",
+        "Leiden",
+        "embeddings",
+        "IDF weighting"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "staff/principal",
+    "modalidade": "hibrido",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "United States"
+      ],
+      "cidades": [
+        "Atlanta"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": null,
+    "ingles": "fluente",
+    "foco_er": 1,
+    "encaixe": 0.03,
+    "compat_detalhe": {
+      "habilidades": 78,
+      "senioridade": 45,
+      "local": 8,
+      "ingles": 85,
+      "foco": 100,
+      "senioridade_txt": "nível staff/principal",
+      "local_txt": "hibrido em United States, sem patrocínio de visto",
+      "faltam": [],
+      "parciais": [
+        "Fellegi-Sunter",
+        "Louvain",
+        "Leiden",
+        "embeddings"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-08",
+    "verificada_em": "2026-12-08",
+    "nova": true
   },
   {
     "tipo": "vaga",
@@ -3839,8 +4099,8 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-07",
-    "nova": true,
+    "verificada_em": "2026-12-08",
+    "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-03",
     "local": "Gurgaon, Harianá, Índia",
@@ -3920,7 +4180,7 @@
       "estimado": false
     },
     "desde": "2026-12-03",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-30",
@@ -3988,7 +4248,7 @@
       "estimado": false
     },
     "desde": "2026-12-03",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-01",
@@ -4050,7 +4310,7 @@
       "estimado": false
     },
     "desde": "2026-12-02",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -4107,7 +4367,7 @@
       "estimado": false
     },
     "desde": "2026-12-02",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-02",
@@ -4177,7 +4437,7 @@
       "estimado": false
     },
     "desde": "2026-11-30",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -4238,7 +4498,7 @@
       "estimado": false
     },
     "desde": "2026-11-28",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-27",
@@ -4305,7 +4565,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -4369,7 +4629,7 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -4435,7 +4695,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -4525,7 +4785,7 @@
       "estimado": false
     },
     "desde": "2026-11-18",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -4582,7 +4842,7 @@
       "estimado": false
     },
     "desde": "2026-11-16",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -4642,7 +4902,7 @@
       "estimado": false
     },
     "desde": "2026-11-12",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -4715,7 +4975,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -4787,7 +5047,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-04",
@@ -4860,7 +5120,7 @@
       "estimado": false
     },
     "desde": "2026-11-03",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -4927,7 +5187,7 @@
       "estimado": false
     },
     "desde": "2026-10-27",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -5003,7 +5263,7 @@
       "estimado": false
     },
     "desde": "2026-10-24",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -5062,7 +5322,7 @@
       "estimado": false
     },
     "desde": "2026-10-24",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-15",
@@ -5116,7 +5376,7 @@
       "estimado": false
     },
     "desde": "2026-10-21",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-19",
@@ -5203,7 +5463,7 @@
       "estimado": false
     },
     "desde": "2026-10-15",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -5272,7 +5532,7 @@
       "estimado": false
     },
     "desde": "2026-10-12",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "publicada_em": "2026-10-11"
   },
@@ -5359,7 +5619,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-01",
@@ -5447,7 +5707,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-30",
@@ -5504,7 +5764,7 @@
       "estimado": false
     },
     "desde": "2026-11-30",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-16",
@@ -5579,7 +5839,7 @@
       "estimado": false
     },
     "desde": "2026-11-30",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-16",
@@ -5655,7 +5915,7 @@
       "estimado": false
     },
     "desde": "2026-11-27",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-25",
@@ -5730,7 +5990,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -5814,7 +6074,7 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -5871,7 +6131,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -5925,7 +6185,7 @@
       "estimado": false
     },
     "desde": "2026-11-22",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -5984,7 +6244,7 @@
       "estimado": false
     },
     "desde": "2026-11-17",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-12",
@@ -6074,7 +6334,7 @@
       "estimado": false
     },
     "desde": "2026-11-16",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-13",
@@ -6149,7 +6409,7 @@
       "estimado": false
     },
     "desde": "2026-11-16",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-14",
@@ -6218,7 +6478,7 @@
       "estimado": false
     },
     "desde": "2026-11-15",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-12",
@@ -6286,7 +6546,7 @@
       "estimado": false
     },
     "desde": "2026-11-14",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -6351,7 +6611,7 @@
       "estimado": false
     },
     "desde": "2026-11-14",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-12",
@@ -6426,7 +6686,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -6489,7 +6749,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -6564,7 +6824,7 @@
       "estimado": false
     },
     "desde": "2026-11-12",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-16",
@@ -6635,7 +6895,7 @@
       "estimado": false
     },
     "desde": "2026-11-08",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -6705,7 +6965,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-11",
@@ -6763,7 +7023,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -6841,7 +7101,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -6917,7 +7177,7 @@
       "estimado": false
     },
     "desde": "2026-11-03",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -6989,7 +7249,7 @@
       "estimado": false
     },
     "desde": "2026-11-01",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -7063,7 +7323,7 @@
       "estimado": false
     },
     "desde": "2026-10-24",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-19",
@@ -7141,7 +7401,7 @@
       "estimado": false
     },
     "desde": "2026-10-21",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-19",
@@ -7210,7 +7470,7 @@
       "estimado": false
     },
     "desde": "2026-10-16",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-04",
@@ -7281,7 +7541,7 @@
       "estimado": false
     },
     "desde": "2026-10-15",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -7337,72 +7597,12 @@
       "estimado": false
     },
     "desde": "2026-10-13",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-05",
     "local": "Austin",
     "empresa": "TrendAI"
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Staff Machine Learning Engineer, Ads Measurement Remote - United States",
-    "url": "https://talents.vaia.com/companies/reddit/senior-staff-machine-learning-engineer-ads-measurement-remote-united-states-29845546/",
-    "empresa": "Reddit",
-    "local": "Anywhere",
-    "fonte": "Google Jobs",
-    "score": 4,
-    "motivo": "Vaga de Principal ML Engineer com especialização em identity resolution, identity graphs, device graphs e probabilistic matching, alinhada diretamente com expertise em entity matching do leitor.",
-    "resumo": "Reddit busca Principal Machine Learning Engineer para Ads Measurement com foco em identity resolution, identity graphs e probabilistic matching de identifiers (cookies, emails, phone numbers, IP addresses). Requer 10 anos de engenharia de software e 5 anos em ML-driven systems.",
-    "confianca": 0.92,
-    "requisitos": {
-      "obrigatorios": [
-        "TensorFlow",
-        "PyTorch",
-        "Spark",
-        "Kafka",
-        "Beam",
-        "Flink"
-      ],
-      "desejaveis": []
-    },
-    "senioridade": "staff/principal",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 10,
-    "ingles": "fluente",
-    "foco_er": 1.0,
-    "encaixe": 0.02,
-    "compat_detalhe": {
-      "habilidades": 25,
-      "senioridade": 40,
-      "local": 12,
-      "ingles": 85,
-      "foco": 100,
-      "senioridade_txt": "pede 10+ anos (você tem 2.9)",
-      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
-      "faltam": [
-        "TensorFlow",
-        "PyTorch",
-        "Kafka",
-        "Flink"
-      ],
-      "parciais": [
-        "Beam"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-10-08",
-    "verificada_em": "2026-12-07",
-    "nova": false
   },
   {
     "tipo": "vaga",
@@ -7470,7 +7670,7 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -7534,7 +7734,7 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -7587,7 +7787,7 @@
       "estimado": false
     },
     "desde": "2026-11-17",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-14",
@@ -7661,7 +7861,7 @@
       "estimado": false
     },
     "desde": "2026-11-12",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -7722,7 +7922,7 @@
       "estimado": false
     },
     "desde": "2026-11-09",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -7797,7 +7997,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -7868,7 +8068,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false
   },
   {
@@ -7975,7 +8175,7 @@
       "estimado": false
     },
     "desde": "2026-10-24",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   },
@@ -8047,7 +8247,7 @@
       "estimado": false
     },
     "desde": "2026-10-24",
-    "verificada_em": "2026-12-07",
+    "verificada_em": "2026-12-08",
     "nova": false,
     "enriquecida": true
   }

@@ -1383,6 +1383,11 @@
   "nivel": "nao",
   "nome": "Excel"
  },
+ "expectation-maximization": {
+  "motivo": "Splink usa EM para Fellegi-Sunter",
+  "nivel": "tem",
+  "nome": "Expectation-Maximization"
+ },
  "experian": {
   "motivo": "sem evidência ferramenta MDM comercial",
   "nivel": "nao",
@@ -1678,6 +1683,11 @@
   "nivel": "parcial",
   "nome": "Graph algorithms"
  },
+ "graph clustering": {
+  "motivo": "componentes conexos para clustering de entidades em produção",
+  "nivel": "tem",
+  "nome": "graph clustering"
+ },
  "graph data modeling": {
   "motivo": "conexões de clusters de entidades próximas a modelagem em grafos",
   "nivel": "parcial",
@@ -1923,6 +1933,11 @@
   "nivel": "tem",
   "nome": "Identity resolution"
  },
+ "idf weighting": {
+  "motivo": "Splink/RapidFuzz usam TF-IDF em comparadores",
+  "nivel": "tem",
+  "nome": "IDF weighting"
+ },
  "idq": {
   "motivo": "Informatica Data Quality não mencionado",
   "nivel": "nao",
@@ -2158,6 +2173,11 @@
   "nivel": "parcial",
   "nome": "Learning-to-rank"
  },
+ "leiden": {
+  "motivo": "faz clustering de entidades, não cita algoritmo específico",
+  "nivel": "parcial",
+  "nome": "Leiden"
+ },
  "lemit": {
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
@@ -2227,6 +2247,11 @@
   "motivo": "não mencionado",
   "nivel": "nao",
   "nome": "Looker Studio"
+ },
+ "louvain": {
+  "motivo": "faz clustering de entidades, não cita algoritmo específico",
+  "nivel": "parcial",
+  "nome": "Louvain"
  },
  "lsh": {
   "motivo": "faz blocking, técnica próxima de LSH",

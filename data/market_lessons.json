@@ -1,5 +1,53 @@
 [
  {
+  "data": "2026-12-08",
+  "habilidade": "Java",
+  "pct_vagas": 8,
+  "nivel_atual": "nao",
+  "o_que_e": "Java é uma linguagem orientada a objetos, compilada para bytecode e executada na JVM, muito usada em sistemas corporativos, motores de busca e plataformas de dados em larga escala. Ferramentas centrais do ecossistema de entity resolution e graph analytics, como Elasticsearch/Lucene, Neo4j, Hadoop e partes do próprio Spark, são escritas em Java ou rodam na JVM. Dominar o básico de Java permite ler código-fonte dessas ferramentas, escrever plugins, UDFs de alta performance e integrar sistemas legados.",
+  "por_que_pedem": "Vagas de ER/linkage e graph engineering frequentemente envolvem integração com sistemas corporativos legados (bancos, seguradoras, governo) que são majoritariamente Java, além de customização de motores como Elasticsearch, Neo4j e frameworks de grafo (JanusGraph, TinkerPop) que expõem APIs Java nativas. Empresas também usam Java para componentes de alta performance dentro de pipelines Spark (JVM é o runtime nativo do Spark).",
+  "ponte_com_o_que_voce_sabe": "Você já programa em Python com lógica de negócio complexa (blocking, scoring, matching) e usa Spark, que roda sobre a JVM e tem APIs quase espelhadas em Java/Scala. Você também usa Elasticsearch, cujo mecanismo interno é Java puro, então já conhece os conceitos (índices, queries, scoring) que precisaria apenas reescrever na sintaxe Java. Isso reduz drasticamente a curva de aprendizado: o desafio é sintaxe e tipagem estática, não lógica.",
+  "minimo_para_ficar_apto": [
+   "Sintaxe básica: classes, interfaces, tipos primitivos, coleções (List, Map, Set)",
+   "Orientação a objetos: herança, polimorfismo, encapsulamento",
+   "Streams API e lambdas (equivalente funcional ao que você já faz em Python)",
+   "Build tools: Maven ou Gradle para gerenciar dependências",
+   "Ler e entender um projeto Java mediano (ex.: um plugin Elasticsearch ou job Spark em Java)",
+   "Noções de JVM: garbage collection, memória heap, por que isso importa em performance"
+  ],
+  "plano_rapido": [
+   "2h: revisar sintaxe Java via tutorial oficial Oracle (tipos, classes, métodos)",
+   "3h: praticar coleções e streams reescrevendo 3-4 scripts Python simples em Java",
+   "2h: configurar projeto com Maven, entender pom.xml e dependências",
+   "3h: ler código-fonte de um conector Elasticsearch-Spark em Java para reconhecer padrões",
+   "2h: escrever uma pequena classe Java que lê CSV, normaliza strings e grava em Elasticsearch",
+   "2h: revisar conceitos de JVM e tuning básico (heap, GC) ligados a Spark"
+  ],
+  "mini_projeto": "Reescrever em Java um pequeno pipeline de normalização e indexação que você já tem em Python: ler um CSV de registros (nome, data de nascimento, endereço), aplicar normalização de strings (lowercase, remoção de acentos) e indexar no Elasticsearch usando o cliente Java oficial. Isso mostra capacidade de transitar entre as duas linguagens no mesmo domínio que você já domina.",
+  "como_colocar_no_curriculo": "Conhecimento funcional de Java para leitura de código, integração com APIs Java (Elasticsearch, Spark) e pequenos utilitários, aplicado em contexto de pipelines de entity resolution.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Você tem experiência prática com Java em produção?",
+    "resposta": "Tenho conhecimento funcional, focado em ler e integrar com APIs Java como Elasticsearch e Spark, e consigo escrever utilitários simples. Minha experiência principal é em Python e Scala/Spark, mas entendo bem os conceitos de JVM e OO que se aplicam diretamente."
+   },
+   {
+    "pergunta": "Qual a diferença entre uma interface e uma classe abstrata em Java?",
+    "resposta": "Interface define um contrato (métodos sem implementação, podendo ter default methods desde Java 8) e permite múltipla 'herança' de comportamento; classe abstrata pode ter estado e implementação parcial, mas só permite herança simples. Uso interface quando quero definir capacidade, e classe abstrata quando quero compartilhar código comum entre subclasses relacionadas."
+   },
+   {
+    "pergunta": "Como você lidaria com um job Spark escrito em Java que precisa ser otimizado?",
+    "resposta": "Primeiro analisaria o plano de execução (Spark UI), verificaria shuffles desnecessários e particionamento, depois olharia uso de memória da JVM (heap, GC logs) já que isso impacta diretamente performance de jobs Java/Scala no Spark, aplicando os mesmos princípios que já uso otimizando jobs em PySpark."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial Oracle Java Tutorials",
+   "Curso 'Java Programming and Software Engineering Fundamentals' (Duke University, Coursera)",
+   "Documentação oficial do Elasticsearch Java API Client",
+   "Documentação oficial do Apache Spark (Java API)",
+   "Livro 'Effective Java' de Joshua Bloch (referência clássica, não precisa ler tudo, mas é citado em entrevistas)"
+  ]
+ },
+ {
   "data": "2026-12-07",
   "habilidade": "Azure",
   "pct_vagas": 5,

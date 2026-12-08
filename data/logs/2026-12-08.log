@@ -4,3 +4,84 @@ INFO mensagem 2 parte 1/2 enviada
 INFO mensagem 2 parte 2/2 enviada
 INFO envio concluído
 
+===== coleta 2026-12-08 11:01 =====
+INFO serpapi: 153 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 225
+INFO jobs/greenhouse: 1319
+INFO jobs/lever: 303
+INFO jobs/ashby: 57
+INFO jobs/hn_who_is_hiring: 2
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 16
+INFO jobs/gupy: 158
+INFO jobs/himalayas: 100
+INFO jobs/jobicy: 150
+INFO jobs/workable: 280
+INFO jobs/weworkremotely: 797
+INFO jobs/social_linkedin/ddg: 1 aceitos de 1
+INFO jobs/social_linkedin/google: 10 aceitos de 10
+INFO jobs/social_posts: 11
+INFO linkedin_guest: 41 vagas, 25 descrições abertas, 50 consultas no total
+INFO jobs/linkedin_guest: 41
+INFO judge: tokens in=3043 out=1201
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO judge: tokens in=1385 out=397
+INFO requisitos: tokens in=6569 out=766
+INFO requisitos: tokens in=2389 out=373
+INFO vagas: {'brutos': 3559, 'pos_palavras_chave': 11, 'aprovados': 6}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 13
+INFO papers/openalex: 175
+INFO judge: tokens in=2045 out=611
+INFO papers: {'brutos': 188, 'pos_palavras_chave': 3, 'aprovados': 1}
+INFO linkedin/ddg: 10 aceitos de 10
+INFO linkedin: 10 candidatos
+INFO judge: tokens in=1359 out=423
+INFO linkedin: {'brutos': 10, 'pos_palavras_chave': 3, 'aprovados': 0}
+INFO open_jobs: fechou Senior Manager, Data Science (m/f/d) - LinkedIn Brasil
+INFO open_jobs: fechou Data Quality Analytics Engineer
+INFO open_jobs: expirou (61d) Senior Staff Machine Learning Engineer, Ads Measurement Remote - United States
+INFO open_jobs: 124 abertas (6 novas)
+INFO mercado: 279 vagas no nicho, 280 no mercado amplo
+INFO network/ddg: 10 aceitos de 10
+INFO network: 10 perfis após a consulta
+INFO judge: tokens in=2239 out=1062
+INFO judge: tokens in=1331 out=265
+INFO network: 100 pessoas (0 novas), 61 empresas (2 novas)
+INFO carreira: tokens in=1462 out=1903
+INFO brasil/inhire: 189
+INFO brasil/gupy: 290
+INFO google_jobs 'engenheiro de dados': 0 vagas (Google hasn't returned any results for this query.)
+INFO brasil/google_jobs_br: 10
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 18 vagas, 18 descrições abertas, 91 consultas no total
+INFO brasil/linkedin_guest_br: 18
+INFO brasil/linkedin_local: 0
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 789
+INFO brasil/lever: 127
+INFO brasil/ashby: 105
+INFO brasil/inhire: novas empresas descobertas: zallpy
+INFO brasil: 5087 brutas, 4 candidatas para o juiz
+INFO judge: tokens in=2098 out=539
+INFO open_jobs: fechou Senior SAP S/4HANA Data Migration Analyst (BODS / Syniti)
+INFO open_jobs: 41 abertas (0 novas)
+INFO mercado: 101 vagas no nicho, 280 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO network: 52 pessoas (0 novas), 79 empresas (0 novas)
+INFO brasil: {'novas': 2, 'abertas': 41, 'arquivadas': 101, 'rede': {'pessoas_novas': 0, 'empresas_novas': 0}}
+INFO saúde: atencao (1 alertas)
+INFO OK → data/2026-12-08.json
+
