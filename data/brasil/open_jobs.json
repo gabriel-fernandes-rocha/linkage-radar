@@ -53,7 +53,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -119,7 +119,7 @@
       "estimado": false
     },
     "desde": "2026-11-05",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -139,7 +139,7 @@
       "fuzzy matching"
     ],
     "nao_verificado": true,
-    "motivo": "Vaga remota no Brasil com requisitos diretos e explícitos: Entity Resolution, Entity Matching, Deduplication e Fuzzy Matching em Amazon Neptune.",
+    "motivo": "Vaga explicitamente listando entity resolution, entity matching, fuzzy matching, deduplication e Amazon Neptune; alinhamento perfeito com especialidade do leitor em record linkage e matching determinístico/probabilístico.",
     "trilha": "brasil",
     "requisitos": {
       "obrigatorios": [
@@ -192,11 +192,11 @@
       "estimado": true
     },
     "desde": "2026-10-16",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false,
     "juiz": "anthropic",
-    "resumo": "Master Data Developer na CI&T remoto no Brasil especializado em Entity Resolution, Entity Matching, Deduplication e Fuzzy Matching com Amazon Neptune, Python e graph databases.",
-    "confianca": 0.95
+    "resumo": "Master Data Developer com foco em entity resolution, entity matching, fuzzy matching e deduplication usando Amazon Neptune e graph databases.",
+    "confianca": 0.98
   },
   {
     "tipo": "vaga",
@@ -260,7 +260,7 @@
       "estimado": false
     },
     "desde": "2026-11-06",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -322,8 +322,70 @@
       "estimado": false
     },
     "desde": "2026-11-20",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Data Engineer (Databricks & Informatica Data Quality) - Remote Work | REF#312357",
+    "url": "https://www.linkedin.com/jobs/view/4500096130",
+    "empresa": "BairesDev",
+    "local": "Brasil",
+    "fonte": "LinkedIn Jobs (Brasil)",
+    "publicada_em": "2026-12-08",
+    "score": 0,
+    "categoria": "integracao",
+    "termos": [
+      "data quality"
+    ],
+    "juiz": "anthropic",
+    "motivo": "Data Engineer com Databricks e Informatica Data Quality: desenvolvimento de pipelines com qualidade de dados como core, ingestão de múltiplas fontes, regras de validação (completeness, accuracy, consistency) e profiling de datasets para anomalias.",
+    "resumo": "Data Engineer que desenvolve pipelines lakehouse com qualidade de dados embarcada, validação de múltiplas fontes, regras de completeness/accuracy/consistency e profiling para detectar anomalias.",
+    "confianca": 0.9,
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "Databricks",
+        "Informatica Data Quality",
+        "SQL",
+        "Python",
+        "Spark"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "pleno",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "global",
+      "paises": [],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 4,
+    "ingles": "fluente",
+    "foco_er": 0.1,
+    "encaixe": 0.44,
+    "compat_detalhe": {
+      "habilidades": 60,
+      "senioridade": 80,
+      "local": 100,
+      "ingles": 85,
+      "foco": 86,
+      "senioridade_txt": "pede 4+ anos (você tem 2.9)",
+      "local_txt": "aceita candidatos do mundo todo",
+      "faltam": [
+        "Databricks"
+      ],
+      "parciais": [
+        "Informatica Data Quality",
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-09",
+    "verificada_em": "2026-12-09",
+    "nova": true
   },
   {
     "tipo": "vaga",
@@ -384,7 +446,7 @@
       "estimado": false
     },
     "desde": "2026-11-19",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -453,7 +515,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -507,7 +569,7 @@
       "estimado": false
     },
     "desde": "2026-11-12",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false,
     "enriquecida": true
   },
@@ -526,7 +588,7 @@
       "entity resolution"
     ],
     "nao_verificado": true,
-    "motivo": "Vaga remota aceitando Brasil com requisitos centrais de Entity Resolution e Deduplication em pipelines de dados com Neo4j e Kafka.",
+    "motivo": "AI Senior Engineer Graph com entity resolution, deduplication, data pipelines e ETL em Neo4j; alinhamento forte com record linkage e resolução de entidades em contexto de graph databases.",
     "trilha": "brasil",
     "requisitos": {
       "obrigatorios": [
@@ -577,11 +639,11 @@
       "estimado": true
     },
     "desde": "2026-10-16",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false,
     "juiz": "anthropic",
-    "resumo": "AI Senior Engineer focado em Graph e Data Pipelines na Able em região remota includindo Brasil, com expertise em Entity Resolution, Deduplication, Neo4j e Kafka.",
-    "confianca": 0.9
+    "resumo": "AI Senior Engineer focado em entity resolution, deduplication e data pipelines com Neo4j, Kafka, Python e abordagem de graph para dados.",
+    "confianca": 0.95
   },
   {
     "tipo": "vaga",
@@ -653,7 +715,7 @@
       "estimado": false
     },
     "desde": "2026-11-22",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-19"
@@ -736,7 +798,7 @@
       "estimado": false
     },
     "desde": "2026-12-05",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -807,7 +869,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -875,7 +937,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false,
     "enriquecida": true
   },
@@ -944,7 +1006,7 @@
       "estimado": false
     },
     "desde": "2026-11-11",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1004,7 +1066,7 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1073,7 +1135,7 @@
       "estimado": false
     },
     "desde": "2026-12-06",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1144,7 +1206,7 @@
       "estimado": false
     },
     "desde": "2026-12-02",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1199,7 +1261,7 @@
       "estimado": false
     },
     "desde": "2026-10-30",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1277,7 +1339,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1355,7 +1417,7 @@
       "estimado": false
     },
     "desde": "2026-11-26",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1414,7 +1476,7 @@
       "estimado": false
     },
     "desde": "2026-11-11",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1502,7 +1564,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1569,7 +1631,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1640,7 +1702,7 @@
       "estimado": false
     },
     "desde": "2026-11-01",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1704,7 +1766,7 @@
       "estimado": false
     },
     "desde": "2026-12-05",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1771,7 +1833,7 @@
       "estimado": false
     },
     "desde": "2026-11-28",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1845,7 +1907,7 @@
       "estimado": false
     },
     "desde": "2026-11-27",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1917,7 +1979,7 @@
       "estimado": false
     },
     "desde": "2026-11-08",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -1966,7 +2028,7 @@
       "estimado": false
     },
     "desde": "2026-10-29",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -2038,7 +2100,7 @@
       "estimado": false
     },
     "desde": "2026-10-28",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -2129,7 +2191,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -2194,7 +2256,7 @@
       "estimado": false
     },
     "desde": "2026-10-27",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-12"
@@ -2256,7 +2318,7 @@
       "estimado": false
     },
     "desde": "2026-10-18",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -2316,7 +2378,7 @@
       "estimado": false
     },
     "desde": "2026-12-03",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -2388,7 +2450,7 @@
       "estimado": false
     },
     "desde": "2026-10-31",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -2467,7 +2529,7 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -2546,7 +2608,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -2628,7 +2690,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -2703,7 +2765,7 @@
       "estimado": false
     },
     "desde": "2026-10-30",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -2779,7 +2841,7 @@
       "estimado": false
     },
     "desde": "2026-11-28",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
   },
   {
@@ -2850,7 +2912,170 @@
       "estimado": false
     },
     "desde": "2026-11-19",
-    "verificada_em": "2026-12-08",
+    "verificada_em": "2026-12-09",
     "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Especialista Master Data",
+    "url": "https://br.trabajo.org/emprego-4037-fdd95d8c0a3ab2320bf9c7a73ae6ca1f",
+    "empresa": "Caldic",
+    "local": "Brasil",
+    "fonte": "Google Jobs (Brasil)",
+    "publicada_em": "2026-11-15",
+    "score": 2,
+    "categoria": "integracao",
+    "termos": [
+      "data cleansing",
+      "mapeamento de dados",
+      "padronizacao de dados"
+    ],
+    "juiz": "anthropic",
+    "motivo": "Vaga de Master Data que inclui data cleansing, data mapping, padronização, mitigação de redundância (deduplicação implícita) e regras de negócio para cadastros em nível LATAM, alinhada com integração e qualidade de dados cadastrais.",
+    "resumo": "Especialista Master Data responsável por operacionalização, padronização e automatização de cadastros de clientes, fornecedores e materiais com foco em data cleansing, deduplicação e integridade de dados.",
+    "confianca": 0.92,
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "SAP S/4HANA",
+        "SAP MM",
+        "SAP SD",
+        "Master Data Management",
+        "LSMW",
+        "Migration Cockpit",
+        "Salesforce",
+        "DAMA-DMBOK",
+        "Power BI",
+        "SQL"
+      ],
+      "desejaveis": [
+        "DMBOK",
+        "SAP",
+        "Espanhol intermediário"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "hibrido",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "Brazil"
+      ],
+      "cidades": [
+        "São Paulo"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0.2,
+    "encaixe": 0.16,
+    "compat_detalhe": {
+      "habilidades": 12,
+      "senioridade": 60,
+      "local": 85,
+      "ingles": 85,
+      "foco": 88,
+      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
+      "local_txt": "hibrido, no Brasil (talvez mudança de cidade)",
+      "faltam": [
+        "SAP S/4HANA",
+        "SAP MM",
+        "SAP SD",
+        "Master Data Management",
+        "LSMW",
+        "Migration Cockpit",
+        "Salesforce",
+        "Power BI"
+      ],
+      "parciais": [
+        "DAMA-DMBOK",
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-09",
+    "verificada_em": "2026-12-09",
+    "nova": true
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "QA Lead - Data Integration & ETL - English Required - LATAM",
+    "url": "https://www.linkedin.com/jobs/view/4500039580",
+    "empresa": "DaCodes.",
+    "local": "Brasil",
+    "fonte": "LinkedIn Jobs (Brasil)",
+    "publicada_em": "2026-12-08",
+    "score": 1,
+    "categoria": "integracao",
+    "termos": [
+      "data integration",
+      "data migration"
+    ],
+    "juiz": "anthropic",
+    "motivo": "QA Lead para programa de integração de dados de 14 integrações com validação SQL, reconciliação fonte-alvo (record matching) e testes de performance em contexto ETL, caracterizando integração de múltiplas fontes com matching.",
+    "resumo": "QA Lead para estratégia de testes em programa de integração de dados de grande escala com validação SQL, reconciliação fonte-alvo e performance testing.",
+    "confianca": 0.88,
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "SQL",
+        "PostgreSQL",
+        "Oracle",
+        "REST APIs",
+        "Pub/Sub",
+        "Jira",
+        "Xray",
+        "Azure DevOps"
+      ],
+      "desejaveis": [
+        "JMeter",
+        "k6",
+        "Gatling",
+        "SIS",
+        "LMS"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "regiao",
+      "paises": [
+        "LATAM"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 7,
+    "ingles": "fluente",
+    "foco_er": 0.1,
+    "encaixe": 0.12,
+    "compat_detalhe": {
+      "habilidades": 9,
+      "senioridade": 40,
+      "local": 100,
+      "ingles": 85,
+      "foco": 86,
+      "senioridade_txt": "pede 7+ anos (você tem 2.9)",
+      "local_txt": "remoto e aceita Brasil/LATAM",
+      "faltam": [
+        "PostgreSQL",
+        "REST APIs",
+        "Pub/Sub",
+        "Jira",
+        "Xray",
+        "Azure DevOps"
+      ],
+      "parciais": [
+        "SQL",
+        "Oracle"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-09",
+    "verificada_em": "2026-12-09",
+    "nova": true
   }
 ]

@@ -1198,6 +1198,11 @@
   "nivel": "nao",
   "nome": "DLO/DMO models"
  },
+ "dmbok": {
+  "motivo": "Especialização em BD/MBA próximo a governança de dados",
+  "nivel": "parcial",
+  "nome": "DMBOK"
+ },
  "docker": {
   "motivo": "Nenhuma referência no currículo",
   "nivel": "nao",
@@ -1347,6 +1352,11 @@
   "motivo": "não há menção ao Erwin",
   "nivel": "nao",
   "nome": "Erwin"
+ },
+ "espanhol intermediário": {
+  "motivo": "declarado apenas espanhol básico",
+  "nivel": "nao",
+  "nome": "Espanhol intermediário"
  },
  "etl": {
   "motivo": "desenvolve pipeline completo de ingestão e processamento",
@@ -1523,10 +1533,20 @@
   "nivel": "nao",
   "nome": "GA4"
  },
+ "gatling": {
+  "motivo": "sem evidência de testes de performance",
+  "nivel": "nao",
+  "nome": "Gatling"
+ },
  "gcp": {
   "motivo": "sem evidência de cloud GCP",
   "nivel": "nao",
   "nome": "GCP"
+ },
+ "gcs": {
+  "motivo": "sem evidência de uso de cloud storage",
+  "nivel": "nao",
+  "nome": "GCS"
  },
  "gdpr": {
   "motivo": "sem evidência de compliance GDPR, dados são BR",
@@ -2073,10 +2093,20 @@
   "nivel": "nao",
   "nome": "JD Edwards"
  },
+ "jenkins": {
+  "motivo": "sem evidência de CI/CD",
+  "nivel": "nao",
+  "nome": "Jenkins"
+ },
  "jira": {
   "motivo": "não citado",
   "nivel": "nao",
   "nome": "Jira"
+ },
+ "jmeter": {
+  "motivo": "sem evidência de testes de performance",
+  "nivel": "nao",
+  "nome": "JMeter"
  },
  "json": {
   "motivo": "Experiência geral com dados, mas JSON não citado",
@@ -2102,6 +2132,11 @@
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
   "nome": "JWT"
+ },
+ "k6": {
+  "motivo": "sem evidência de testes de performance",
+  "nivel": "nao",
+  "nome": "k6"
  },
  "kafka": {
   "motivo": "sem evidência de streaming com Kafka",
@@ -2227,6 +2262,11 @@
   "motivo": "sem evidência de uso de LLMs",
   "nivel": "nao",
   "nome": "LLMs"
+ },
+ "lms": {
+  "motivo": "sem relação com perfil de dados",
+  "nivel": "nao",
+  "nome": "LMS"
  },
  "locality-sensitive hashing": {
   "motivo": "blocking probabilístico é conceito próximo",
@@ -2373,6 +2413,11 @@
   "nivel": "nao",
   "nome": "Matillion"
  },
+ "maven": {
+  "motivo": "sem evidência de build Java",
+  "nivel": "nao",
+  "nome": "Maven"
+ },
  "mcp": {
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
@@ -2447,6 +2492,11 @@
   "motivo": "sabe SQL, falta SQL Server específico",
   "nivel": "parcial",
   "nome": "Microsoft SQL Server"
+ },
+ "migration cockpit": {
+  "motivo": "ferramenta SAP não mencionada",
+  "nivel": "nao",
+  "nome": "Migration Cockpit"
  },
  "minhash": {
   "motivo": "conceito próximo de blocking/similaridade usado",
@@ -2928,6 +2978,11 @@
   "nivel": "nao",
   "nome": "Protobuf"
  },
+ "protégé": {
+  "motivo": "sem evidência de ontologias/OWL",
+  "nivel": "nao",
+  "nome": "Protégé"
+ },
  "pub/sub": {
   "motivo": "Sem evidência de mensageria/streaming",
   "nivel": "nao",
@@ -3103,6 +3158,11 @@
   "nivel": "parcial",
   "nome": "REST"
  },
+ "rest api": {
+  "motivo": "usa Elasticsearch, provável consumo de APIs REST",
+  "nivel": "parcial",
+  "nome": "REST API"
+ },
  "rest apis": {
   "motivo": "sem menção direta a APIs REST",
   "nivel": "nao",
@@ -3253,6 +3313,11 @@
   "nivel": "nao",
   "nome": "SAP S/4HANA Migration Cockpit"
  },
+ "sap sd": {
+  "motivo": "sem experiência em SAP",
+  "nivel": "nao",
+  "nome": "SAP SD"
+ },
  "sas": {
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
@@ -3387,6 +3452,11 @@
   "motivo": "conceito próximo de golden record/entity resolution",
   "nivel": "parcial",
   "nome": "Single Customer View"
+ },
+ "sis": {
+  "motivo": "sem evidência de sistemas de informação escolar",
+  "nivel": "nao",
+  "nome": "SIS"
  },
  "skos": {
   "motivo": "sem evidência",
@@ -3847,6 +3917,11 @@
   "motivo": "provável exposição via ETL/dados heterogêneos",
   "nivel": "parcial",
   "nome": "XML"
+ },
+ "xray": {
+  "motivo": "sem evidência de ferramentas de teste/QA",
+  "nivel": "nao",
+  "nome": "Xray"
  },
  "z3": {
   "motivo": "sem evidência",

@@ -1,5 +1,56 @@
 [
  {
+  "data": "2026-12-09",
+  "habilidade": "Snowflake",
+  "pct_vagas": 7,
+  "nivel_atual": "parcial",
+  "o_que_e": "Snowflake é uma plataforma de data warehouse em nuvem que separa armazenamento e processamento (compute em warehouses elásticos), usando SQL padrão para análises em larga escala, com recursos nativos de compartilhamento de dados, time travel, clustering e integração com pipelines de ingestão e transformação. É hoje uma das plataformas de dados mais usadas em empresas que fazem MDM e identity resolution.",
+  "por_que_pedem": "Vagas de entity resolution e identity graph frequentemente armazenam e servem os dados mestres resolvidos em um warehouse central, e o Snowflake virou padrão de mercado para isso. Empresas querem alguém que saiba carregar dados resolvidos, criar modelos dimensionais, otimizar queries custosas de matching e integrar com ferramentas de BI e ML, tudo dentro do ecossistema Snowflake.",
+  "ponte_com_o_que_voce_sabe": "Você já domina SQL avançado, Spark para processamento distribuído e pipelines de ingestão/normalização em escala de bilhões de registros. Isso cobre talvez 70% do que é exigido: a lógica de modelagem, otimização de queries e pensamento de pipeline já é seu. Falta aprender a sintaxe e arquitetura específica do Snowflake (warehouses, stages, Snowpipe, roles, clustering keys) e como ele se diferencia de Spark/Elasticsearch em termos de armazenamento colunar gerenciado e compute sob demanda.",
+  "minimo_para_ficar_apto": [
+   "Entender arquitetura Snowflake: storage, compute (virtual warehouses), cloud services",
+   "Saber escrever e otimizar queries SQL no Snowflake (CTEs, window functions, clustering)",
+   "Conhecer carregamento de dados: COPY INTO, Snowpipe, external stages (S3/Azure Blob)",
+   "Entender Time Travel, Zero-Copy Cloning e Streams/Tasks para CDC",
+   "Saber conceitos de roles, warehouses sizing e custo (billing por segundo)",
+   "Integração básica com Python (snowflake-connector-python) e com Spark (Snowflake connector)"
+  ],
+  "plano_rapido": [
+   "2h: ler documentação oficial Snowflake sobre arquitetura e conceitos-chave",
+   "3h: criar conta trial gratuita e praticar COPY INTO, criação de tabelas e warehouses",
+   "3h: praticar queries SQL avançadas com datasets públicos (clustering, window functions)",
+   "2h: estudar Snowpipe e Streams/Tasks para simular pipeline de CDC",
+   "2h: testar conector Python e conector Spark-Snowflake fazendo leitura/escrita",
+   "2h: estudar custos e sizing de warehouses para falar com segurança sobre otimização"
+  ],
+  "mini_projeto": "Migrar um pipeline simples de resolução de entidades (ex: um subset de dados do Splink já processado) para o Snowflake: carregar dados brutos via stage/COPY INTO, criar tabelas de staging e dimensão, implementar um Stream+Task simulando atualização incremental de um golden record, e escrever queries SQL que comparem performance de clustering keys para buscas por chave de entidade.",
+  "como_colocar_no_curriculo": "Experiência prática com Snowflake (modelagem, carga via Snowpipe/COPY INTO, otimização de queries e integração com Spark/Python) aplicada a pipelines de resolução de entidades em produção.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Como o Snowflake separa armazenamento e computação, e por que isso importa?",
+    "resposta": "Armazenamento é colunar e gerenciado automaticamente, compute roda em warehouses virtuais independentes que podem escalar ou pausar separadamente, permitindo pagar só pelo que usa e evitar contenção entre cargas de trabalho diferentes, como ingestão e consultas analíticas simultâneas."
+   },
+   {
+    "pergunta": "Como você carregaria dados de resolução de entidades vindos de um pipeline Spark para o Snowflake?",
+    "resposta": "Eu escreveria os resultados em formato Parquet num stage externo (S3/Blob) e usaria COPY INTO ou Snowpipe para carga contínua, ou usaria o conector Spark-Snowflake para escrever diretamente nas tabelas, dependendo da necessidade de latência."
+   },
+   {
+    "pergunta": "O que é Time Travel e quando você usaria?",
+    "resposta": "É a capacidade de consultar ou restaurar dados em um ponto anterior no tempo, útil em MDM para auditoria de mudanças em golden records ou para reverter uma carga incorreta no pipeline de matching."
+   },
+   {
+    "pergunta": "Como otimizar uma query lenta que faz joins grandes para matching de entidades?",
+    "resposta": "Analisaria o query profile, consideraria clustering keys nas colunas de junção mais usadas, ajustaria o tamanho do warehouse, e avaliaria pré-agregações ou materialização de resultados intermediários para evitar reprocessamento."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial Snowflake (docs.snowflake.com)",
+   "Snowflake Hands-On Essentials (curso oficial gratuito da Snowflake University)",
+   "Snowflake Connector for Spark - documentação oficial",
+   "Snowflake Python Connector - documentação oficial"
+  ]
+ },
+ {
   "data": "2026-12-08",
   "habilidade": "Java",
   "pct_vagas": 8,
