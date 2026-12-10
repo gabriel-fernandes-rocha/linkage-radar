@@ -4,3 +4,94 @@ INFO mensagem 2 parte 1/2 enviada
 INFO mensagem 2 parte 2/2 enviada
 INFO envio concluído
 
+===== coleta 2026-12-10 14:37 =====
+INFO serpapi: 129 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 210
+INFO jobs/greenhouse: 1305
+INFO jobs/lever: 309
+INFO jobs/ashby: 57
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'data linkage analyst': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 3
+INFO jobs/gupy: 151
+INFO jobs/himalayas: 94
+INFO jobs/jobicy: 150
+INFO jobs/workable: 280
+INFO jobs/weworkremotely: 854
+INFO jobs/social_linkedin/ddg: 0 aceitos de 1
+INFO jobs/social_linkedin/google: 10 aceitos de 10
+INFO jobs/social_posts: 10
+INFO linkedin_guest: 34 vagas, 25 descrições abertas, 45 consultas no total
+INFO jobs/linkedin_guest: 34
+INFO judge: tokens in=2664 out=1054
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO requisitos: tokens in=3998 out=175
+INFO vagas: {'brutos': 3559, 'pos_palavras_chave': 7, 'aprovados': 1}
+INFO events: 2 candidatos
+INFO eventos: {'brutos': 2, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 12
+INFO papers/openalex: 175
+INFO judge: tokens in=1369 out=167
+INFO papers: {'brutos': 187, 'pos_palavras_chave': 1, 'aprovados': 0}
+INFO linkedin/ddg: 8 aceitos de 8
+INFO linkedin: 8 candidatos
+INFO judge: tokens in=1292 out=413
+INFO requisitos: tokens in=2334 out=527
+INFO linkedin: {'brutos': 8, 'pos_palavras_chave': 3, 'aprovados': 0}
+INFO open_jobs: fechou Informatica MDM Consultant at EXL - LinkedIn India
+INFO open_jobs: fechou Data Scientist II - Amazon Identity Program , Amazon ... - LinkedIn
+INFO open_jobs: fechou Senior Product Manager, Mapping & Content en Nuitée - LinkedIn
+INFO open_jobs: fechou Data Analyst - Identity & Graph Analytics at Anblicks — Hyderabad ...
+INFO open_jobs: expirou (61d) Post-Implementation Consultant - Master Data Management Platform
+INFO open_jobs: fechou Senior Agentic AI Engineer at Synthlane — India | LinkedIn Jobs
+INFO open_jobs: fechou Senior Data Engineer - Databricks & Spark at Teqfocus — Toronto ...
+INFO open_jobs: fechou Netflix hiring Analytics Engineer 5 - Ads Identity & Signals ... - LinkedIn
+INFO open_jobs: fechou Business Analyst (Reach & On Premise) at Red Bull - LinkedIn
+INFO open_jobs: fechou CRM & CDP Solution Analyst at Air Canada Vacations — Greater ...
+INFO open_jobs: 121 abertas (4 novas)
+INFO open_jobs: 2 vagas do LinkedIn completadas pela página pública, 1 encerradas
+INFO requisitos: tokens in=6324 out=413
+INFO mercado: 286 vagas no nicho, 320 no mercado amplo
+INFO network/ddg: 6 aceitos de 6
+INFO network: 6 perfis após a consulta
+INFO judge: tokens in=1840 out=759
+INFO network: 103 pessoas (1 novas), 62 empresas (1 novas)
+INFO carreira: tokens in=1453 out=1961
+INFO brasil/inhire: 210
+INFO brasil/gupy: 289
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO brasil/google_jobs_br: 10
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 23 vagas, 23 descrições abertas, 98 consultas no total
+INFO brasil/linkedin_guest_br: 23
+INFO brasil/linkedin_local: 2
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 819
+INFO brasil/lever: 120
+INFO brasil/ashby: 106
+INFO brasil/inhire: novas empresas descobertas: pantheon, premiersoft
+INFO brasil: 5138 brutas, 8 candidatas para o juiz
+INFO judge: tokens in=3679 out=1188
+INFO requisitos: tokens in=5916 out=594
+INFO open_jobs: fechou Engenheiro de Integração de Dados - Trabalho Remoto | REF#309354
+INFO open_jobs: fechou QA Lead - Data Integration & ETL - English Required - LATAM
+INFO open_jobs: 45 abertas (3 novas)
+INFO mercado: 107 vagas no nicho, 320 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+WARNING etapa brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 238, in _safe     return fn()            ^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 341, in <lambda>     rede = _safe("pessoas e empresas", lambda: network.update(net_cfg, day, [], approved, judge_net,                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/sources/network.py", line 144, in update     c = _merge(companies_path or COMPANIES, companies, day, net.get("max_companies", 3))         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) 
+INFO brasil: {'novas': 5, 'abertas': 45, 'arquivadas': 107, 'rede': {}}
+INFO saúde: problema (2 alertas)
+INFO OK → data/2026-12-10.json
+

@@ -1,35 +1,42 @@
 {
- "data": "2026-12-09",
- "status": "atencao",
+ "data": "2026-12-10",
+ "status": "problema",
  "checks": [
   {
-   "status": "atencao",
-   "nome": "LinkedIn logado",
-   "detalhe": "sem varredura com sucesso há 20 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
+   "status": "problema",
+   "nome": "Etapa com erro (a coleta continuou)",
+   "detalhe": "brasil/pessoas e empresas: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File \"/home/runner/work/linkage-radar/linkage"
+  },
+  {
+   "status": "problema",
+   "nome": "Etapa com erro (a coleta continuou)",
+   "detalhe": "brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File \"/home/runner/work/linkage-radar/linkage"
   }
  ],
  "fontes": {
   "jobs/adzuna": 0,
   "jobs/remoteok": 100,
-  "jobs/remotive": 225,
-  "jobs/greenhouse": 1304,
-  "jobs/lever": 308,
-  "jobs/ashby": 58,
+  "jobs/remotive": 210,
+  "jobs/greenhouse": 1305,
+  "jobs/lever": 309,
+  "jobs/ashby": 57,
   "jobs/hn_who_is_hiring": 2,
-  "jobs/serpapi_google_jobs": 1,
-  "jobs/gupy": 155,
-  "jobs/himalayas": 101,
+  "jobs/serpapi_google_jobs": 3,
+  "jobs/gupy": 151,
+  "jobs/himalayas": 94,
   "jobs/jobicy": 150,
   "jobs/workable": 280,
-  "jobs/weworkremotely": 824,
-  "jobs/social_posts": 5,
-  "jobs/linkedin_guest": 35,
-  "papers/arxiv": 11,
+  "jobs/weworkremotely": 854,
+  "jobs/social_posts": 10,
+  "jobs/linkedin_guest": 34,
+  "papers/arxiv": 12,
   "papers/openalex": 175,
-  "linkedin/posts": 9,
-  "network/perfis": 10
+  "linkedin/posts": 8,
+  "network/perfis": 6
  },
  "falhas": [
-  "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)"
+  "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)",
+  "etapa brasil/pessoas e empresas: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File \"/home/runner/work/linkage-radar/linkage",
+  "etapa brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File \"/home/runner/work/linkage-radar/linkage-radar/src/brasil.py"
  ]
 }

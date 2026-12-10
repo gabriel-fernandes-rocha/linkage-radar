@@ -1,5 +1,55 @@
 [
  {
+  "data": "2026-12-10",
+  "habilidade": "PyTorch",
+  "pct_vagas": 1,
+  "nivel_atual": "nao",
+  "o_que_e": "PyTorch é um framework de deep learning em Python usado para construir, treinar e colocar em produção redes neurais, desde MLPs simples até modelos de embeddings e arquiteturas tipo transformer. Ele oferece tensores com suporte a GPU, autograd para cálculo automático de gradientes e módulos de alto nível (torch.nn) para montar camadas e redes. É o framework dominante hoje em pesquisa e cada vez mais em produção de ML.",
+  "por_que_pedem": "Vagas de entity resolution e linkage que também exigem PyTorch normalmente envolvem matching via embeddings aprendidos (ex: redes siamesas para similaridade de nomes/endereços), deduplicação com deep learning ou modelos de NLP para normalização de texto. Empresas de ML/Ads/Analytics usam PyTorch como padrão para qualquer modelo customizado além de scikit-learn, então é um filtro de triagem para cargos de ML Engineer mais amplos.",
+  "ponte_com_o_que_voce_sabe": "Você já pensa em termos de features, scoring e classificação binária com scikit-learn no contexto do Splink, isso mapeia diretamente para a lógica de um classificador em PyTorch (camada linear + sigmoid é literalmente regressão logística). Sua experiência com blocking e pares candidatos se traduz bem para entender redes siamesas de similaridade, que são a aplicação mais comum de deep learning em entity resolution. Sua base sólida de Python e matemática de ML (do mestrado) acelera muito o aprendizado da sintaxe de tensores e autograd.",
+  "minimo_para_ficar_apto": [
+   "Criar e manipular tensores, entender shapes, broadcasting e operações básicas",
+   "Montar uma rede simples com torch.nn.Module, incluindo forward()",
+   "Entender o loop de treino: forward, loss, backward, optimizer.step(), zero_grad()",
+   "Usar DataLoader e Dataset para alimentar dados em lote",
+   "Saber treinar um classificador binário simples (MLP) e explicar por que é equivalente a regressão logística com mais capacidade",
+   "Noção de embeddings e como usá-los para calcular similaridade (cosine similarity) em matching de entidades"
+  ],
+  "plano_rapido": [
+   "2h: tutorial oficial 'Learn the Basics' do PyTorch (tensores, autograd)",
+   "3h: construir um MLP simples para classificação binária usando um dataset tabular (ex: um dos seus datasets de linkage com features de similaridade)",
+   "2h: estudar e implementar uma rede siamesa simples para comparar pares de strings/registros",
+   "2h: treinar e avaliar com métricas (precision/recall), comparando com seu modelo scikit-learn existente",
+   "1h: revisar conceitos de GPU/CPU, device management, e salvar/carregar modelos (torch.save)"
+  ],
+  "mini_projeto": "Pegue um subconjunto de pares rotulados do seu pipeline de record linkage (match/não-match com features de similaridade do Splink) e treine uma rede neural simples em PyTorch para classificar os pares, comparando performance e tempo de treino com o classificador scikit-learn que você já usa. Documente no GitHub com um notebook explicando a arquitetura, o loop de treino e a comparação de métricas.",
+  "como_colocar_no_curriculo": "Experiência prática com PyTorch para prototipagem de classificadores neurais aplicados a matching de entidades, incluindo comparação com modelos clássicos de ML (scikit-learn).",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre PyTorch e scikit-learn, e quando você usaria um ou outro?",
+    "resposta": "Scikit-learn é ideal para modelos clássicos de ML com dados tabulares e pouco volume, rápido de prototipar. PyTorch é necessário quando você precisa de arquiteturas customizadas, deep learning, embeddings aprendidos, ou treino em GPU com grandes volumes de dados, como redes para NLP ou visão computacional."
+   },
+   {
+    "pergunta": "Explique o que é autograd e por que ele é importante.",
+    "resposta": "Autograd é o sistema de diferenciação automática do PyTorch que registra as operações feitas em tensores e calcula os gradientes automaticamente via backpropagation, eliminando a necessidade de derivar gradientes manualmente para treinar redes neurais."
+   },
+   {
+    "pergunta": "Como você aplicaria deep learning em um problema de entity resolution?",
+    "resposta": "Usaria uma rede siamesa ou modelo de embeddings para transformar registros (nomes, endereços) em vetores densos, onde pares que representam a mesma entidade ficam próximos no espaço vetorial, treinando com uma loss de similaridade como contrastive loss ou triplet loss, complementando ou substituindo o scoring determinístico/probabilístico tradicional."
+   },
+   {
+    "pergunta": "O que é um optimizer.zero_grad() e por que é necessário?",
+    "resposta": "Por padrão o PyTorch acumula gradientes a cada backward(), então zero_grad() reseta os gradientes antes de cada novo passo de treino, evitando que gradientes de batches anteriores se somem incorretamente."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial PyTorch (pytorch.org/tutorials) seção 'Learn the Basics'",
+   "Curso 'PyTorch for Deep Learning' da Udacity ou freeCodeCamp (YouTube)",
+   "Documentação oficial torch.nn e torch.utils.data",
+   "Livro 'Deep Learning with PyTorch' (Manning, disponível gratuitamente em versão parcial no site oficial)"
+  ]
+ },
+ {
   "data": "2026-12-09",
   "habilidade": "Snowflake",
   "pct_vagas": 7,

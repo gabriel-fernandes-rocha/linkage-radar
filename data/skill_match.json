@@ -28,6 +28,11 @@
   "nivel": "nao",
   "nome": "Active Directory"
  },
+ "active learning": {
+  "motivo": "Splink usa EM/ajuste iterativo, conceito próximo",
+  "nivel": "parcial",
+  "nome": "Active Learning"
+ },
  "activevos": {
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
@@ -638,6 +643,16 @@
   "nivel": "nao",
   "nome": "Cloud Integration"
  },
+ "cloud run": {
+  "motivo": "sem evidência de uso de GCP",
+  "nivel": "nao",
+  "nome": "Cloud Run"
+ },
+ "cloud sql": {
+  "motivo": "conhece SQL/bancos, não GCP específico",
+  "nivel": "parcial",
+  "nome": "Cloud SQL"
+ },
  "cloudformation": {
   "motivo": "sem evidência de AWS/IaC no currículo",
   "nivel": "nao",
@@ -1052,6 +1067,11 @@
   "motivo": "experiência com pipelines ETL similares, não GCP específico",
   "nivel": "parcial",
   "nome": "Dataflow"
+ },
+ "dataform": {
+  "motivo": "sem evidência de uso dessa ferramenta",
+  "nivel": "nao",
+  "nome": "Dataform"
  },
  "datahub": {
   "motivo": "não mencionado",
@@ -2438,6 +2458,11 @@
   "nivel": "tem",
   "nome": "Merging"
  },
+ "metabase": {
+  "motivo": "sem evidência de BI tool específica",
+  "nivel": "nao",
+  "nome": "Metabase"
+ },
  "metadata management": {
   "motivo": "Nenhuma evidência de gerenciamento de metadados",
   "nivel": "nao",
@@ -2712,6 +2737,11 @@
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
   "nome": "OPeNDAP"
+ },
+ "openmetadata": {
+  "motivo": "sem evidência de catálogo de metadados",
+  "nivel": "nao",
+  "nome": "OpenMetadata"
  },
  "openshift": {
   "motivo": "sem evidência de containers/orquestração",
@@ -3318,6 +3348,11 @@
   "nivel": "nao",
   "nome": "SAP SD"
  },
+ "sap successfactors": {
+  "motivo": "nenhuma relação com RH/SAP",
+  "nivel": "nao",
+  "nome": "SAP SuccessFactors"
+ },
  "sas": {
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
@@ -3367,6 +3402,11 @@
   "motivo": "usa Elasticsearch em produção",
   "nivel": "tem",
   "nome": "Search"
+ },
+ "secret manager": {
+  "motivo": "sem evidência de gestão de segredos cloud",
+  "nivel": "nao",
+  "nome": "Secret Manager"
  },
  "segment": {
   "motivo": "sem evidência de uso",
@@ -3828,6 +3868,11 @@
   "nivel": "nao",
   "nome": "Vector DB"
  },
+ "vector embeddings": {
+  "motivo": "TF-IDF/cosseno implícito, mas sem evidência de embeddings vetoriais",
+  "nivel": "parcial",
+  "nome": "vector embeddings"
+ },
  "vector search": {
   "motivo": "usa Elasticsearch, próximo de busca vetorial",
   "nivel": "parcial",
@@ -3852,6 +3897,11 @@
   "motivo": "Conhece Data Warehouse/Lake, sem migração explícita",
   "nivel": "parcial",
   "nome": "Warehouse-to-lakehouse migration"
+ },
+ "weak supervision": {
+  "motivo": "regras probabilísticas Fellegi-Sunter análogas a weak supervision",
+  "nivel": "parcial",
+  "nome": "Weak Supervision"
  },
  "weaviate": {
   "motivo": "similar a Elasticsearch/vector search",
