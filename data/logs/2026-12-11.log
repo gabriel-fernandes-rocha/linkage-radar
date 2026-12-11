@@ -1,7 +1,78 @@
-===== envio 2026-12-11 09:02 =====
-INFO mensagem 1 parte 1/1 enviada
-INFO mensagem 2 parte 1/3 enviada
-INFO mensagem 2 parte 2/3 enviada
-INFO mensagem 2 parte 3/3 enviada
-INFO envio concluído
+===== coleta 2026-12-11 09:30 =====
+INFO serpapi: 121 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 195
+INFO jobs/greenhouse: 1283
+INFO jobs/lever: 309
+INFO jobs/ashby: 57
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'entity resolution remote worldwide': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 2
+INFO jobs/gupy: 157
+INFO jobs/himalayas: 94
+INFO jobs/jobicy: 150
+INFO jobs/workable: 280
+INFO jobs/weworkremotely: 866
+INFO jobs/social_linkedin/ddg: 6 aceitos de 6
+INFO jobs/social_posts: 6
+INFO linkedin_guest: 31 vagas, 25 descrições abertas, 60 consultas no total
+INFO jobs/linkedin_guest: 31
+INFO judge: tokens in=2321 out=835
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO requisitos: tokens in=8326 out=687
+INFO vagas: {'brutos': 3532, 'pos_palavras_chave': 6, 'aprovados': 3}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 11
+INFO papers/openalex: 175
+INFO judge: tokens in=2319 out=581
+INFO papers: {'brutos': 186, 'pos_palavras_chave': 4, 'aprovados': 2}
+INFO linkedin/ddg: 10 aceitos de 10
+INFO linkedin: 10 candidatos
+INFO judge: tokens in=1532 out=784
+INFO linkedin: {'brutos': 10, 'pos_palavras_chave': 5, 'aprovados': 0}
+INFO open_jobs: fechou Data Science Intern at Inspiring Search - LinkedIn
+INFO open_jobs: fechou Senior Data Engineer (Ontology & Knowledge Graphs)
+INFO open_jobs: fechou Sr. Principal Embedded Engineer, AI Solutions - LinkedIn
+INFO open_jobs: 120 abertas (3 novas)
+INFO mercado: 289 vagas no nicho, 320 no mercado amplo
+INFO network/ddg: 8 aceitos de 8
+INFO network: 8 perfis após a consulta
+INFO judge: tokens in=2256 out=988
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 5/8)
+INFO network: 103 pessoas (0 novas), 65 empresas (3 novas)
+INFO carreira: tokens in=1419 out=1472
+INFO brasil/inhire: 238
+INFO brasil/gupy: 293
+INFO google_jobs 'entity resolution': 0 vagas (Google hasn't returned any results for this query.)
+INFO brasil/google_jobs_br: 10
+INFO brasil/linkedin_posts/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin_posts/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 40 vagas, 40 descrições abertas, 136 consultas no total
+INFO brasil/linkedin_guest_br: 40
+INFO brasil/linkedin_local: 2
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 819
+INFO brasil/lever: 120
+INFO brasil/ashby: 105
+INFO brasil: 5159 brutas, 7 candidatas para o juiz
+INFO judge: tokens in=2836 out=1045
+INFO requisitos: tokens in=5571 out=867
+INFO open_jobs: 47 abertas (2 novas)
+INFO mercado: 109 vagas no nicho, 320 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+WARNING etapa brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 238, in _safe     return fn()            ^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 341, in <lambda>     rede = _safe("pessoas e empresas", lambda: network.update(net_cfg, day, [], approved, judge_net,                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/sources/network.py", line 144, in update     c = _merge(companies_path or COMPANIES, companies, day, net.get("max_companies", 3))         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) 
+INFO brasil: {'novas': 4, 'abertas': 47, 'arquivadas': 109, 'rede': {}}
+INFO saúde: problema (2 alertas)
+INFO OK → data/2026-12-11.json
 

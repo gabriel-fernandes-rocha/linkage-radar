@@ -653,6 +653,11 @@
   "nivel": "parcial",
   "nome": "Cloud SQL"
  },
+ "cloud tasks": {
+  "motivo": "Sem evidência de uso de filas em nuvem",
+  "nivel": "nao",
+  "nome": "Cloud Tasks"
+ },
  "cloudformation": {
   "motivo": "sem evidência de AWS/IaC no currículo",
   "nivel": "nao",
@@ -1648,6 +1653,11 @@
   "nivel": "parcial",
   "nome": "GitLab CI/CD"
  },
+ "gleif": {
+  "motivo": "sem evidência de uso dessa base de dados",
+  "nivel": "nao",
+  "nome": "GLEIF"
+ },
  "gliner": {
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
@@ -1857,6 +1867,11 @@
   "motivo": "Trabalho no Brasil, sem menção a conformidade HIPAA",
   "nivel": "nao",
   "nome": "HIPAA"
+ },
+ "hive": {
+  "motivo": "Usa Spark/SQL em big data, base próxima",
+  "nivel": "parcial",
+  "nome": "Hive"
  },
  "hl7": {
   "motivo": "sem evidência de padrão de interoperabilidade em saúde",
@@ -2523,6 +2538,11 @@
   "nivel": "nao",
   "nome": "Migration Cockpit"
  },
+ "milvus": {
+  "motivo": "Sem evidência de banco vetorial",
+  "nivel": "nao",
+  "nome": "Milvus"
+ },
  "minhash": {
   "motivo": "conceito próximo de blocking/similaridade usado",
   "nivel": "parcial",
@@ -2547,6 +2567,11 @@
   "motivo": "Nenhuma evidência de uso de mock loads",
   "nivel": "nao",
   "nome": "mock loads"
+ },
+ "mode": {
+  "motivo": "sem evidência de uso dessa ferramenta BI",
+  "nivel": "nao",
+  "nome": "Mode"
  },
  "modelagem de dados": {
   "motivo": "implícito em pipelines de dados estruturados",
@@ -2727,6 +2752,11 @@
   "motivo": "sem evidência de uso de SDKs de agentes OpenAI",
   "nivel": "nao",
   "nome": "OpenAI Agents SDK"
+ },
+ "opencorporates": {
+  "motivo": "sem evidência de uso dessa base de dados",
+  "nivel": "nao",
+  "nome": "OpenCorporates"
  },
  "opencypher": {
   "motivo": "sem evidência de grafos/Neo4j",
@@ -3143,6 +3173,11 @@
   "nivel": "nao",
   "nome": "redaction"
  },
+ "redis": {
+  "motivo": "Sem evidência de uso de cache/NoSQL chave-valor",
+  "nivel": "nao",
+  "nome": "Redis"
+ },
  "redshift": {
   "motivo": "SQL forte, mas sem Redshift específico",
   "nivel": "parcial",
@@ -3223,6 +3258,11 @@
   "nivel": "nao",
   "nome": "RxNorm"
  },
+ "s&p capital iq": {
+  "motivo": "sem evidência de uso dessa plataforma financeira",
+  "nivel": "nao",
+  "nome": "S&P Capital IQ"
+ },
  "s3": {
   "motivo": "sem evidência de uso AWS S3",
   "nivel": "nao",
@@ -3257,6 +3297,11 @@
   "motivo": "sem evidência de uso",
   "nivel": "nao",
   "nome": "Salesforce Marketing Cloud"
+ },
+ "sam": {
+  "motivo": "sem evidência de uso desse sistema",
+  "nivel": "nao",
+  "nome": "SAM"
  },
  "sap": {
   "motivo": "nenhuma experiência com SAP indicada",

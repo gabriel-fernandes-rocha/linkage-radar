@@ -1,0 +1,314 @@
+{
+  "data": "2026-12-11",
+  "gerado_em": "2026-12-11T09:01-03:00",
+  "llm": true,
+  "serpapi_orcamento": 8,
+  "vagas": [
+    {
+      "tipo": "vaga",
+      "titulo": "Staff Software Engineer - Data Platform & Entity Resolution",
+      "url": "https://himalayas.app/companies/6sense-insights-inc/jobs/staff-software-engineer-data-platform-entity-resolution",
+      "empresa": "6sense Insights, Inc.",
+      "local": "Remoto · United States",
+      "fonte": "Himalayas",
+      "publicada_em": "2026-12-11",
+      "score": 13,
+      "juiz": "anthropic",
+      "motivo": "Vaga de Staff Engineer focada explicitamente em entity resolution, identity graph e company/people matching com responsabilidade sobre data mastering pipelines e identity resolution systems.",
+      "resumo": "6sense procura Staff Software Engineer para liderar tecnicamente a plataforma de dados que inclui identity resolution systems, identity graph e company/people matching, servindo produtos de inteligência empresarial e pessoal.",
+      "confianca": 0.95,
+      "requisitos": {
+        "obrigatorios": [
+          "Python",
+          "Java",
+          "Scala",
+          "Spark",
+          "Hive",
+          "Trino",
+          "Hadoop",
+          "SQL",
+          "Iceberg",
+          "AWS",
+          "Entity Resolution",
+          "Record Linkage"
+        ],
+        "desejaveis": [
+          "Redis",
+          "Elasticsearch",
+          "Elasticsearch/OpenSearch",
+          "Milvus",
+          "LLMs"
+        ]
+      },
+      "senioridade": "staff/principal",
+      "modalidade": "remoto",
+      "local_contratacao": {
+        "escopo": "pais",
+        "paises": [
+          "United States"
+        ],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "clt_ou_fulltime",
+      "anos_experiencia_min": 10,
+      "ingles": "fluente",
+      "foco_er": 0.7,
+      "encaixe": 0.03,
+      "compat_detalhe": {
+        "habilidades": 53,
+        "senioridade": 40,
+        "local": 12,
+        "ingles": 85,
+        "foco": 96,
+        "senioridade_txt": "pede 10+ anos (você tem 2.9)",
+        "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+        "faltam": [
+          "Java",
+          "Scala",
+          "AWS"
+        ],
+        "parciais": [
+          "Hive",
+          "Trino",
+          "Hadoop",
+          "SQL",
+          "Iceberg"
+        ],
+        "estimado": false
+      }
+    },
+    {
+      "tipo": "vaga",
+      "titulo": "Staff Software Engineer - Data Platform & Entity Resolution",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+      "empresa": "6sense",
+      "local": "US Only",
+      "fonte": "RemoteOK",
+      "publicada_em": "2026-12-10",
+      "score": 13,
+      "juiz": "anthropic",
+      "motivo": "Mesmo vaga que ID 0 (Staff Software Engineer em Data Platform & Entity Resolution na 6sense), com foco em data mastering pipelines e identity resolution systems.",
+      "resumo": "6sense procura Staff Software Engineer para liderar plataforma de dados com entity resolution, identity graph e company/people matching, proprietária de pipelines de mastering de dados e sistemas de resolução de identidade.",
+      "confianca": 0.95,
+      "requisitos": {
+        "obrigatorios": [
+          "Python",
+          "Java",
+          "Scala",
+          "Spark",
+          "Hive",
+          "Trino",
+          "Hadoop",
+          "SQL",
+          "Iceberg",
+          "AWS",
+          "Entity Resolution",
+          "Record Linkage"
+        ],
+        "desejaveis": [
+          "Redis",
+          "Elasticsearch",
+          "Elasticsearch/OpenSearch",
+          "Milvus",
+          "LLMs"
+        ]
+      },
+      "senioridade": "staff/principal",
+      "modalidade": "remoto",
+      "local_contratacao": {
+        "escopo": "pais",
+        "paises": [
+          "United States"
+        ],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "clt_ou_fulltime",
+      "anos_experiencia_min": 10,
+      "ingles": "fluente",
+      "foco_er": 0.7,
+      "encaixe": 0.03,
+      "compat_detalhe": {
+        "habilidades": 53,
+        "senioridade": 40,
+        "local": 12,
+        "ingles": 85,
+        "foco": 96,
+        "senioridade_txt": "pede 10+ anos (você tem 2.9)",
+        "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+        "faltam": [
+          "Java",
+          "Scala",
+          "AWS"
+        ],
+        "parciais": [
+          "Hive",
+          "Trino",
+          "Hadoop",
+          "SQL",
+          "Iceberg"
+        ],
+        "estimado": false
+      }
+    },
+    {
+      "tipo": "vaga",
+      "titulo": "Senior Software Engineer, Identity Graph",
+      "url": "https://www.linkedin.com/jobs/view/4499136627",
+      "empresa": "InCommon",
+      "local": "San Francisco, Califórnia, Estados Unidos",
+      "fonte": "LinkedIn Jobs (remoto)",
+      "publicada_em": "2026-12-11",
+      "score": 12,
+      "juiz": "anthropic",
+      "motivo": "Vaga de Senior Engineer focada em identity graph para Baselayer, que constrói camada de identidade para instituições financeiras com matching de registros de negócios (business identity graph com 98% match rates).",
+      "resumo": "Baselayer contrata Senior Engineer para trabalhar com identity graph que combina múltiplas fontes de dados públicos e privados em um grafo unificado de identidade empresarial com altos índices de matching.",
+      "confianca": 0.92,
+      "requisitos": {
+        "obrigatorios": [
+          "PostgreSQL",
+          "Python",
+          "FastAPI",
+          "Entity Resolution",
+          "Record Linkage"
+        ],
+        "desejaveis": [
+          "Fuzzy Matching",
+          "Vector Search",
+          "GCP",
+          "Cloud Run",
+          "Cloud Tasks",
+          "Cloud SQL"
+        ]
+      },
+      "senioridade": "senior",
+      "modalidade": "hibrido",
+      "local_contratacao": {
+        "escopo": "cidade",
+        "paises": [
+          "United States"
+        ],
+        "cidades": [
+          "San Francisco"
+        ]
+      },
+      "patrocina_visto": null,
+      "contratacao": "clt_ou_fulltime",
+      "anos_experiencia_min": 6,
+      "ingles": "fluente",
+      "foco_er": 0.5,
+      "encaixe": 0.03,
+      "compat_detalhe": {
+        "habilidades": 61,
+        "senioridade": 60,
+        "local": 8,
+        "ingles": 85,
+        "foco": 92,
+        "senioridade_txt": "pede 6+ anos (você tem 2.9)",
+        "local_txt": "hibrido em United States, sem patrocínio de visto",
+        "faltam": [
+          "PostgreSQL"
+        ],
+        "parciais": [
+          "FastAPI"
+        ],
+        "estimado": false
+      }
+    }
+  ],
+  "eventos": [],
+  "papers": [
+    {
+      "tipo": "paper",
+      "titulo": "Limitations of Statistical Matching Necessitate the Use of Unique Identifiers for Reliable Record Linkage",
+      "url": "https://doi.org/10.1111/fme.70143",
+      "autores": "Michelle Masi et al.",
+      "data": "2026-12-09",
+      "fonte": "OpenAlex",
+      "score": 5,
+      "juiz": "anthropic",
+      "motivo": "Paper central sobre record linkage entre registros de pesca, com análise empírica de desempenho de matching estatístico com e sem identificadores únicos.",
+      "resumo": "Estudo metodológico sobre record linkage entre registros eletrônicos de frota de pesca e levantamentos portuários, avaliando impacto de identificadores únicos na precisão de matching e taxas de falsos pares em ambiente de alta similaridade de dados.",
+      "confianca": 0.95
+    },
+    {
+      "tipo": "paper",
+      "titulo": "Cost-Efficient RAG for Entity Matching with LLMs: A Blocking-based Batch Processing Framework",
+      "url": "https://doi.org/10.1145/3856323",
+      "autores": "Chuangtao Ma et al.",
+      "data": "2026-12-10",
+      "fonte": "OpenAlex",
+      "score": 5,
+      "juiz": "anthropic",
+      "motivo": "Paper sobre entity matching com LLMs usando RAG e técnicas de blocking para otimizar custo-benefício em matching de registros em escala.",
+      "resumo": "Framework CE-RAG4EM para entity matching com otimizações de blocking, batch retrieval e recuperação de conhecimento externo, testado em nove benchmarks de matching com desempenho comparable reduzindo overhead computacional.",
+      "confianca": 0.92
+    }
+  ],
+  "linkedin": [],
+  "vagas_abertas_total": 120,
+  "vagas_arquivadas_total": 290,
+  "rede": {
+    "pessoas_novas": 0,
+    "empresas_novas": 3
+  },
+  "pilula_mercado": "Tableau",
+  "brasil": {
+    "novas": 4,
+    "abertas": 47,
+    "arquivadas": 109,
+    "rede": {}
+  },
+  "aula": {
+    "dia": 71,
+    "semana": 11,
+    "tema": "Canopy, mapping e comparação de técnicas",
+    "tipo": "conceito",
+    "titulo": "Canopy clustering com limiares solto e apertado",
+    "modulo": "Semana 11: Canopy, mapping e comparação de técnicas",
+    "versao": 2,
+    "objetivo": "Entender como o canopy clustering usa dois limiares (um solto e um apertado) para gerar blocos sobrepostos de candidatos de forma barata, antes de qualquer comparação detalhada.",
+    "conceito": "Canopy clustering foi proposto por McCallum, Nigam e Ungar (2000) como técnica de indexação para reduzir o número de comparações em bases grandes, usando uma função de distância barata (por exemplo, baseada em TF-IDF ou tokens compartilhados) para formar grupos preliminares chamados 'canopies', dentro dos quais depois se aplica uma função mais cara e precisa (edit distance, por exemplo). Christen (2012, seç. 4.9 a 4.10, p. 92-94) descreve o canopy clustering como técnica de indexação análoga ao mapping based indexing: ambas geram clusters a partir de um registro de referência e inserem todos os registros similares no mesmo bloco.\n\nO truque central é usar dois limiares: T1 (solto, loose threshold) e T2 (apertado, tight threshold), com T2 menor que T1. T1 define quem entra no canopy (candidatos a bloco); T2 define quem é removido do conjunto de pontos que ainda podem se tornar centro de um novo canopy. Isso evita que pontos muito próximos do centro atual gerem canopies redundantes, mas permite que registros moderadamente distantes (entre T2 e T1) continuem disponíveis para formar outros canopies, gerando overlap propositalmente.\n\nEssa sobreposição é desejável: como mencionado na Tabela 4.3 e Fig. 4.10 de Christen (2012, p. 91-92), as variantes CaTh (threshold) e CaNN (nearest-neighbour) do canopy clustering apresentam desempenho intermediário entre blocking padrão e StringMap, tanto em tempo quanto em número de pares candidatos gerados.",
+    "como_funciona": "1. Inicialize o conjunto de pontos restantes P com todos os registros (via BKVs).\n2. Enquanto P não estiver vazio: escolha um ponto x qualquer de P como centro de um novo canopy.\n3. Calcule a distância barata de x para todos os pontos ainda em P.\n4. Todo ponto com distância(x, p) < T1 entra no canopy de x (pode já pertencer a outro canopy, overlap é permitido).\n5. Todo ponto com distância(x, p) < T2 (T2 < T1) é removido de P, pois já está suficientemente coberto e não pode mais ser centro de outro canopy.\n6. Repita até P ficar vazio. Cada canopy final se torna um bloco de candidatos; pares dentro do mesmo canopy são comparados em detalhe depois.",
+    "exemplo": "Considere 5 registros A, B, C, D, E e uma distância barata normalizada de 0 (idêntico) a 1 (totalmente diferente). Use T1 = 0.7 e T2 = 0.3.\n\nPasso 1: escolha centro A. Distâncias: A-B=0.2, A-C=0.5, A-D=0.8, A-E=0.9.\nCanopy(A) = {A, B, C} (distâncias < 0.7). D e E ficam fora.\nRemovidos de P (distância < 0.3): A, B. P agora = {C, D, E}.\n\nPasso 2: escolha centro C (restante em P). Distâncias: C-D=0.4, C-E=0.6.\nCanopy(C) = {C, D, E} (ambas < 0.7).\nRemovidos de P (distância < 0.3): apenas C (0.0). P agora = {D, E}.\n\nPasso 3: escolha centro D. Distância D-E=0.2.\nCanopy(D) = {D, E}.\nRemovidos de P: D e E (0.2 < 0.3 e 0.0). P fica vazio. Fim.\n\nBlocos finais: {A,B,C}, {C,D,E}, {D,E}. Pares candidatos gerados: AB, AC, BC, CD, CE, DE (DE repetido é descartado por deduplicação de pares).",
+    "na_pratica": "Em pipelines de deduplicação com Spark, o canopy clustering é raramente implementado do zero hoje, mas o princípio de dois estágios (barato para gerar blocos, caro para comparar) aparece em bibliotecas modernas. No recordlinkage, você simula a ideia combinando um bloqueio barato com refinamento:\n\nimport recordlinkage\nidx = recordlinkage.Index()\nidx.sortedneighbourhood('city', window=5)\npairs = idx.index(dfA, dfB)\ncmp = recordlinkage.Compare()\ncmp.string('name', 'name', method='jarowinkler', threshold=0.85)\nfeatures = cmp.compute(pairs, dfA, dfB)\n\nO sorted neighbourhood com janela larga funciona como o T1 solto, e o threshold do Jaro-Winkler como o T2 apertado na fase de comparação detalhada.",
+    "armadilha": "Definir T1 e T2 muito próximos um do outro elimina o overlap desejado e o canopy clustering degenera em blocking simples, perdendo pares verdadeiros que ficam na fronteira entre os limiares; sempre valide empiricamente a diferença T1-T2 com uma amostra rotulada antes de escalar.",
+    "desafio": "Você tem 6 registros com as seguintes distâncias baratas a partir de um centro P1 escolhido primeiro: P1-P2=0.15, P1-P3=0.35, P1-P4=0.55, P1-P5=0.75, P1-P6=0.95. Usando T1=0.6 e T2=0.25, determine: (a) quais pontos entram no canopy de P1, (b) quais pontos são removidos do pool de centros candidatos, (c) quais pontos sobram para formar o próximo canopy.",
+    "gabarito": "(a) Canopy(P1) = pontos com distância < T1=0.6: P1 (0), P2 (0.15), P3 (0.35), P4 (0.55). P5 e P6 ficam fora.\n(b) Removidos do pool (distância < T2=0.25): P1 (0) e P2 (0.15). P3 e P4 permanecem no pool porque suas distâncias (0.35 e 0.55) são maiores que T2, mesmo estando dentro do canopy.\n(c) Pool restante para o próximo canopy: {P3, P4, P5, P6}, já que apenas P1 e P2 foram removidos.",
+    "fontes": [
+      "Christen (2012), seç. 4.9-4.10, p. 92-94",
+      "McCallum, Nigam & Ungar (2000), ACM KDD"
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        89,
+        97
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 3532,
+      "pos_palavras_chave": 6,
+      "aprovados": 3
+    },
+    "eventos": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 186,
+      "pos_palavras_chave": 4,
+      "aprovados": 2
+    },
+    "linkedin": {
+      "brutos": 10,
+      "pos_palavras_chave": 5,
+      "aprovados": 0
+    }
+  },
+  "saude": "problema"
+}
