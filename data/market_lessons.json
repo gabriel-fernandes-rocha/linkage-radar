@@ -1,5 +1,49 @@
 [
  {
+  "data": "2026-12-12",
+  "habilidade": "Neo4j",
+  "pct_vagas": 2,
+  "nivel_atual": "nao",
+  "o_que_e": "Neo4j é um banco de dados orientado a grafos, onde entidades são nós e relacionamentos são arestas de primeira classe, consultados via linguagem Cypher. Ele é otimizado para percorrer conexões profundas (ex: redes de identidade, fraude, famílias) de forma muito mais eficiente que joins recursivos em SQL. No contexto de entity resolution, é usado para modelar clusters de entidades resolvidas e suas relações, e para detectar comunidades/conexões que ajudam a refinar o matching.",
+  "por_que_pedem": "Vagas de entity resolution e identity/signal frequentemente precisam representar o resultado final do linkage como um grafo (pessoas, dispositivos, contas conectadas), e Neo4j é o banco de grafos mais usado no mercado para isso. Empresas de MDM e Knowledge Graph usam Neo4j para armazenar e consultar as relações resolvidas, rodar algoritmos de comunidade (ex: Louvain, PageRank) e permitir exploração interativa dos clusters de identidade.",
+  "ponte_com_o_que_voce_sabe": "Você já pensa em termos de clusters, blocking e scoring de pares, que é essencialmente a lógica de um grafo (nós = entidades, arestas = matches). O conceito de graph-based entity resolution que você provavelmente já aplica implicitamente com Splink (cluster via connected components) é literalmente o que Neo4j formaliza com Cypher e algoritmos de grafo nativos (GDS library). A transição é mais sintática (aprender Cypher) do que conceitual.",
+  "minimo_para_ficar_apto": [
+   "Entender o modelo de dados de grafo (nós, relacionamentos, propriedades, labels)",
+   "Escrever queries Cypher básicas: MATCH, WHERE, RETURN, CREATE, MERGE",
+   "Saber modelar um grafo de entidades resolvidas (nós = entidade, aresta = MATCHED_WITH ou SAME_AS)",
+   "Conhecer a Graph Data Science (GDS) library: Weakly Connected Components, Louvain, PageRank",
+   "Saber importar dados em massa via LOAD CSV ou neo4j-admin import"
+  ],
+  "plano_rapido": [
+   "2h: fazer o tutorial oficial 'Neo4j Fundamentals' (Graph Academy) para entender o modelo e Cypher básico",
+   "3h: praticar Cypher com o dataset de exemplo (Movies ou Northwind) focando em MATCH/MERGE/CREATE",
+   "2h: estudar a GDS library, especialmente Connected Components e Louvain, que mapeiam direto para clusterização de entidades",
+   "3h: montar um pequeno grafo com dados de entity resolution próprios (ex: saída do Splink) e rodar Connected Components para validar clusters",
+   "2h: revisar import em lote (LOAD CSV) pensando em escala, já que você lida com bilhões de registros"
+  ],
+  "mini_projeto": "Pegar uma amostra da saída do seu pipeline Splink (pares com probabilidade de match), carregar no Neo4j como nós (entidades) e arestas (MATCHED_WITH, com peso = score), rodar Weakly Connected Components via GDS para gerar clusters, e comparar os clusters resultantes com os clusters que o Splink já gerou. Documentar no GitHub com um Cypher script de import, queries de exploração e um notebook comparando os resultados, mostrando a diferença entre clusterização via grafo e via regras de negócio do Splink.",
+  "como_colocar_no_curriculo": "Experiência prática em modelagem de grafos de entidades resolvidas no Neo4j, incluindo import de dados em escala e uso da Graph Data Science library (Connected Components, Louvain) para validação de clusters de identidade.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Como você modelaria o resultado de um pipeline de entity resolution em um grafo Neo4j?",
+    "resposta": "Cada entidade resolvida vira um nó com propriedades (id, atributos normalizados), e cada par com match (ou cluster) vira relacionamento SAME_AS ou MATCHED_WITH com propriedade de score. Clusters finais podem ser calculados com Weakly Connected Components sobre essas arestas."
+   },
+   {
+    "pergunta": "Qual a diferença entre resolver entidades via SQL/Spark connected components e via Neo4j GDS?",
+    "resposta": "Logicamente é o mesmo algoritmo (componentes conexos), mas Neo4j oferece isso nativamente otimizado para grafos, com Cypher para exploração interativa e algoritmos adicionais (Louvain, PageRank) prontos, enquanto em Spark você implementaria ou usaria GraphFrames de forma mais manual."
+   },
+   {
+    "pergunta": "Como você lidaria com bilhões de registros no Neo4j, dado que você já trabalha nessa escala?",
+    "resposta": "Eu usaria Neo4j principalmente para a camada de consulta e exploração dos clusters já resolvidos (não para o matching bruto em si), fazendo o blocking e scoring pesado em Spark/Splink e só carregando o grafo final de entidades e relações relevantes no Neo4j via import em lote otimizado."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Neo4j Graph Academy (curso oficial gratuito 'Neo4j Fundamentals')",
+   "Documentação oficial do Neo4j (Cypher Manual)",
+   "Documentação da Neo4j Graph Data Science Library"
+  ]
+ },
+ {
   "data": "2026-12-11",
   "habilidade": "Tableau",
   "pct_vagas": 1,

@@ -333,6 +333,11 @@
   "nivel": "nao",
   "nome": "Azure Data Factory"
  },
+ "azure data lake storage": {
+  "motivo": "experiência em Data Lake, não Azure especificamente",
+  "nivel": "parcial",
+  "nome": "Azure Data Lake Storage"
+ },
  "azure databricks": {
   "motivo": "usa Spark, não Databricks/Azure",
   "nivel": "parcial",
@@ -352,6 +357,11 @@
   "motivo": "sem evidência de uso de LLMs/Azure",
   "nivel": "nao",
   "nome": "Azure OpenAI"
+ },
+ "azure sql database": {
+  "motivo": "domina SQL, falta Azure específico",
+  "nivel": "parcial",
+  "nome": "Azure SQL Database"
  },
  "azure synapse": {
   "motivo": "sem evidência de uso",
@@ -553,6 +563,11 @@
   "nivel": "nao",
   "nome": "CDK"
  },
+ "cdmp": {
+  "motivo": "conceitos MDM próximos, sem certificação formal",
+  "nivel": "parcial",
+  "nome": "CDMP"
+ },
  "cdp": {
   "motivo": "sem evidência",
   "nivel": "nao",
@@ -567,6 +582,11 @@
   "motivo": "Ferramenta específica nunca usada, sem relação próxima",
   "nivel": "nao",
   "nome": "Census"
+ },
+ "certified business analysis professional": {
+  "motivo": "sem evidência de certificação em análise de negócios",
+  "nivel": "nao",
+  "nome": "Certified Business Analysis Professional"
  },
  "chromadb": {
   "motivo": "sem evidência no currículo",
@@ -617,6 +637,11 @@
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
   "nome": "Clearbit"
+ },
+ "clickhouse": {
+  "motivo": "base forte em SQL e big data, não específico",
+  "nivel": "parcial",
+  "nome": "ClickHouse"
  },
  "clinical ontologies": {
   "motivo": "trabalha com registros não ontologias clínicas",
@@ -1177,6 +1202,11 @@
   "motivo": "usa correspondência determinística em produção",
   "nivel": "tem",
   "nome": "deterministic"
+ },
+ "deterministic and probabilistic matching": {
+  "motivo": "experiência direta em produção com ambos os métodos",
+  "nivel": "tem",
+  "nome": "deterministic and probabilistic matching"
  },
  "deterministic matching": {
   "motivo": "usa matching determinístico no trabalho",
@@ -1883,6 +1913,11 @@
   "nivel": "nao",
   "nome": "HL7 v2"
  },
+ "hnsw": {
+  "motivo": "sem evidência de busca vetorial/ANN",
+  "nivel": "nao",
+  "nome": "HNSW"
+ },
  "householding": {
   "motivo": "Entende deduplicação, mas householding não mencionado",
   "nivel": "parcial",
@@ -2067,6 +2102,11 @@
   "motivo": "sem evidência de ferramenta específica",
   "nivel": "nao",
   "nome": "Informatica MDM (IDMC)"
+ },
+ "informatica powercenter": {
+  "motivo": "sem evidência, ferramenta ETL específica não usada",
+  "nivel": "nao",
+  "nome": "Informatica PowerCenter"
  },
  "information retrieval": {
   "motivo": "Elasticsearch, blocking e matching em produção implicam IR",
@@ -2603,6 +2643,11 @@
   "nivel": "nao",
   "nome": "MuleSoft Certified Developer"
  },
+ "multimodal ai": {
+  "motivo": "sem evidência de trabalho multimodal",
+  "nivel": "nao",
+  "nome": "Multimodal AI"
+ },
  "mvc": {
   "motivo": "sem evidência de frameworks web MVC",
   "nivel": "nao",
@@ -3088,6 +3133,11 @@
   "nivel": "nao",
   "nome": "QGIS"
  },
+ "qlik": {
+  "motivo": "sem evidência de BI tool específica",
+  "nivel": "nao",
+  "nome": "Qlik"
+ },
  "quality control": {
   "motivo": "garantia de qualidade parte do pipeline",
   "nivel": "tem",
@@ -3217,6 +3267,11 @@
   "motivo": "constrói pipelines ETL reprodutíveis em produção",
   "nivel": "tem",
   "nome": "Reproducible data pipelines"
+ },
+ "requirements traceability matrix": {
+  "motivo": "sem evidência de prática formal em BA/requisitos",
+  "nivel": "nao",
+  "nome": "requirements traceability matrix"
  },
  "rest": {
   "motivo": "provável integração via APIs em pipelines",
@@ -3633,6 +3688,11 @@
   "nivel": "nao",
   "nome": "SPARQL"
  },
+ "speech-to-text": {
+  "motivo": "sem evidência de processamento de áudio",
+  "nivel": "nao",
+  "nome": "Speech-to-text"
+ },
  "splink": {
   "motivo": "ferramenta declarada e usada",
   "nivel": "tem",
@@ -3937,6 +3997,11 @@
   "motivo": "sem evidência, só scikit-learn/Jupyter local",
   "nivel": "nao",
   "nome": "Vertex AI"
+ },
+ "vision-language models": {
+  "motivo": "sem evidência de visão computacional",
+  "nivel": "nao",
+  "nome": "Vision-language models"
  },
  "warehouse-to-lakehouse migration": {
   "motivo": "Conhece Data Warehouse/Lake, sem migração explícita",
