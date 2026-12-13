@@ -1,0 +1,150 @@
+{
+  "data": "2026-12-13",
+  "gerado_em": "2026-12-13T13:41-03:00",
+  "llm": true,
+  "serpapi_orcamento": 7,
+  "vagas": [
+    {
+      "tipo": "vaga",
+      "titulo": "Staff Machine Learning Engineer, Ads Measurement",
+      "url": "https://himalayas.app/companies/reddit/jobs/staff-machine-learning-engineer-ads-measurement",
+      "empresa": "Reddit",
+      "local": "Remoto · United States",
+      "fonte": "Himalayas",
+      "publicada_em": "2026-12-12",
+      "score": 4,
+      "juiz": "anthropic",
+      "motivo": "Vaga de ML Engineer em ads measurement com foco explícito em Identity Matching e Identity Graph, que são problemas centrais de record linkage e entity resolution.",
+      "resumo": "Reddit busca Staff Machine Learning Engineer para o Ads Measurement Org, especificamente no Measurement Modeling team que constrói soluções de Identity Matching, Identity Graph e modelos de conversão.",
+      "confianca": 0.85,
+      "requisitos": {
+        "obrigatorios": [
+          "TensorFlow",
+          "PyTorch",
+          "Spark",
+          "Kafka",
+          "Beam",
+          "Flink"
+        ],
+        "desejaveis": []
+      },
+      "senioridade": "staff/principal",
+      "modalidade": "remoto",
+      "local_contratacao": {
+        "escopo": "pais",
+        "paises": [
+          "United States"
+        ],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "clt_ou_fulltime",
+      "anos_experiencia_min": 7,
+      "ingles": "fluente",
+      "foco_er": 0.7,
+      "encaixe": 0.02,
+      "compat_detalhe": {
+        "habilidades": 25,
+        "senioridade": 40,
+        "local": 12,
+        "ingles": 85,
+        "foco": 96,
+        "senioridade_txt": "pede 7+ anos (você tem 2.9)",
+        "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+        "faltam": [
+          "TensorFlow",
+          "PyTorch",
+          "Kafka",
+          "Flink"
+        ],
+        "parciais": [
+          "Beam"
+        ],
+        "estimado": false
+      }
+    }
+  ],
+  "eventos": [],
+  "papers": [
+    {
+      "tipo": "paper",
+      "titulo": "QLINK-ICU: A multicentre linked dataset of clinical information system data, administrative health records, and long-term outcomes for critically ill patients in Queensland, Australia",
+      "url": "https://doi.org/10.1016/j.ccrj.2026.100238",
+      "autores": "Kyle Christopher White et al.",
+      "data": "2026-12-12",
+      "fonte": "OpenAlex",
+      "score": 7,
+      "juiz": "anthropic",
+      "motivo": "Paper descreve design e implementação de record linkage de múltiplas fontes de dados administrativas em saúde para criar dataset integrado em ICU.",
+      "resumo": "QLINK-ICU é um estudo de linkage de dados retrospectivo que integra dados de sistemas de informação clínica de UTIs com registros administrativos de saúde, custos e desfechos de longo prazo em Queensland, Austrália. O trabalho detalha o processo de linkage através do Queensland Health Master Linkage File, conectando oito coleções de dados de oito diferentes fontes de saúde.",
+      "confianca": 0.95
+    }
+  ],
+  "linkedin": [],
+  "vagas_abertas_total": 122,
+  "vagas_arquivadas_total": 296,
+  "rede": {
+    "pessoas_novas": 0,
+    "empresas_novas": 1
+  },
+  "pilula_mercado": "LLMs",
+  "brasil": {
+    "novas": 2,
+    "abertas": 48,
+    "arquivadas": 111,
+    "rede": {}
+  },
+  "aula": {
+    "dia": 73,
+    "semana": 11,
+    "tema": "Canopy, mapping e comparação de técnicas",
+    "tipo": "conceito",
+    "titulo": "Comparação sistemática das técnicas de indexação",
+    "modulo": "Semana 11: Canopy, mapping e comparação de técnicas",
+    "versao": 2,
+    "objetivo": "Comparar empiricamente as técnicas de indexação (blocking padrão, sorted neighbourhood, q-grams, suffix array, canopy clustering e mapping based) em tempo, memória e número de pares candidatos, e saber justificar qual delas escolher com base em evidência, não em intuição.",
+    "conceito": "Christen (2012, seç. 4.10, p. 90-91) relata uma avaliação comparativa (ref. [64]) que roda todas as técnicas de indexação dos capítulos 4.4 a 4.9 sobre três datasets pequenos e bem conhecidos da comunidade (Census: linkage, 449 x 392 registros, 327 matches verdadeiros; Cora: dedup, 1295 registros bibliográficos, 17184 matches; Restaurant: dedup, 864 registros, 112 matches). Todos implementados no FEBRL em Python, medindo tempo de execução, número de pares candidatos gerados e memória principal usada.\n\nO resultado central: não existe técnica universalmente melhor. Mapping based indexing (StringMap) é a mais lenta em geral e gera muitos pares candidatos, seguida por q-grams; canopy clustering e as variações de suffix array ficam no meio; standard blocking, sorted neighbourhood e suffix array simples são as mais rápidas e econômicas em memória. Mas o comportamento varia por dataset: a mesma técnica pode ser ótima no Cora e ruim no Restaurant, porque a distribuição dos valores de BKV (block key value) muda.\n\nA conclusão mais importante do capítulo (Christen, p. 91) não é 'qual técnica é melhor', mas que o fator decisivo de sucesso é a definição apropriada da chave de blocagem/ordenação. Isso motiva a seção 4.12 do livro: aprender chaves de blocagem automaticamente via machine learning supervisionado, otimizando coverage (cobertura de matches verdadeiros) e accuracy (precisão dos pares cobertos).",
+    "como_funciona": "Protocolo de comparação sistemática (adaptado de Christen, 2012, seç. 4.10):\n1. Fixar datasets de referência com ground truth conhecido (matches verdadeiros rotulados).\n2. Implementar todas as técnicas candidatas sob o mesmo ambiente de hardware/software (controle de variáveis).\n3. Para cada técnica, medir três métricas: tempo total de execução, número de pares candidatos gerados, memória principal consumida.\n4. Repetir para múltiplos datasets de tamanhos e características diferentes (estrutura, distribuição de valores).\n5. Analisar não só a média, mas a variância entre datasets: uma técnica rápida num dataset pode ser lenta noutro.\n6. Cruzar essas métricas de custo com métricas de qualidade (pair completeness, reduction ratio, vistas na aula 68) antes de decidir.\n7. Concluir que a escolha da chave de blocagem (BKV) pesa mais que a escolha do algoritmo de indexação em si.",
+    "exemplo": "Suponha que você reproduz o experimento no dataset Restaurant (864 registros, 112 matches verdadeiros). Você testa 3 técnicas:\nStandard blocking por CEP: gera 3.200 pares candidatos, 8 segundos, 40 MB.\nCanopy clustering (threshold): gera 9.500 pares, 35 segundos, 180 MB.\nMapping based (StringMap, d=20): gera 22.000 pares, 95 segundos, 410 MB.\n\nSe você olhar só tempo e memória, standard blocking vence fácil. Mas ao cruzar com pair completeness (quantos dos 112 matches verdadeiros cada técnica recupera): standard blocking recupera 70 (62%), canopy 98 (87%), mapping 105 (94%). Aqui a decisão depende do custo de um falso negativo: se perder matches é caro (ex. fraude), mapping pode valer o tempo extra, mesmo sendo 12x mais lento que blocking padrão.",
+    "na_pratica": "Em pipeline real você não escolhe a técnica só por benchmark de papel: você roda um piloto no seu próprio dataset, porque Christen mostra que o comportamento varia por distribuição dos dados. Em Spark, por exemplo, você compararia custo com group by na BKV (standard blocking) versus window functions ordenadas (sorted neighbourhood):\ndf.groupBy('bkv').count().orderBy('count', ascending=False).show()\nIsso revela blocos desbalanceados (skew) antes de rodar a comparação detalhada, que é o verdadeiro gargalo de custo em escala.",
+    "armadilha": "Erro comum: escolher a técnica de indexação só com base em benchmarks publicados (ex. 'StringMap é mais lento, não uso'), ignorando que os resultados de Christen (2012) vêm de três datasets pequenos específicos; o comportamento real depende da distribuição das suas próprias chaves de blocagem, e isso precisa ser medido no seu dataset, não assumido.",
+    "desafio": "Você tem dois datasets: A com 500 mil registros bem padronizados (nomes normalizados, poucos erros de digitação) e B com 500 mil registros de formulários manuscritos digitalizados (muitos erros de OCR). Com base no que Christen descreve sobre mapping based indexing versus standard blocking, explique: (a) qual técnica tende a sofrer mais com a curse of dimensionality nesse cenário e por quê; (b) para qual dos dois datasets (A ou B) o investimento extra em mapping based indexing provavelmente se justifica mais, em termos de ganho de pair completeness versus custo computacional.",
+    "gabarito": "(a) Mapping based indexing (StringMap) sofre mais com a curse of dimensionality: ela cria um espaço de d dimensões (tipicamente 15 a 25, Christen p. 89) via pivôs de distância de string, e à medida que a dimensionalidade cresce, a R-Tree precisa acessar quase todos os objetos para buscas de similaridade (p. 89-90), perdendo a vantagem de indexação. Esse custo é fixo, independente da qualidade dos dados.\n(b) O investimento se justifica mais no dataset B (registros com erros de OCR). Como standard blocking e sorted neighbourhood dependem de BKVs exatos ou prefixos ordenados, erros de OCR corrompem a BKV e fazem o true match cair fora do bloco (baixa pair completeness). Mapping based indexing, por usar uma função de distância de string aproximada (edit distance) para posicionar os objetos no espaço métrico, tolera melhor essas variações, recuperando matches que blocking exato perderia. No dataset A, já bem padronizado, standard blocking já alcança alta pair completeness a um custo muito menor, tornando o custo extra de mapping based indexing injustificável.",
+    "fontes": [
+      "Christen (2012), Data Matching, seç. 4.9, p. 89-90 (mapping based indexing e curse of dimensionality)",
+      "Christen (2012), Data Matching, seç. 4.10, p. 90-91 (comparação experimental, Tabela 4.3, Fig. 4.10)",
+      "Christen (2012), Data Matching, seç. 4.12, p. 94-95 (aprendizado de chaves de blocagem ótimas)",
+      "Christen (2012), A survey of indexing techniques for scalable record linkage and deduplication, IEEE TKDE 24(9)"
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        89,
+        97
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 3537,
+      "pos_palavras_chave": 2,
+      "aprovados": 1
+    },
+    "eventos": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 180,
+      "pos_palavras_chave": 2,
+      "aprovados": 1
+    },
+    "linkedin": {
+      "brutos": 7,
+      "pos_palavras_chave": 1,
+      "aprovados": 0
+    }
+  },
+  "saude": "problema"
+}

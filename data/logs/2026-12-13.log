@@ -4,3 +4,81 @@ INFO mensagem 2 parte 1/2 enviada
 INFO mensagem 2 parte 2/2 enviada
 INFO envio concluído
 
+===== coleta 2026-12-13 14:02 =====
+INFO serpapi: 96 restantes no mês; orçamento de hoje = 7 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 180
+INFO jobs/greenhouse: 1259
+INFO jobs/lever: 309
+INFO jobs/ashby: 58
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'entity resolution engineer contractor': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 1
+INFO jobs/gupy: 160
+INFO jobs/himalayas: 97
+INFO jobs/jobicy: 150
+INFO jobs/workable: 280
+INFO jobs/weworkremotely: 906
+INFO jobs/social_linkedin/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 3/7)
+INFO jobs/social_linkedin/google: 0 aceitos de 0
+INFO jobs/social_posts: 0
+INFO linkedin_guest: 35 vagas, 25 descrições abertas, 44 consultas no total
+INFO jobs/linkedin_guest: 35
+INFO judge: tokens in=1869 out=323
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO requisitos: tokens in=4058 out=182
+INFO vagas: {'brutos': 3537, 'pos_palavras_chave': 2, 'aprovados': 1}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 5
+INFO papers/openalex: 175
+INFO judge: tokens in=1681 out=388
+INFO papers: {'brutos': 180, 'pos_palavras_chave': 2, 'aprovados': 1}
+INFO linkedin/ddg: 7 aceitos de 7
+INFO linkedin: 7 candidatos
+INFO judge: tokens in=1133 out=170
+INFO linkedin: {'brutos': 7, 'pos_palavras_chave': 1, 'aprovados': 0}
+INFO open_jobs: expirou (61d) Backend Software Engineer II- Data Platform - LinkedIn
+INFO open_jobs: fechou Product Manager at Acxiom — United States | LinkedIn Jobs
+INFO open_jobs: expirou (61d) Engineering Manager - Security Ontology at TrendAI - LinkedIn
+INFO open_jobs: 122 abertas (1 novas)
+INFO mercado: 295 vagas no nicho, 320 no mercado amplo
+INFO network/ddg: 5 aceitos de 5
+INFO network: 5 perfis após a consulta
+INFO judge: tokens in=1669 out=735
+INFO network: 104 pessoas (0 novas), 67 empresas (1 novas)
+INFO carreira: tokens in=1511 out=2288
+INFO carreira: tokens in=10451 out=3836
+INFO brasil/inhire: 241
+INFO brasil/gupy: 293
+INFO brasil/google_jobs_br: 14
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 7/7)
+INFO brasil/linkedin_posts/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 7/7)
+INFO brasil/linkedin_posts/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 40 vagas, 40 descrições abertas, 113 consultas no total
+INFO brasil/linkedin_guest_br: 40
+INFO brasil/linkedin_local: 2
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 815
+INFO brasil/lever: 108
+INFO brasil/ashby: 105
+INFO brasil: 5155 brutas, 4 candidatas para o juiz
+INFO judge: tokens in=2097 out=604
+INFO open_jobs: 48 abertas (0 novas)
+INFO mercado: 111 vagas no nicho, 320 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 7/7)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 7/7)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+WARNING etapa brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 238, in _safe     return fn()            ^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 341, in <lambda>     rede = _safe("pessoas e empresas", lambda: network.update(net_cfg, day, [], approved, judge_net,                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/sources/network.py", line 144, in update     c = _merge(companies_path or COMPANIES, companies, day, net.get("max_companies", 3))         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) 
+INFO brasil: {'novas': 2, 'abertas': 48, 'arquivadas': 111, 'rede': {}}
+INFO saúde: problema (2 alertas)
+INFO OK → data/2026-12-13.json
+

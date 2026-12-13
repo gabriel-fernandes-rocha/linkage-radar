@@ -1,5 +1,57 @@
 [
  {
+  "data": "2026-12-13",
+  "habilidade": "LLMs",
+  "pct_vagas": 6,
+  "nivel_atual": "nao",
+  "o_que_e": "LLMs (Large Language Models) são modelos de linguagem como GPT-4, Claude e Llama, treinados em grandes volumes de texto, capazes de gerar texto, resumir, classificar e raciocinar sobre dados não estruturados. No contexto de entity resolution, são usados para gerar embeddings semânticos, normalizar texto ambíguo, resolver casos difíceis de matching via prompt e criar explicações para decisões de linkage. Também aparecem em pipelines de RAG (retrieval augmented generation) para enriquecer ou validar matches.",
+  "por_que_pedem": "Vagas de entity resolution e knowledge graph estão migrando para abordagens híbridas que combinam matching clássico (blocking, scoring) com LLMs para lidar com casos ambíguos, dados textuais não estruturados e geração de explicações. Empresas de AI/ML querem engenheiros que saibam integrar LLMs via API, fazer prompt engineering e eventualmente fine-tuning, além de entender embeddings para busca semântica, que complementa fuzzy matching tradicional.",
+  "ponte_com_o_que_voce_sabe": "Você já trabalha com scoring probabilístico, embeddings vetoriais implícitos no Splink e RapidFuzz, e já lida com normalização e matching de texto em escala. Embeddings de LLMs são uma extensão natural disso: ao invés de similaridade de string, você usa similaridade semântica vetorial, algo que se integra facilmente ao Elasticsearch (que já suporta vetores) e aos seus pipelines Spark. Sua experiência com QA e explicabilidade de matches também ajuda a entender por que LLMs são usados para gerar justificativas de decisões.",
+  "minimo_para_ficar_apto": [
+   "Entender a diferença entre embeddings tradicionais e embeddings de LLMs, e quando usar cada um",
+   "Saber usar a API da OpenAI ou de um modelo open-source (ex: Llama via Hugging Face) para gerar embeddings e completions",
+   "Conhecer prompt engineering básico: few-shot, zero-shot, chain-of-thought",
+   "Entender o conceito de RAG e como combinar busca vetorial (Elasticsearch/FAISS) com LLMs",
+   "Ter noção de fine-tuning vs in-context learning, e custos/latência envolvidos",
+   "Saber citar um caso de uso de LLM aplicado a entity resolution ou data quality"
+  ],
+  "plano_rapido": [
+   "2h: ler documentação da OpenAI sobre embeddings e chat completions",
+   "3h: fazer tutorial prático de RAG usando LangChain ou LlamaIndex com Elasticsearch como vector store",
+   "2h: estudar prompt engineering (curso curto da DeepLearning.AI 'ChatGPT Prompt Engineering for Developers')",
+   "3h: implementar um protótipo simples: usar embeddings de LLM para comparar similaridade de nomes/endereços ambíguos e comparar com RapidFuzz",
+   "2h: ler sobre fine-tuning vs few-shot e quando cada abordagem faz sentido em produção",
+   "1h: preparar 2-3 respostas de entrevista conectando LLMs com seu domínio de entity resolution"
+  ],
+  "mini_projeto": "Crie um notebook que pega um subconjunto de registros ambíguos do seu pipeline de record linkage (nomes e endereços similares mas não idênticos), gera embeddings via API de LLM (ex: text-embedding-3-small da OpenAI) e calcula similaridade de cosseno entre pares, comparando os resultados com os scores do Splink/RapidFuzz. Documente no README quando o embedding semântico ajuda (ex: abreviações, sinônimos) e quando o matching tradicional é mais confiável e barato.",
+  "como_colocar_no_curriculo": "Explorando aplicação de embeddings de LLMs (OpenAI API) como complemento a pipelines de record linkage baseados em Splink e RapidFuzz, com protótipo comparando similaridade semântica e fuzzy matching.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Como você usaria LLMs para melhorar um pipeline de entity resolution que já usa blocking e scoring probabilístico?",
+    "resposta": "Eu usaria embeddings de LLMs como uma feature adicional no scoring, especialmente para casos ambíguos onde fuzzy matching tradicional falha, como sinônimos, abreviações ou texto em idiomas diferentes. Isso complementaria o Splink, não substituiria, mantendo o controle de custo e latência que matching determinístico já oferece em escala."
+   },
+   {
+    "pergunta": "Qual a diferença entre usar embeddings de LLM e fazer fine-tuning de um modelo para seu caso de uso?",
+    "resposta": "Embeddings prontos (in-context) são mais rápidos de implementar e não exigem dados rotulados em grande volume, ideais para prototipagem. Fine-tuning exige mais dados, tempo e custo, mas pode melhorar precisão em domínios muito específicos, como terminologia de saúde pública, que é meu contexto atual."
+   },
+   {
+    "pergunta": "Você já usou RAG (retrieval augmented generation)? Como isso se relaciona com Elasticsearch?",
+    "resposta": "RAG combina busca vetorial (recuperação de documentos relevantes via embeddings) com geração de texto por LLM. Já que uso Elasticsearch para indexação e busca em record linkage, a extensão natural é usar seu suporte a vetores (dense_vector) para armazenar embeddings de LLM e fazer buscas semânticas antes de passar o contexto para o modelo gerar respostas ou explicações."
+   },
+   {
+    "pergunta": "Quais os riscos de usar LLMs em produção para resolução de entidades em dados sensíveis, como saúde pública?",
+    "resposta": "Os principais riscos são custo e latência em escala de bilhões de registros, alucinações do modelo gerando falsos positivos, e questões de privacidade ao enviar dados sensíveis para APIs externas. Por isso, eu usaria LLMs de forma seletiva, só em casos ambíguos que passam por uma triagem prévia determinística, e preferencialmente com modelos self-hosted quando o dado for sensível."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial da OpenAI (platform.openai.com/docs)",
+   "Curso 'ChatGPT Prompt Engineering for Developers' da DeepLearning.AI",
+   "Documentação do LangChain",
+   "Documentação do Hugging Face Transformers",
+   "Documentação do Elasticsearch sobre dense_vector e busca semântica"
+  ]
+ },
+ {
   "data": "2026-12-12",
   "habilidade": "Neo4j",
   "pct_vagas": 2,

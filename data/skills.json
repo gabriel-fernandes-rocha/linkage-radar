@@ -1,12 +1,12 @@
 {
- "atualizado_em": "2026-12-12",
+ "atualizado_em": "2026-12-13",
  "geral": {
-  "vagas_analisadas": 294,
+  "vagas_analisadas": 295,
   "ranking": [
    {
     "nome": "Entity Resolution",
     "vagas": 125,
-    "pct": 43,
+    "pct": 42,
     "obrigatorio": 102,
     "desejavel": 23,
     "voce": "tem"
@@ -53,9 +53,9 @@
    },
    {
     "nome": "Spark",
-    "vagas": 34,
+    "vagas": 35,
     "pct": 12,
-    "obrigatorio": 31,
+    "obrigatorio": 32,
     "desejavel": 3,
     "voce": "tem"
    },
@@ -276,20 +276,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Elasticsearch",
-    "vagas": 6,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 3,
-    "voce": "tem"
-   },
-   {
     "nome": "NumPy",
     "vagas": 6,
     "pct": 2,
     "obrigatorio": 6,
     "desejavel": 0,
     "voce": "parcial"
+   },
+   {
+    "nome": "Elasticsearch",
+    "vagas": 6,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 3,
+    "voce": "tem"
    },
    {
     "nome": "Git",
@@ -313,6 +313,22 @@
     "pct": 2,
     "obrigatorio": 2,
     "desejavel": 3,
+    "voce": "nao"
+   },
+   {
+    "nome": "PyTorch",
+    "vagas": 5,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 2,
+    "voce": "nao"
+   },
+   {
+    "nome": "Kafka",
+    "vagas": 5,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 2,
     "voce": "nao"
    },
    {
@@ -356,14 +372,6 @@
     "voce": "tem"
    },
    {
-    "nome": "PyTorch",
-    "vagas": 4,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 2,
-    "voce": "nao"
-   },
-   {
     "nome": "Informatica",
     "vagas": 4,
     "pct": 1,
@@ -394,14 +402,6 @@
     "obrigatorio": 3,
     "desejavel": 1,
     "voce": "tem"
-   },
-   {
-    "nome": "Kafka",
-    "vagas": 4,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 2,
-    "voce": "nao"
    },
    {
     "nome": "clustering",
@@ -532,6 +532,22 @@
     "voce": "nao"
    },
    {
+    "nome": "TensorFlow",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 2,
+    "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Beam",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 2,
+    "desejavel": 1,
+    "voce": "parcial"
+   },
+   {
     "nome": "similarity scoring",
     "vagas": 3,
     "pct": 1,
@@ -626,22 +642,6 @@
     "obrigatorio": 3,
     "desejavel": 0,
     "voce": "tem"
-   },
-   {
-    "nome": "APIs",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "parcial"
-   },
-   {
-    "nome": "REST APIs",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
    }
   ],
   "familias": [
@@ -673,7 +673,7 @@
    {
     "nome": "Linguagens JVM (Scala, Java)",
     "vagas": 25,
-    "pct": 9,
+    "pct": 8,
     "exemplos": [
      "Java",
      "Scala"
@@ -788,8 +788,8 @@
    },
    {
     "nome": "Deep learning (PyTorch, TensorFlow)",
-    "vagas": 4,
-    "pct": 1,
+    "vagas": 5,
+    "pct": 2,
     "exemplos": [
      "PyTorch",
      "TensorFlow"
@@ -798,8 +798,8 @@
    },
    {
     "nome": "Streaming (Kafka, Kinesis, Flink)",
-    "vagas": 4,
-    "pct": 1,
+    "vagas": 5,
+    "pct": 2,
     "exemplos": [
      "Kafka",
      "Flink",
@@ -811,12 +811,12 @@
   ]
  },
  "ultimos_90_dias": {
-  "vagas_analisadas": 294,
+  "vagas_analisadas": 295,
   "ranking": [
    {
     "nome": "Entity Resolution",
     "vagas": 125,
-    "pct": 43,
+    "pct": 42,
     "obrigatorio": 102,
     "desejavel": 23,
     "voce": "tem"
@@ -863,9 +863,9 @@
    },
    {
     "nome": "Spark",
-    "vagas": 34,
+    "vagas": 35,
     "pct": 12,
-    "obrigatorio": 31,
+    "obrigatorio": 32,
     "desejavel": 3,
     "voce": "tem"
    },
@@ -1086,20 +1086,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Elasticsearch",
-    "vagas": 6,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 3,
-    "voce": "tem"
-   },
-   {
     "nome": "NumPy",
     "vagas": 6,
     "pct": 2,
     "obrigatorio": 6,
     "desejavel": 0,
     "voce": "parcial"
+   },
+   {
+    "nome": "Elasticsearch",
+    "vagas": 6,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 3,
+    "voce": "tem"
    },
    {
     "nome": "Git",
@@ -1123,6 +1123,22 @@
     "pct": 2,
     "obrigatorio": 2,
     "desejavel": 3,
+    "voce": "nao"
+   },
+   {
+    "nome": "PyTorch",
+    "vagas": 5,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 2,
+    "voce": "nao"
+   },
+   {
+    "nome": "Kafka",
+    "vagas": 5,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 2,
     "voce": "nao"
    },
    {
@@ -1166,14 +1182,6 @@
     "voce": "tem"
    },
    {
-    "nome": "PyTorch",
-    "vagas": 4,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 2,
-    "voce": "nao"
-   },
-   {
     "nome": "Informatica",
     "vagas": 4,
     "pct": 1,
@@ -1204,14 +1212,6 @@
     "obrigatorio": 3,
     "desejavel": 1,
     "voce": "tem"
-   },
-   {
-    "nome": "Kafka",
-    "vagas": 4,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 2,
-    "voce": "nao"
    },
    {
     "nome": "clustering",
@@ -1342,6 +1342,22 @@
     "voce": "nao"
    },
    {
+    "nome": "TensorFlow",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 2,
+    "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Beam",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 2,
+    "desejavel": 1,
+    "voce": "parcial"
+   },
+   {
     "nome": "similarity scoring",
     "vagas": 3,
     "pct": 1,
@@ -1436,22 +1452,6 @@
     "obrigatorio": 3,
     "desejavel": 0,
     "voce": "tem"
-   },
-   {
-    "nome": "APIs",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "parcial"
-   },
-   {
-    "nome": "REST APIs",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
    }
   ],
   "familias": [
@@ -1483,7 +1483,7 @@
    {
     "nome": "Linguagens JVM (Scala, Java)",
     "vagas": 25,
-    "pct": 9,
+    "pct": 8,
     "exemplos": [
      "Java",
      "Scala"
@@ -1598,8 +1598,8 @@
    },
    {
     "nome": "Deep learning (PyTorch, TensorFlow)",
-    "vagas": 4,
-    "pct": 1,
+    "vagas": 5,
+    "pct": 2,
     "exemplos": [
      "PyTorch",
      "TensorFlow"
@@ -1608,8 +1608,8 @@
    },
    {
     "nome": "Streaming (Kafka, Kinesis, Flink)",
-    "vagas": 4,
-    "pct": 1,
+    "vagas": 5,
+    "pct": 2,
     "exemplos": [
      "Kafka",
      "Flink",
@@ -2088,7 +2088,7 @@
     "voce": "pendente"
    },
    {
-    "nome": "Hadoop",
+    "nome": "Hive",
     "vagas": 9,
     "pct": 3,
     "obrigatorio": 6,
@@ -2096,7 +2096,7 @@
     "voce": "parcial"
    },
    {
-    "nome": "Hive",
+    "nome": "Hadoop",
     "vagas": 9,
     "pct": 3,
     "obrigatorio": 6,
@@ -2200,19 +2200,19 @@
     "voce": "parcial"
    },
    {
-    "nome": "Vertex AI",
-    "vagas": 8,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 5,
-    "voce": "nao"
-   },
-   {
     "nome": "Dataform",
     "vagas": 8,
     "pct": 2,
     "obrigatorio": 5,
     "desejavel": 3,
+    "voce": "nao"
+   },
+   {
+    "nome": "Vertex AI",
+    "vagas": 8,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 5,
     "voce": "nao"
    },
    {
@@ -2232,20 +2232,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Amazon Redshift",
-    "vagas": 7,
-    "pct": 2,
-    "obrigatorio": 4,
-    "desejavel": 3,
-    "voce": "pendente"
-   },
-   {
     "nome": "Fivetran",
     "vagas": 7,
     "pct": 2,
     "obrigatorio": 4,
     "desejavel": 3,
     "voce": "nao"
+   },
+   {
+    "nome": "Amazon Redshift",
+    "vagas": 7,
+    "pct": 2,
+    "obrigatorio": 4,
+    "desejavel": 3,
+    "voce": "pendente"
    },
    {
     "nome": "Governança de dados",
@@ -2437,9 +2437,9 @@
   ]
  },
  "ganhos": {
-  "cobertura_atual": 40.5,
+  "cobertura_atual": 40.4,
   "vagas_completas_hoje": 31,
-  "vagas_analisadas": 294,
+  "vagas_analisadas": 295,
   "habilidades": [
    {
     "nome": "Master Data Management",
@@ -2449,18 +2449,18 @@
     "pct_nicho": 14
    },
    {
-    "nome": "SQL",
-    "ganho_cobertura": 1.6,
-    "vagas_completas_a_mais": 6,
-    "voce": "parcial",
-    "pct_nicho": 19
-   },
-   {
     "nome": "AWS",
     "ganho_cobertura": 1.6,
     "vagas_completas_a_mais": 1,
     "voce": "nao",
     "pct_nicho": 12
+   },
+   {
+    "nome": "SQL",
+    "ganho_cobertura": 1.5,
+    "vagas_completas_a_mais": 6,
+    "voce": "parcial",
+    "pct_nicho": 19
    },
    {
     "nome": "Databricks",
@@ -2620,7 +2620,7 @@
   "familias": [
    {
     "nome": "Nuvem (AWS, Azure ou GCP)",
-    "ganho_cobertura": 3.0,
+    "ganho_cobertura": 2.9,
     "vagas_completas_a_mais": 2,
     "voce": "parcial",
     "pct_nicho": 19
@@ -2630,7 +2630,7 @@
     "ganho_cobertura": 1.7,
     "vagas_completas_a_mais": 2,
     "voce": "nao",
-    "pct_nicho": 9
+    "pct_nicho": 8
    },
    {
     "nome": "Lakehouse (Databricks, Delta, Iceberg)",
@@ -2641,7 +2641,7 @@
    },
    {
     "nome": "LLMs e IA generativa",
-    "ganho_cobertura": 1.1,
+    "ganho_cobertura": 1.0,
     "vagas_completas_a_mais": 4,
     "voce": "parcial",
     "pct_nicho": 8
@@ -2689,25 +2689,25 @@
     "pct_nicho": 3
    },
    {
+    "nome": "Deep learning (PyTorch, TensorFlow)",
+    "ganho_cobertura": 0.3,
+    "vagas_completas_a_mais": 0,
+    "voce": "nao",
+    "pct_nicho": 2
+   },
+   {
+    "nome": "Streaming (Kafka, Kinesis, Flink)",
+    "ganho_cobertura": 0.3,
+    "vagas_completas_a_mais": 0,
+    "voce": "nao",
+    "pct_nicho": 2
+   },
+   {
     "nome": "Orquestração (Airflow, Dagster, Prefect)",
     "ganho_cobertura": 0.2,
     "vagas_completas_a_mais": 0,
     "voce": "parcial",
     "pct_nicho": 3
-   },
-   {
-    "nome": "Deep learning (PyTorch, TensorFlow)",
-    "ganho_cobertura": 0.2,
-    "vagas_completas_a_mais": 0,
-    "voce": "nao",
-    "pct_nicho": 1
-   },
-   {
-    "nome": "Streaming (Kafka, Kinesis, Flink)",
-    "ganho_cobertura": 0.2,
-    "vagas_completas_a_mais": 0,
-    "voce": "nao",
-    "pct_nicho": 1
    }
   ]
  },
@@ -2722,7 +2722,7 @@
   ],
   [
    "staff/principal",
-   23
+   24
   ],
   [
    "gerencia",
@@ -2744,7 +2744,7 @@
   ],
   [
    "remoto",
-   68
+   69
   ],
   [
    "hibrido",
