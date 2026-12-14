@@ -1,5 +1,61 @@
 [
  {
+  "data": "2026-12-14",
+  "habilidade": "Machine Learning",
+  "pct_vagas": 3,
+  "nivel_atual": "parcial",
+  "o_que_e": "Machine Learning aqui significa usar modelos supervisionados e não supervisionados para resolver tarefas como classificação de pares (match/não-match), clusterização de entidades, feature engineering para scoring e avaliação de modelos com métricas como precisão, recall e F1. Em vagas de identity graph e MDM, envolve também técnicas de active learning para rotulagem e uso de embeddings para matching semântico.",
+  "por_que_pedem": "Vagas de ER/linkage pedem ML porque o matching probabilístico moderno (como o Splink usa Fellegi-Sunter, que é um modelo estatístico) está cada vez mais sendo complementado ou substituído por classificadores supervisionados (random forest, XGBoost, redes neurais) e embeddings para capturar similaridade semântica além de regras determinísticas. Empresas querem alguém que vá além do blocking e scoring tradicional e consiga treinar, validar e colocar modelos em produção.",
+  "ponte_com_o_que_voce_sabe": "Você já faz scoring probabilístico com Splink, que é essencialmente um modelo estatístico de classificação binária, e já usa scikit-learn. A transição é natural: você já entende features de similaridade (Jaro-Winkler, Levenshtein via RapidFuzz), já lida com classes desbalanceadas (poucos matches entre muitos não-matches) e já faz QA de resultados, que é quase a mesma coisa que validação de modelo. Falta formalizar isso como pipeline de ML supervisionado, aprender a avaliar com métricas adequadas e entender embeddings para matching semântico.",
+  "minimo_para_ficar_apto": [
+   "Treinar e avaliar um classificador supervisionado (random forest, XGBoost ou logistic regression) para o problema de match/não-match, incluindo tratamento de desbalanceamento de classes",
+   "Entender e explicar métricas de avaliação: precisão, recall, F1, AUC-ROC, matriz de confusão e trade-offs em contexto de record linkage",
+   "Saber usar embeddings (sentence-transformers ou similares) para matching semântico de texto, complementando fuzzy matching tradicional",
+   "Conhecer o ciclo básico de ML em produção: treino, validação cruzada, overfitting, feature importance e versionamento simples de modelo",
+   "Ter vocabulário de ML não supervisionado: clusterização (k-means, DBSCAN) aplicada a agrupamento de entidades duplicadas"
+  ],
+  "plano_rapido": [
+   "2h: revisar teoria de classificação supervisionada e métricas (precisão, recall, F1, AUC) com foco em classes desbalanceadas",
+   "3h: fazer um pipeline prático com scikit-learn treinando um RandomForestClassifier para matching de pares, usando features que você já extrai (similaridade de string, distância Jaro-Winkler)",
+   "2h: estudar e testar embeddings de texto (sentence-transformers) para comparar nomes/endereços semanticamente similares",
+   "2h: aprender clusterização não supervisionada (k-means, DBSCAN) aplicada a agrupamento de entidades duplicadas em grafos de identidade",
+   "1h: revisar conceitos de overfitting, validação cruzada e feature importance para conseguir explicar decisões de modelagem em entrevista",
+   "2h: montar um mini projeto de portfólio integrando tudo isso com seu pipeline de ER existente"
+  ],
+  "mini_projeto": "Pegue um dataset público de record linkage (como o Febrl ou o dataset de deduplicação do UCI) e construa um pipeline que: 1) gera pares candidatos via blocking, 2) extrai features de similaridade (RapidFuzz + embeddings de texto), 3) treina um classificador supervisionado (RandomForest ou XGBoost) comparando com o resultado do Splink probabilístico, 4) avalia com precisão/recall/F1 e mostra onde o ML supervisionado supera ou complementa o modelo de Fellegi-Sunter. Documente no GitHub com um notebook claro e um README explicando o trade-off entre as abordagens.",
+  "como_colocar_no_curriculo": "Desenvolvi e comparei classificadores supervisionados (scikit-learn, XGBoost) com modelos probabilísticos (Splink) para matching de entidades em escala, aplicando embeddings semânticos e métricas de avaliação (precisão, recall, F1) para otimizar pipelines de record linkage.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre o matching probabilístico do Splink (Fellegi-Sunter) e um classificador supervisionado tipo random forest para resolução de entidades?",
+    "resposta": "O Fellegi-Sunter é um modelo estatístico que calcula pesos de concordância/discordância por campo com base em probabilidades m e u, geralmente sem necessidade de dados rotulados (usa EM). Um classificador supervisionado aprende diretamente a fronteira de decisão a partir de pares rotulados como match/não-match, podendo capturar interações não lineares entre features que o modelo linear de Fellegi-Sunter não captura, mas exige dados rotulados de qualidade e tende a generalizar pior para domínios muito diferentes do treino."
+   },
+   {
+    "pergunta": "Como você lida com classes desbalanceadas em um problema de matching, onde a maioria dos pares não são matches?",
+    "resposta": "Uso blocking para reduzir o espaço de pares antes de gerar negativos, técnicas de undersampling dos não-matches ou oversampling (SMOTE) dos matches, ajusto o threshold de decisão em vez de usar 0.5 padrão, e priorizo métricas como F1, precisão e recall em vez de acurácia, que é enganosa em dados desbalanceados."
+   },
+   {
+    "pergunta": "O que são embeddings e como eles ajudam em matching de entidades além de fuzzy string matching tradicional?",
+    "resposta": "Embeddings são representações vetoriais densas de texto que capturam significado semântico, não apenas similaridade de caracteres. Enquanto Jaro-Winkler ou Levenshtein comparam strings literalmente, embeddings (gerados por modelos como sentence-transformers) conseguem identificar que 'International Business Machines' e 'IBM' são relacionados, mesmo com baixa similaridade de caracteres, o que é útil para nomes de empresas, endereços com variações ou campos textuais mais complexos."
+   },
+   {
+    "pergunta": "Como você avaliaria a qualidade de um modelo de ML aplicado a record linkage em produção?",
+    "resposta": "Defino um conjunto de validação com pares rotulados manualmente representativos do domínio real, calculo precisão, recall, F1 e analiso a matriz de confusão para entender os tipos de erro (falsos positivos custam diferente de falsos negativos dependendo do contexto, como em saúde pública). Também monitoro drift de performance ao longo do tempo e faço QA amostral contínuo, já que fiz isso no meu pipeline de ER."
+   },
+   {
+    "pergunta": "Qual sua experiência prática combinando ML com pipelines de entity resolution em produção?",
+    "resposta": "No meu trabalho atual, uso scoring probabilístico via Splink em escala de bilhões de registros, com features de similaridade geradas por RapidFuzz, e já uso scikit-learn para etapas de classificação e QA. Estou expandindo isso para testar classificadores supervisionados e embeddings como complemento ao modelo probabilístico, especialmente em casos onde o Fellegi-Sunter tem dificuldade com variações semânticas complexas."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial do scikit-learn (seção de supervised learning e model evaluation)",
+   "Curso Machine Learning de Andrew Ng (Coursera/DeepLearning.AI)",
+   "Documentação do XGBoost",
+   "Documentação do sentence-transformers (SBERT)",
+   "Documentação oficial do Splink (seção sobre comparação de modelos)",
+   "Livro Hands-On Machine Learning with Scikit-Learn, Keras and TensorFlow (Aurélien Géron)"
+  ]
+ },
+ {
   "data": "2026-12-13",
   "habilidade": "LLMs",
   "pct_vagas": 6,

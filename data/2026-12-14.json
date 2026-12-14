@@ -1,0 +1,206 @@
+{
+  "data": "2026-12-14",
+  "gerado_em": "2026-12-14T07:43-03:00",
+  "llm": true,
+  "serpapi_orcamento": 7,
+  "vagas": [
+    {
+      "tipo": "vaga",
+      "titulo": "Remote Staff Software Engineer - Data Platform & Entity Resolution",
+      "url": "https://www.talent.com/view?id=650234918828119057",
+      "empresa": "6sense",
+      "local": "Anywhere",
+      "fonte": "Google Jobs",
+      "publicada_em": "2026-12-13",
+      "score": 13,
+      "juiz": "anthropic",
+      "motivo": "Vaga de Staff Engineer focada explicitamente em entity resolution, identity graph, data mastering pipelines e identity resolution systems em plataforma de dados.",
+      "resumo": "6sense busca Staff Software Engineer para liderar direção técnica de plataforma de dados com foco em entity resolution, identity graphs e matching de empresas e pessoas. Responsabilidades incluem data mastering, identity resolution systems e infraestrutura que alimentam produtos de inteligência de dados.",
+      "confianca": 0.95,
+      "requisitos": {
+        "obrigatorios": [
+          "Python",
+          "Java",
+          "Scala",
+          "Spark",
+          "Hive",
+          "Trino",
+          "Hadoop",
+          "SQL",
+          "ETL",
+          "Entity Resolution",
+          "Record linkage",
+          "Iceberg",
+          "AWS"
+        ],
+        "desejaveis": [
+          "Redis",
+          "Elasticsearch",
+          "Elasticsearch/OpenSearch",
+          "Milvus",
+          "LLMs",
+          "Machine Learning"
+        ]
+      },
+      "senioridade": "staff/principal",
+      "modalidade": "remoto",
+      "local_contratacao": {
+        "escopo": "pais",
+        "paises": [
+          "United States"
+        ],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "clt_ou_fulltime",
+      "anos_experiencia_min": 10,
+      "ingles": "fluente",
+      "foco_er": 0.8,
+      "encaixe": 0.03,
+      "compat_detalhe": {
+        "habilidades": 58,
+        "senioridade": 40,
+        "local": 12,
+        "ingles": 85,
+        "foco": 97,
+        "senioridade_txt": "pede 10+ anos (você tem 3)",
+        "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+        "faltam": [
+          "Java",
+          "Scala",
+          "AWS"
+        ],
+        "parciais": [
+          "Hive",
+          "Trino",
+          "Hadoop",
+          "SQL",
+          "Iceberg"
+        ],
+        "estimado": false
+      }
+    },
+    {
+      "tipo": "vaga",
+      "titulo": "Senior Entity Resolution Engineer — Remote, Provenance-Driven",
+      "url": "https://talents.vaia.com/companies/defcon-ai/senior-entity-resolution-engineer-remote-provenance-driven-279778597/",
+      "empresa": "DEFCON AI",
+      "local": "United States",
+      "fonte": "Google Jobs",
+      "publicada_em": "2026-12-11",
+      "score": 8,
+      "juiz": "anthropic",
+      "motivo": "Vaga de Senior Engineer com foco direto em entity resolution end-to-end, record matching, blocking, candidate generation e scoring em contexto production.",
+      "resumo": "DEFCON AI contrata Senior Engineer para possuir entity resolution e record matching em plataforma data-intensive, incluindo blocking, candidate generation e scoring com provenance auditável. Requer 5+ anos experiência em production matching, Python/SQL forte e clearance dos EUA.",
+      "confianca": 0.93,
+      "requisitos": {
+        "obrigatorios": [
+          "Python",
+          "SQL",
+          "Entity Resolution",
+          "Record linkage",
+          "Blocking"
+        ],
+        "desejaveis": []
+      },
+      "senioridade": "senior",
+      "modalidade": "remoto",
+      "local_contratacao": {
+        "escopo": "pais",
+        "paises": [
+          "United States"
+        ],
+        "cidades": []
+      },
+      "patrocina_visto": false,
+      "contratacao": "clt_ou_fulltime",
+      "anos_experiencia_min": 5,
+      "ingles": "fluente",
+      "foco_er": 1,
+      "encaixe": 0.08,
+      "compat_detalhe": {
+        "habilidades": 90,
+        "senioridade": 80,
+        "local": 12,
+        "ingles": 85,
+        "foco": 100,
+        "senioridade_txt": "pede 5+ anos (você tem 3)",
+        "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+        "faltam": [],
+        "parciais": [
+          "SQL"
+        ],
+        "estimado": false
+      }
+    }
+  ],
+  "eventos": [],
+  "papers": [],
+  "linkedin": [],
+  "vagas_abertas_total": 122,
+  "vagas_arquivadas_total": 298,
+  "rede": {
+    "pessoas_novas": 1,
+    "empresas_novas": 1
+  },
+  "pilula_mercado": "Machine Learning",
+  "brasil": {
+    "novas": 3,
+    "abertas": 49,
+    "arquivadas": 112,
+    "rede": {}
+  },
+  "aula": {
+    "dia": 74,
+    "semana": 11,
+    "tema": "Canopy, mapping e comparação de técnicas",
+    "tipo": "conceito",
+    "titulo": "Outras técnicas: LSH e MinHash",
+    "modulo": "Semana 11: Canopy, mapping e comparação de técnicas",
+    "versao": 2,
+    "objetivo": "Entender como LSH (Locality Sensitive Hashing) e MinHash geram blocos de candidatos para dados de alta dimensionalidade ou grandes volumes, e saber quando preferi-los a canopy clustering ou mapping based indexing.",
+    "conceito": "LSH é uma família de funções hash h tal que, para dois objetos x e y, a probabilidade de h(x) = h(y) é alta se x e y são similares e baixa se são diferentes. Isso contrasta com hashing tradicional, que tenta evitar colisões: aqui as colisões são desejadas, pois servem como sinal de que dois registros devem cair no mesmo bloco. MinHash é a instância mais usada de LSH para similaridade de Jaccard: cada registro é representado como um conjunto (por exemplo, de q-grams ou tokens), e assina-se esse conjunto com várias funções de permutação aleatória, guardando o menor valor hash obtido (o 'min'). A probabilidade de duas assinaturas MinHash coincidirem numa posição é exatamente igual à similaridade de Jaccard dos conjuntos originais.\n\nChristen (2012, seç. 4.11, p. 93) situa esse tipo de técnica dentro da linha de pesquisa de similarity joins da comunidade de bancos de dados, que busca juntar tabelas por similaridade aproximada de forma escalável, sem comparar todos os pares. LSH e MinHash resolvem exatamente esse problema de indexação: em vez de usar blocking keys fixas (como em standard blocking) ou um espaço métrico com pivots (StringMap, p. 89-90), eles usam hashing probabilístico para agrupar objetos próximos, contornando a maldição da dimensionalidade que degrada estruturas em árvore como a R-Tree quando d > 15-20 (Christen, 2012, p. 89-90).",
+    "como_funciona": "MinHash para Jaccard:\n1. Represente cada registro como um conjunto S de shingles (q-grams ou tokens).\n2. Escolha k funções hash independentes h1...hk (ou k permutações aleatórias).\n3. Para cada hi, calcule min{hi(s) : s em S}; isso forma a assinatura MinHash de tamanho k.\n4. Para estimar Jaccard(A,B), conte a fração de posições onde a assinatura de A é igual à de B: isso converge para |A∩B|/|A∪B|.\n\nLSH com banding (amplificação):\n1. Divida a assinatura de k valores em b bandas de r valores cada (k = b x r).\n2. Dois registros vão para o mesmo bloco se coincidirem em TODOS os r valores de pelo menos UMA banda.\n3. Isso cria uma probabilidade de candidatura P = 1 - (1 - s^r)^b, onde s é a similaridade de Jaccard real; ajustando b e r, a curva fica em forma de S, amplificando pares acima de um limiar e suprimindo os abaixo.",
+    "exemplo": "Registros A = {'jo','oa','ao'} e B = {'jo','oa','an'} (bigramas de 'joao' e 'joan'). Jaccard real = |interseção|/|união| = 2/4 = 0.5.\nSuponha k=4 funções hash e as assinaturas calculadas sejam:\nA: [3, 7, 2, 9]\nB: [3, 7, 5, 1]\nComparando posição a posição: posições 1 e 2 coincidem (2 de 4), estimativa de Jaccard = 2/4 = 0.5, igual ao valor real neste caso.\nCom banding b=2, r=2: banda 1 = posições (1,2) = [3,7] para ambos, coincide totalmente, logo o par é candidato nessa banda. Banda 2 = (2,9) vs (5,1), não coincide. Como basta uma banda bater, A e B tornam-se candidatos.",
+    "na_pratica": "Em Spark, é comum usar MinHashLSH do pyspark.ml.feature para gerar blocos antes de aplicar Splink ou recordlinkage em escala de centenas de milhões de registros, pois reduz drasticamente os pares comparados sem precisar de uma blocking key manual.\nfrom pyspark.ml.feature import MinHashLSH, HashingTF\ntf = HashingTF(inputCol='shingles', outputCol='features', numFeatures=1000)\ndf2 = tf.transform(df)\nmh = MinHashLSH(inputCol='features', outputCol='hashes', numHashTables=5)\nmodel = mh.fit(df2)\ncandidatos = model.approxSimilarityJoin(df2, df2, 0.6, distCol='jaccardDist')",
+    "armadilha": "Escolher b e r sem entender a curva de amplificação faz o analista achar que 'mais funções hash = melhor recall', quando na verdade um r alto demais faz a probabilidade de candidatura cair rápido para pares moderadamente similares, perdendo matches verdadeiros; sempre calcule a curva P(s) antes de fixar os parâmetros.",
+    "desafio": "Você tem duas assinaturas MinHash de k=6 valores: X = [4,2,9,1,7,3] e Y = [4,8,9,1,5,3]. Calcule a similaridade de Jaccard estimada. Depois, com banding b=3 e r=2, defina as três bandas (posições 1-2, 3-4, 5-6) e diga se X e Y seriam marcados como candidatos.",
+    "gabarito": "Comparando posição a posição: pos1 (4=4) igual, pos2 (2 vs 8) diferente, pos3 (9=9) igual, pos4 (1=1) igual, pos5 (7 vs 5) diferente, pos6 (3=3) igual. Total de 4 coincidências em 6, estimativa de Jaccard = 4/6 ≈ 0.667.\nBandas: banda1 = (4,2) vs (4,8): não bate (pos2 diferente). banda2 = (9,1) vs (9,1): bate totalmente. banda3 = (7,3) vs (5,3): não bate (pos5 diferente). Como a banda2 bateu integralmente, X e Y são marcados como candidatos (basta uma banda coincidir).",
+    "fontes": [
+      "Christen (2012), seç. 4.9, p. 89-90 (mapping based indexing e curse of dimensionality)",
+      "Christen (2012), seç. 4.10, p. 90-91 (comparação experimental de técnicas de indexação)",
+      "Christen (2012), seç. 4.11, p. 93 (similarity joins na comunidade de bancos de dados)",
+      "McCallum, Nigam & Ungar (2000), ACM KDD (canopy clustering como ponto de comparação conceitual)"
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        89,
+        97
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 3551,
+      "pos_palavras_chave": 3,
+      "aprovados": 2
+    },
+    "eventos": {
+      "brutos": 1,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 181,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "linkedin": {
+      "brutos": 10,
+      "pos_palavras_chave": 4,
+      "aprovados": 0
+    }
+  },
+  "saude": "problema"
+}

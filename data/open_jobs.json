@@ -49,7 +49,7 @@
       "estimado": false
     },
     "desde": "2026-11-30",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -95,14 +95,14 @@
     "anos_experiencia_min": 5,
     "ingles": "intermediario",
     "foco_er": 0.5,
-    "encaixe": 0.4,
+    "encaixe": 0.54,
     "compat_detalhe": {
       "habilidades": 58,
-      "senioridade": 60,
+      "senioridade": 80,
       "local": 100,
       "ingles": 100,
       "foco": 92,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
       "local_txt": "remoto e aceita Brasil/LATAM",
       "faltam": [
         "PostgreSQL"
@@ -113,12 +113,74 @@
       "estimado": false
     },
     "desde": "2026-11-22",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-19",
     "local": "San José, San José, Costa Rica",
     "empresa": "FullStack"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Identity Resolution Engineer — Remote, Low-Latency APIs",
+    "url": "https://www.jobleads.com/us/job/senior-identity-resolution-engineer-remote-low-latency-apis--austin--e560b3eafe8aeca193bc7177cf8c9c984",
+    "empresa": "Acxiom",
+    "local": "Anywhere",
+    "fonte": "Google Jobs",
+    "publicada_em": "2026-11-11",
+    "score": 10,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Senior Engineer em Acxiom explicitamente para identity resolution e entity resolution em larga escala, com tecnologias (Spark, SQL, Python, Scala, Databricks, AWS) e requisitos alinhados ao perfil do leitor.",
+    "resumo": "Acxiom contrata Senior Software Engineer remoto para identity resolution e entity resolution em larga escala com Spark, SQL, Python, Scala, Databricks e AWS, focando APIs low-latency e workflows batch/real-time.",
+    "confianca": 0.93,
+    "requisitos": {
+      "obrigatorios": [
+        "Java",
+        "Python",
+        "Scala",
+        "SQL",
+        "Spark",
+        "Databricks",
+        "AWS",
+        "Entity Resolution"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "global",
+      "paises": [],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 1,
+    "encaixe": 0.43,
+    "compat_detalhe": {
+      "habilidades": 44,
+      "senioridade": 80,
+      "local": 100,
+      "ingles": 85,
+      "foco": 100,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "aceita candidatos do mundo todo",
+      "faltam": [
+        "Java",
+        "Scala",
+        "Databricks",
+        "AWS"
+      ],
+      "parciais": [
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-23",
+    "verificada_em": "2026-12-14",
+    "nova": false
   },
   {
     "tipo": "vaga",
@@ -176,69 +238,133 @@
       "estimado": false
     },
     "desde": "2026-12-10",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
     "tipo": "vaga",
-    "titulo": "Senior Identity Resolution Engineer — Remote, Low-Latency APIs",
-    "url": "https://www.jobleads.com/us/job/senior-identity-resolution-engineer-remote-low-latency-apis--austin--e560b3eafe8aeca193bc7177cf8c9c984",
-    "empresa": "Acxiom",
-    "local": "Anywhere",
-    "fonte": "Google Jobs",
-    "publicada_em": "2026-11-11",
-    "score": 10,
+    "titulo": "Senior Data Engineer - Python ETL & Entity Resolution - Remote ...",
+    "url": "https://ec.linkedin.com/jobs/view/senior-data-engineer-python-etl-entity-resolution-remote-latin-america-at-fullstack-4492225569",
+    "data": "Nov 18, 2026",
+    "fonte": "LinkedIn Jobs",
+    "score": 3,
     "juiz": "anthropic",
-    "motivo": "Vaga de Senior Engineer em Acxiom explicitamente para identity resolution e entity resolution em larga escala, com tecnologias (Spark, SQL, Python, Scala, Databricks, AWS) e requisitos alinhados ao perfil do leitor.",
-    "resumo": "Acxiom contrata Senior Software Engineer remoto para identity resolution e entity resolution em larga escala com Spark, SQL, Python, Scala, Databricks e AWS, focando APIs low-latency e workflows batch/real-time.",
-    "confianca": 0.93,
+    "motivo": "Vaga concreta de Senior Data Engineer com entity resolution como responsabilidade central, remota para América Latina.",
+    "resumo": "Vaga aberta para Senior Data Engineer em Python ETL & Entity Resolution em regime remoto na região da América Latina.",
+    "confianca": 0.9,
     "requisitos": {
       "obrigatorios": [
-        "Java",
         "Python",
-        "Scala",
         "SQL",
-        "Spark",
-        "Databricks",
-        "AWS",
-        "Entity Resolution"
+        "PostgreSQL",
+        "record linkage",
+        "fuzzy matching",
+        "entity resolution"
       ],
-      "desejaveis": []
+      "desejaveis": [
+        "Databricks",
+        "Snowflake",
+        "Go",
+        "TypeScript",
+        "LLMs",
+        "embeddings",
+        "RAG"
+      ]
     },
     "senioridade": "senior",
     "modalidade": "remoto",
     "local_contratacao": {
-      "escopo": "global",
+      "escopo": "nao_informado",
       "paises": [],
       "cidades": []
     },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
+    "patrocina_visto": false,
+    "contratacao": "contractor_global",
     "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 1,
-    "encaixe": 0.32,
+    "ingles": "intermediario",
+    "foco_er": 0.6,
+    "encaixe": 0.33,
     "compat_detalhe": {
-      "habilidades": 44,
-      "senioridade": 60,
-      "local": 100,
-      "ingles": 85,
-      "foco": 100,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "aceita candidatos do mundo todo",
+      "habilidades": 60,
+      "senioridade": 80,
+      "local": 60,
+      "ingles": 100,
+      "foco": 94,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "local de contratação não informado",
       "faltam": [
-        "Java",
-        "Scala",
-        "Databricks",
-        "AWS"
+        "PostgreSQL"
       ],
       "parciais": [
         "SQL"
       ],
       "estimado": false
     },
-    "desde": "2026-11-23",
-    "verificada_em": "2026-12-13",
+    "desde": "2026-11-21",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true,
+    "publicada_em": "2026-11-19",
+    "local": "Manta, Província Manabí, Equador",
+    "empresa": "FullStack"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Analytics Engineer 5 - Ads Identity & Signals",
+    "url": "https://himalayas.app/companies/netflix/jobs/analytics-engineer-5-ads-identity-signals",
+    "empresa": "Netflix",
+    "local": "Remoto · United States",
+    "fonte": "Himalayas",
+    "publicada_em": "2026-10-21",
+    "score": 7,
+    "juiz": "groq",
+    "motivo": "A descrição destaca construção e manutenção de grafo de identidade e pipelines de entity‑matching, foco central da vaga.",
+    "resumo": "O time de Identity & Signals da Netflix desenvolve o grafo de identidade e sistemas de correspondência de entidades para reconhecer pessoas e domicílios em diferentes dispositivos e fontes de dados.",
+    "confianca": 0.98,
+    "requisitos": {
+      "obrigatorios": [
+        "Python",
+        "SQL",
+        "deterministic matching",
+        "probabilistic matching",
+        "fuzzy matching",
+        "blocking",
+        "match quality evaluation",
+        "entity resolution",
+        "graph data structures"
+      ],
+      "desejaveis": [
+        "Neo4j",
+        "Neptune",
+        "GraphFrames",
+        "Metaflow"
+      ]
+    },
+    "senioridade": null,
+    "modalidade": null,
+    "local_contratacao": null,
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0.9,
+    "encaixe": 0.33,
+    "compat_detalhe": {
+      "habilidades": 74,
+      "senioridade": 80,
+      "local": 60,
+      "ingles": 85,
+      "foco": 98,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "local de contratação não informado",
+      "faltam": [],
+      "parciais": [
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-10-22",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -302,7 +428,7 @@
       "estimado": false
     },
     "desde": "2026-12-10",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-04",
@@ -365,7 +491,7 @@
       "local": 60,
       "ingles": 85,
       "foco": 96,
-      "senioridade_txt": "pede 2+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 2+ anos (você tem 3)",
       "local_txt": "local de contratação não informado",
       "faltam": [
         "Azure Data Factory",
@@ -382,7 +508,7 @@
       "estimado": false
     },
     "desde": "2026-10-26",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -442,7 +568,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -484,7 +610,7 @@
       "estimado": false
     },
     "desde": "2026-10-30",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -526,7 +652,78 @@
       "estimado": false
     },
     "desde": "2026-10-29",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Data Engineer – Legal Entity Platform (AWS / Snowflake) (102)",
+    "url": "https://himalayas.app/companies/opsbrasil-servicos-cloud-ltda/jobs/data-engineer-legal-entity-platform-aws-snowflake-102",
+    "empresa": "OpsBrasil Serviços Cloud LTDA",
+    "local": "Remoto · Brazil",
+    "fonte": "Himalayas",
+    "publicada_em": "2026-11-22",
+    "score": 8,
+    "juiz": "anthropic",
+    "motivo": "Vaga de engenheiro de dados focada em legal entity resolution com Entity ID único, fuzzy matching de nomes, ownership graph e matching determinístico, diretamente alinhada com record linkage e resolução de entidades.",
+    "resumo": "OpsBrasil busca Data Engineer para construir plataforma de entidades jurídicas com unified entity model, Entity ID único, fuzzy name resolution, ownership graph determinístico em 14+ níveis e controle de qualidade de dados em AWS e Snowflake.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "SQL",
+        "Python",
+        "AWS",
+        "Entity Resolution",
+        "Master Data Management",
+        "Terraform",
+        "CloudFormation",
+        "Git"
+      ],
+      "desejaveis": [
+        "Snowflake",
+        "Snowpipe",
+        "Neptune",
+        "Neo4j",
+        "Amazon Bedrock"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "contractor_global",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0.5,
+    "encaixe": 0.28,
+    "compat_detalhe": {
+      "habilidades": 28,
+      "senioridade": 80,
+      "local": 85,
+      "ingles": 85,
+      "foco": 92,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "freelance/contractor (United States)",
+      "faltam": [
+        "AWS",
+        "Master Data Management",
+        "Terraform",
+        "CloudFormation"
+      ],
+      "parciais": [
+        "SQL",
+        "Git"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-23",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -593,7 +790,7 @@
       "estimado": false
     },
     "desde": "2026-12-08",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -653,12 +850,81 @@
       "estimado": false
     },
     "desde": "2026-11-21",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-20",
     "local": "Índia",
     "empresa": "Taiyo.AI"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Solution Engineer, Master Data Management (MDM) - Reltio",
+    "url": "https://www.linkedin.com/jobs/view/4467228827",
+    "empresa": "Global Payments Inc.",
+    "local": "Alpharetta, Geórgia, Estados Unidos",
+    "fonte": "LinkedIn Jobs (remoto)",
+    "publicada_em": "2026-10-28",
+    "score": 17,
+    "juiz": "gemini",
+    "motivo": "A vaga foca no desenvolvimento de solucoes de MDM com Reltio, criacao de golden records e recursos de identity resolution.",
+    "resumo": "O profissional atuara como engenheiro de solucoes MDM com foco na plataforma Reltio na Global Payments. As responsabilidades incluem construir a base de dados mestres, unificando registros de clientes e comerciantes por meio de identity resolution e qualidade de dados.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "SQL",
+        "Snowflake",
+        "entity resolution",
+        "matching",
+        "merging",
+        "survivorship",
+        "data quality",
+        "stewardship workflows",
+        "reference data management",
+        "crosswalks",
+        "hierarchy management",
+        "data modeling",
+        "ETL/ELT",
+        "event-driven integration"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": null,
+    "modalidade": null,
+    "local_contratacao": null,
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0.8,
+    "encaixe": 0.26,
+    "compat_detalhe": {
+      "habilidades": 46,
+      "senioridade": 80,
+      "local": 60,
+      "ingles": 85,
+      "foco": 97,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "local de contratação não informado",
+      "faltam": [
+        "Snowflake",
+        "merging",
+        "hierarchy management",
+        "data modeling",
+        "event-driven integration"
+      ],
+      "parciais": [
+        "SQL",
+        "survivorship",
+        "stewardship workflows",
+        "reference data management",
+        "crosswalks"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-10-29",
+    "verificada_em": "2026-12-14",
+    "nova": false
   },
   {
     "tipo": "vaga",
@@ -711,133 +977,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Data Engineer - Python ETL & Entity Resolution - Remote ...",
-    "url": "https://ec.linkedin.com/jobs/view/senior-data-engineer-python-etl-entity-resolution-remote-latin-america-at-fullstack-4492225569",
-    "data": "Nov 18, 2026",
-    "fonte": "LinkedIn Jobs",
-    "score": 3,
-    "juiz": "anthropic",
-    "motivo": "Vaga concreta de Senior Data Engineer com entity resolution como responsabilidade central, remota para América Latina.",
-    "resumo": "Vaga aberta para Senior Data Engineer em Python ETL & Entity Resolution em regime remoto na região da América Latina.",
-    "confianca": 0.9,
-    "requisitos": {
-      "obrigatorios": [
-        "Python",
-        "SQL",
-        "PostgreSQL",
-        "record linkage",
-        "fuzzy matching",
-        "entity resolution"
-      ],
-      "desejaveis": [
-        "Databricks",
-        "Snowflake",
-        "Go",
-        "TypeScript",
-        "LLMs",
-        "embeddings",
-        "RAG"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "nao_informado",
-      "paises": [],
-      "cidades": []
-    },
-    "patrocina_visto": false,
-    "contratacao": "contractor_global",
-    "anos_experiencia_min": 5,
-    "ingles": "intermediario",
-    "foco_er": 0.6,
-    "encaixe": 0.25,
-    "compat_detalhe": {
-      "habilidades": 60,
-      "senioridade": 60,
-      "local": 60,
-      "ingles": 100,
-      "foco": 94,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "local de contratação não informado",
-      "faltam": [
-        "PostgreSQL"
-      ],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-21",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-19",
-    "local": "Manta, Província Manabí, Equador",
-    "empresa": "FullStack"
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Analytics Engineer 5 - Ads Identity & Signals",
-    "url": "https://himalayas.app/companies/netflix/jobs/analytics-engineer-5-ads-identity-signals",
-    "empresa": "Netflix",
-    "local": "Remoto · United States",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-10-21",
-    "score": 7,
-    "juiz": "groq",
-    "motivo": "A descrição destaca construção e manutenção de grafo de identidade e pipelines de entity‑matching, foco central da vaga.",
-    "resumo": "O time de Identity & Signals da Netflix desenvolve o grafo de identidade e sistemas de correspondência de entidades para reconhecer pessoas e domicílios em diferentes dispositivos e fontes de dados.",
-    "confianca": 0.98,
-    "requisitos": {
-      "obrigatorios": [
-        "Python",
-        "SQL",
-        "deterministic matching",
-        "probabilistic matching",
-        "fuzzy matching",
-        "blocking",
-        "match quality evaluation",
-        "entity resolution",
-        "graph data structures"
-      ],
-      "desejaveis": [
-        "Neo4j",
-        "Neptune",
-        "GraphFrames",
-        "Metaflow"
-      ]
-    },
-    "senioridade": null,
-    "modalidade": null,
-    "local_contratacao": null,
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.9,
-    "encaixe": 0.25,
-    "compat_detalhe": {
-      "habilidades": 74,
-      "senioridade": 60,
-      "local": 60,
-      "ingles": 85,
-      "foco": 98,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "local de contratação não informado",
-      "faltam": [],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-10-22",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -896,7 +1036,7 @@
       "estimado": false
     },
     "desde": "2026-10-16",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -958,69 +1098,66 @@
       "estimado": false
     },
     "desde": "2026-12-08",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
     "tipo": "vaga",
-    "titulo": "Data Engineer – Legal Entity Platform (AWS / Snowflake) (102)",
-    "url": "https://himalayas.app/companies/opsbrasil-servicos-cloud-ltda/jobs/data-engineer-legal-entity-platform-aws-snowflake-102",
-    "empresa": "OpsBrasil Serviços Cloud LTDA",
-    "local": "Remoto · Brazil",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-11-22",
-    "score": 8,
+    "titulo": "Senior Identity Resolution Engineer | Real-Time, Remote",
+    "url": "https://www.jobleads.com/us/job/senior-identity-resolution-engineer-real-time-remote--united-states--ed0d69b65fa2938c18af53c5820771554",
+    "empresa": "Acxiom",
+    "local": "Anywhere",
+    "fonte": "Google Jobs",
+    "publicada_em": "2026-12-01",
+    "score": 11,
     "juiz": "anthropic",
-    "motivo": "Vaga de engenheiro de dados focada em legal entity resolution com Entity ID único, fuzzy matching de nomes, ownership graph e matching determinístico, diretamente alinhada com record linkage e resolução de entidades.",
-    "resumo": "OpsBrasil busca Data Engineer para construir plataforma de entidades jurídicas com unified entity model, Entity ID único, fuzzy name resolution, ownership graph determinístico em 14+ níveis e controle de qualidade de dados em AWS e Snowflake.",
-    "confianca": 0.95,
+    "motivo": "Vaga de Senior Engineer focada explicitamente em identity resolution, entity resolution, data matching e match/linking, com stack técnico alinhado (Java, Python, Scala, Spark, SQL, AWS, Databricks), remota.",
+    "resumo": "Acxiom contrata Senior Software Engineer remoto para design e suporte de sistemas high-scale de identity resolution e data matching em real-time e batch, exigindo Java, Python, Scala, Spark, SQL, AWS e Databricks.",
+    "confianca": 0.9,
     "requisitos": {
       "obrigatorios": [
-        "SQL",
+        "Java",
         "Python",
+        "Scala",
+        "Spark",
+        "SQL",
         "AWS",
-        "Entity Resolution",
-        "Master Data Management",
-        "Terraform",
-        "CloudFormation",
-        "Git"
+        "Databricks",
+        "entity resolution",
+        "REST APIs",
+        "Git",
+        "CI/CD"
       ],
-      "desejaveis": [
-        "Snowflake",
-        "Snowpipe",
-        "Neptune",
-        "Neo4j",
-        "Amazon Bedrock"
-      ]
+      "desejaveis": []
     },
     "senioridade": "senior",
     "modalidade": "remoto",
     "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
+      "escopo": "nao_informado",
+      "paises": [],
       "cidades": []
     },
     "patrocina_visto": null,
-    "contratacao": "contractor_global",
+    "contratacao": "nao_informado",
     "anos_experiencia_min": 5,
     "ingles": "fluente",
-    "foco_er": 0.5,
-    "encaixe": 0.21,
+    "foco_er": 0.7,
+    "encaixe": 0.23,
     "compat_detalhe": {
-      "habilidades": 28,
-      "senioridade": 60,
-      "local": 85,
+      "habilidades": 36,
+      "senioridade": 80,
+      "local": 60,
       "ingles": 85,
-      "foco": 92,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "freelance/contractor (United States)",
+      "foco": 96,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "local de contratação não informado",
       "faltam": [
+        "Java",
+        "Scala",
         "AWS",
-        "Master Data Management",
-        "Terraform",
-        "CloudFormation"
+        "Databricks",
+        "REST APIs",
+        "CI/CD"
       ],
       "parciais": [
         "SQL",
@@ -1028,77 +1165,132 @@
       ],
       "estimado": false
     },
-    "desde": "2026-11-23",
-    "verificada_em": "2026-12-13",
+    "desde": "2026-12-08",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
     "tipo": "vaga",
-    "titulo": "Senior Solution Engineer, Master Data Management (MDM) - Reltio",
-    "url": "https://www.linkedin.com/jobs/view/4467228827",
-    "empresa": "Global Payments Inc.",
-    "local": "Alpharetta, Geórgia, Estados Unidos",
-    "fonte": "LinkedIn Jobs (remoto)",
-    "publicada_em": "2026-10-28",
-    "score": 17,
-    "juiz": "gemini",
-    "motivo": "A vaga foca no desenvolvimento de solucoes de MDM com Reltio, criacao de golden records e recursos de identity resolution.",
-    "resumo": "O profissional atuara como engenheiro de solucoes MDM com foco na plataforma Reltio na Global Payments. As responsabilidades incluem construir a base de dados mestres, unificando registros de clientes e comerciantes por meio de identity resolution e qualidade de dados.",
+    "titulo": "Data Engineer",
+    "url": "https://himalayas.app/companies/ryz-labs/jobs/data-engineer-7360031780",
+    "empresa": "Ryz Labs",
+    "local": "Remoto · Argentina",
+    "fonte": "Himalayas",
+    "publicada_em": "2026-10-30",
+    "score": 13,
+    "juiz": "groq",
+    "motivo": "A descrição menciona explicitamente desafios de identidade e entity‑matching.",
+    "resumo": "A vaga de Senior Data Engineer na Ryz Labs inclui responsabilidade por resolver desafios de identidade e correspondência de entidades, além de construir pipelines de dados.",
     "confianca": 0.95,
     "requisitos": {
       "obrigatorios": [
+        "Python",
         "SQL",
-        "Snowflake",
-        "entity resolution",
-        "matching",
-        "merging",
-        "survivorship",
-        "data quality",
-        "stewardship workflows",
-        "reference data management",
-        "crosswalks",
-        "hierarchy management",
-        "data modeling",
-        "ETL/ELT",
-        "event-driven integration"
+        "AWS Glue",
+        "AWS Athena",
+        "AWS S3",
+        "DynamoDB",
+        "Terraform",
+        "AWS CDK"
       ],
-      "desejaveis": []
+      "desejaveis": [
+        "Elixir",
+        "Phoenix",
+        "BEAM",
+        "Snowflake",
+        "sports data providers",
+        "data observability dashboards"
+      ]
     },
     "senioridade": null,
     "modalidade": null,
     "local_contratacao": null,
     "patrocina_visto": null,
-    "contratacao": "nao_informado",
+    "contratacao": "clt_ou_fulltime",
     "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.8,
-    "encaixe": 0.19,
+    "ingles": "nao_informado",
+    "foco_er": 0.3,
+    "encaixe": 0.2,
     "compat_detalhe": {
-      "habilidades": 46,
-      "senioridade": 60,
+      "habilidades": 16,
+      "senioridade": 80,
       "local": 60,
-      "ingles": 85,
-      "foco": 97,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
+      "ingles": 100,
+      "foco": 90,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
       "local_txt": "local de contratação não informado",
       "faltam": [
-        "Snowflake",
-        "merging",
-        "hierarchy management",
-        "data modeling",
-        "event-driven integration"
+        "AWS Glue",
+        "AWS Athena",
+        "AWS S3",
+        "DynamoDB",
+        "Terraform",
+        "AWS CDK"
       ],
       "parciais": [
-        "SQL",
-        "survivorship",
-        "stewardship workflows",
-        "reference data management",
-        "crosswalks"
+        "SQL"
       ],
       "estimado": false
     },
-    "desde": "2026-10-29",
-    "verificada_em": "2026-12-13",
+    "desde": "2026-10-31",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Technical Lead Master Data Management",
+    "url": "https://www.jobilize.com/job/us-remote-senior-technical-lead-master-data-management-blood-cancer",
+    "empresa": "Blood Cancer United",
+    "local": "Remote, OR",
+    "fonte": "Google Jobs",
+    "publicada_em": "2026-11-10",
+    "score": 15,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Senior Technical Lead MDM com responsabilidade explícita por matching rules, resolução de duplicatas e operação de programa de master data com foco em dados críticos.",
+    "resumo": "Vaga de Senior Technical Lead Master Data Management na Blood Cancer United para operação e configuração funcional do programa de dados mestres, incluindo construção de matching rules, resolução de duplicatas e garantia de single trusted version de registros críticos.",
+    "confianca": 0.92,
+    "requisitos": {
+      "obrigatorios": [
+        "SQL",
+        "Entity Resolution",
+        "Master Data Management"
+      ],
+      "desejaveis": [
+        "Python",
+        "Power Query"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "nao_informado",
+      "paises": [],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 7,
+    "ingles": "fluente",
+    "foco_er": 0.9,
+    "encaixe": 0.2,
+    "compat_detalhe": {
+      "habilidades": 50,
+      "senioridade": 60,
+      "local": 60,
+      "ingles": 85,
+      "foco": 98,
+      "senioridade_txt": "pede 7+ anos (você tem 3)",
+      "local_txt": "local de contratação não informado",
+      "faltam": [
+        "Master Data Management"
+      ],
+      "parciais": [
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-04",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1151,7 +1343,7 @@
       "local": 85,
       "ingles": 85,
       "foco": 92,
-      "senioridade_txt": "pede 8+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 8+ anos (você tem 3)",
       "local_txt": "freelance/contractor (Canada)",
       "faltam": [
         "SAP IDocs"
@@ -1162,75 +1354,7 @@
       "estimado": false
     },
     "desde": "2026-11-06",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Identity Resolution Engineer | Real-Time, Remote",
-    "url": "https://www.jobleads.com/us/job/senior-identity-resolution-engineer-real-time-remote--united-states--ed0d69b65fa2938c18af53c5820771554",
-    "empresa": "Acxiom",
-    "local": "Anywhere",
-    "fonte": "Google Jobs",
-    "publicada_em": "2026-12-01",
-    "score": 11,
-    "juiz": "anthropic",
-    "motivo": "Vaga de Senior Engineer focada explicitamente em identity resolution, entity resolution, data matching e match/linking, com stack técnico alinhado (Java, Python, Scala, Spark, SQL, AWS, Databricks), remota.",
-    "resumo": "Acxiom contrata Senior Software Engineer remoto para design e suporte de sistemas high-scale de identity resolution e data matching em real-time e batch, exigindo Java, Python, Scala, Spark, SQL, AWS e Databricks.",
-    "confianca": 0.9,
-    "requisitos": {
-      "obrigatorios": [
-        "Java",
-        "Python",
-        "Scala",
-        "Spark",
-        "SQL",
-        "AWS",
-        "Databricks",
-        "entity resolution",
-        "REST APIs",
-        "Git",
-        "CI/CD"
-      ],
-      "desejaveis": []
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "nao_informado",
-      "paises": [],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.7,
-    "encaixe": 0.17,
-    "compat_detalhe": {
-      "habilidades": 36,
-      "senioridade": 60,
-      "local": 60,
-      "ingles": 85,
-      "foco": 96,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "local de contratação não informado",
-      "faltam": [
-        "Java",
-        "Scala",
-        "AWS",
-        "Databricks",
-        "REST APIs",
-        "CI/CD"
-      ],
-      "parciais": [
-        "SQL",
-        "Git"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-12-08",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1284,7 +1408,7 @@
       "local": 60,
       "ingles": 85,
       "foco": 97,
-      "senioridade_txt": "pede 6+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 6+ anos (você tem 3)",
       "local_txt": "local de contratação não informado",
       "faltam": [
         "Reltio Integration Hub",
@@ -1300,74 +1424,7 @@
       "estimado": false
     },
     "desde": "2026-11-18",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Data Engineer",
-    "url": "https://himalayas.app/companies/ryz-labs/jobs/data-engineer-7360031780",
-    "empresa": "Ryz Labs",
-    "local": "Remoto · Argentina",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-10-30",
-    "score": 13,
-    "juiz": "groq",
-    "motivo": "A descrição menciona explicitamente desafios de identidade e entity‑matching.",
-    "resumo": "A vaga de Senior Data Engineer na Ryz Labs inclui responsabilidade por resolver desafios de identidade e correspondência de entidades, além de construir pipelines de dados.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "Python",
-        "SQL",
-        "AWS Glue",
-        "AWS Athena",
-        "AWS S3",
-        "DynamoDB",
-        "Terraform",
-        "AWS CDK"
-      ],
-      "desejaveis": [
-        "Elixir",
-        "Phoenix",
-        "BEAM",
-        "Snowflake",
-        "sports data providers",
-        "data observability dashboards"
-      ]
-    },
-    "senioridade": null,
-    "modalidade": null,
-    "local_contratacao": null,
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "nao_informado",
-    "foco_er": 0.3,
-    "encaixe": 0.15,
-    "compat_detalhe": {
-      "habilidades": 16,
-      "senioridade": 60,
-      "local": 60,
-      "ingles": 100,
-      "foco": 90,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "local de contratação não informado",
-      "faltam": [
-        "AWS Glue",
-        "AWS Athena",
-        "AWS S3",
-        "DynamoDB",
-        "Terraform",
-        "AWS CDK"
-      ],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-10-31",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1421,7 +1478,7 @@
       "local": 100,
       "ingles": 85,
       "foco": 94,
-      "senioridade_txt": "pede 8+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 8+ anos (você tem 3)",
       "local_txt": "aceita candidatos do mundo todo",
       "faltam": [
         "RDF",
@@ -1436,7 +1493,7 @@
       "estimado": false
     },
     "desde": "2026-11-18",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-18",
@@ -1513,69 +1570,12 @@
       "estimado": false
     },
     "desde": "2026-11-15",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-16",
     "local": "São Paulo, SP",
     "empresa": "Bain & Company"
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Technical Lead Master Data Management",
-    "url": "https://www.jobilize.com/job/us-remote-senior-technical-lead-master-data-management-blood-cancer",
-    "empresa": "Blood Cancer United",
-    "local": "Remote, OR",
-    "fonte": "Google Jobs",
-    "publicada_em": "2026-11-10",
-    "score": 15,
-    "juiz": "anthropic",
-    "motivo": "Vaga de Senior Technical Lead MDM com responsabilidade explícita por matching rules, resolução de duplicatas e operação de programa de master data com foco em dados críticos.",
-    "resumo": "Vaga de Senior Technical Lead Master Data Management na Blood Cancer United para operação e configuração funcional do programa de dados mestres, incluindo construção de matching rules, resolução de duplicatas e garantia de single trusted version de registros críticos.",
-    "confianca": 0.92,
-    "requisitos": {
-      "obrigatorios": [
-        "SQL",
-        "Entity Resolution",
-        "Master Data Management"
-      ],
-      "desejaveis": [
-        "Python",
-        "Power Query"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "nao_informado",
-      "paises": [],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 7,
-    "ingles": "fluente",
-    "foco_er": 0.9,
-    "encaixe": 0.14,
-    "compat_detalhe": {
-      "habilidades": 50,
-      "senioridade": 40,
-      "local": 60,
-      "ingles": 85,
-      "foco": 98,
-      "senioridade_txt": "pede 7+ anos (você tem 2.9)",
-      "local_txt": "local de contratação não informado",
-      "faltam": [
-        "Master Data Management"
-      ],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-04",
-    "verificada_em": "2026-12-13",
-    "nova": false
   },
   {
     "tipo": "vaga",
@@ -1609,14 +1609,14 @@
       "local": 60,
       "ingles": 85,
       "foco": 88,
-      "senioridade_txt": "pede 8+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 8+ anos (você tem 3)",
       "local_txt": "local de contratação não informado",
       "faltam": [],
       "parciais": [],
       "estimado": false
     },
     "desde": "2026-10-31",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1669,7 +1669,7 @@
       "local": 60,
       "ingles": 85,
       "foco": 97,
-      "senioridade_txt": "pede 8+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 8+ anos (você tem 3)",
       "local_txt": "local de contratação não informado",
       "faltam": [
         "Salesforce",
@@ -1686,8 +1686,64 @@
       "estimado": false
     },
     "desde": "2026-10-24",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Entity Resolution Engineer — Remote, Provenance-Driven",
+    "url": "https://talents.vaia.com/companies/defcon-ai/senior-entity-resolution-engineer-remote-provenance-driven-279778597/",
+    "empresa": "DEFCON AI",
+    "local": "United States",
+    "fonte": "Google Jobs",
+    "publicada_em": "2026-12-11",
+    "score": 8,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Senior Engineer com foco direto em entity resolution end-to-end, record matching, blocking, candidate generation e scoring em contexto production.",
+    "resumo": "DEFCON AI contrata Senior Engineer para possuir entity resolution e record matching em plataforma data-intensive, incluindo blocking, candidate generation e scoring com provenance auditável. Requer 5+ anos experiência em production matching, Python/SQL forte e clearance dos EUA.",
+    "confianca": 0.93,
+    "requisitos": {
+      "obrigatorios": [
+        "Python",
+        "SQL",
+        "Entity Resolution",
+        "Record linkage",
+        "Blocking"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": false,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 1,
+    "encaixe": 0.08,
+    "compat_detalhe": {
+      "habilidades": 90,
+      "senioridade": 80,
+      "local": 12,
+      "ingles": 85,
+      "foco": 100,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "faltam": [],
+      "parciais": [
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-14",
+    "verificada_em": "2026-12-14",
+    "nova": true
   },
   {
     "tipo": "vaga",
@@ -1749,7 +1805,7 @@
       "estimado": false
     },
     "desde": "2026-10-30",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -1808,7 +1864,7 @@
       "estimado": false
     },
     "desde": "2026-11-30",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1864,8 +1920,120 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Product Manager - Entity Resolution (OpenData)",
+    "url": "https://himalayas.app/companies/lifelancer/jobs/senior-product-manager-entity-resolution-opendata-7551233334",
+    "empresa": "Lifelancer",
+    "local": "Remoto · Germany",
+    "fonte": "Himalayas",
+    "publicada_em": "2026-12-04",
+    "score": 6,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Senior Product Manager focada especificamente em Entity Resolution tool, com responsabilidade clara sobre roadmap global do produto de matching de dados.",
+    "resumo": "Senior Product Manager para liderar roadmap global de ferramenta de Entity Resolution on-premises da Veeva OpenData. Remoto, Berlin, full-time.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "Machine Learning",
+        "LLMs"
+      ],
+      "desejaveis": [
+        "On-premises enterprise software"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "Germany"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 1,
+    "encaixe": 0.07,
+    "compat_detalhe": {
+      "habilidades": 69,
+      "senioridade": 80,
+      "local": 12,
+      "ingles": 85,
+      "foco": 100,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "remoto só para Germany: exige autorização de trabalho lá",
+      "faltam": [],
+      "parciais": [
+        "LLMs"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-05",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Product Manager - Entity Resolution (OpenData)",
+    "url": "https://de.linkedin.com/jobs/view/senior-product-manager-entity-resolution-opendata-at-veeva-systems-4496904479",
+    "data": "",
+    "fonte": "LinkedIn Jobs",
+    "score": 3,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Senior Product Manager com entity resolution como responsabilidade central explícita no título e na organização (Veeva Systems, OpenData).",
+    "resumo": "Vaga de Senior Product Manager focada em Entity Resolution na Veeva Systems (Deutschland), posição em tempo integral.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "Machine Learning",
+        "LLMs"
+      ],
+      "desejaveis": [
+        "On-premises enterprise software"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "Germany"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 1,
+    "encaixe": 0.07,
+    "compat_detalhe": {
+      "habilidades": 69,
+      "senioridade": 80,
+      "local": 12,
+      "ingles": 85,
+      "foco": 100,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "remoto só para Germany: exige autorização de trabalho lá",
+      "faltam": [],
+      "parciais": [
+        "LLMs"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-03",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true,
+    "publicada_em": "2026-12-03",
+    "local": "Alemanha",
+    "empresa": "Veeva Systems"
   },
   {
     "tipo": "vaga",
@@ -1932,7 +2100,7 @@
       "estimado": false
     },
     "desde": "2026-11-28",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1987,7 +2155,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2044,7 +2212,7 @@
       "estimado": false
     },
     "desde": "2026-11-22",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2089,7 +2257,7 @@
       "local": 12,
       "ingles": 85,
       "foco": 98,
-      "senioridade_txt": "pede 3+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 3+ anos (você tem 3)",
       "local_txt": "remoto só para India: exige autorização de trabalho lá",
       "faltam": [
         "Quantexa",
@@ -2099,7 +2267,7 @@
       "estimado": false
     },
     "desde": "2026-11-18",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2153,7 +2321,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2214,7 +2382,7 @@
       "local": 12,
       "ingles": 85,
       "foco": 91,
-      "senioridade_txt": "pede 3+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 3+ anos (você tem 3)",
       "local_txt": "remoto só para United States: exige autorização de trabalho lá",
       "faltam": [
         "Databricks",
@@ -2229,12 +2397,249 @@
       "estimado": false
     },
     "desde": "2026-10-28",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-28",
     "local": "Estados Unidos",
     "empresa": "People Data Labs"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Product Manager - Entity Resolution (OpenData)",
+    "url": "https://himalayas.app/companies/veeva-systems/jobs/senior-product-manager-entity-resolution-opendata",
+    "empresa": "Veeva Systems",
+    "local": "Remoto · United Kingdom",
+    "fonte": "Himalayas",
+    "publicada_em": "2026-12-02",
+    "score": 6,
+    "juiz": "anthropic",
+    "motivo": "Vaga de PM liderando roadmap global de ferramenta de Entity Resolution para matching de dados HCP/HCO com sistemas de CRM e MDM em on-premises.",
+    "resumo": "Veeva Systems busca Senior Product Manager para liderar produto de Entity Resolution que faz matching de dados de provedores de saúde com registros internos em sistemas de CRM e MDM. Requer liderança de squad de dados e ML engineers.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "Machine Learning",
+        "LLMs"
+      ],
+      "desejaveis": [
+        "On-premises enterprise software"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United Kingdom"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0.8,
+    "encaixe": 0.06,
+    "compat_detalhe": {
+      "habilidades": 69,
+      "senioridade": 80,
+      "local": 12,
+      "ingles": 85,
+      "foco": 97,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "remoto só para United Kingdom: exige autorização de trabalho lá",
+      "faltam": [],
+      "parciais": [
+        "LLMs"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-02",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Lead Research Analyst",
+    "url": "https://himalayas.app/companies/university-of-miami/jobs/lead-research-analyst",
+    "empresa": "University of Miami",
+    "local": "Remoto · United States",
+    "fonte": "Himalayas",
+    "publicada_em": "2026-11-10",
+    "score": 9,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Lead Research Analyst focada em record linkage de registros de câncer, com desenvolvimento e implementação de metodologias probabilísticas, determinísticas e híbridas.",
+    "resumo": "Posição de analista sênior na Universidade de Miami para liderar atividades de record linkage probabilístico e determinístico em registro de câncer, incluindo desenvolvimento, validação e melhoria contínua de metodologias e infraestrutura técnica.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "Python",
+        "Julia",
+        "STATA",
+        "SAS",
+        "R",
+        "record linkage"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 4,
+    "ingles": "fluente",
+    "foco_er": 0.9,
+    "encaixe": 0.06,
+    "compat_detalhe": {
+      "habilidades": 33,
+      "senioridade": 100,
+      "local": 12,
+      "ingles": 85,
+      "foco": 98,
+      "senioridade_txt": "pede 4+ anos (você tem 3)",
+      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "faltam": [
+        "Julia",
+        "STATA",
+        "SAS",
+        "R"
+      ],
+      "parciais": [],
+      "estimado": false
+    },
+    "desde": "2026-11-11",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Lead Research Analyst at University of Miami - LinkedIn Jobs",
+    "url": "https://www.linkedin.com/jobs/view/lead-research-analyst-at-university-of-miami-4488477791",
+    "data": "Nov 7, 2026",
+    "fonte": "LinkedIn Jobs",
+    "score": 7,
+    "juiz": "anthropic",
+    "motivo": "Vaga que cita explicitamente record linkage e entity resolution como habilidades principais para pesquisador de dados.",
+    "resumo": "Vaga de Lead Research Analyst na Universidade de Miami com requisito explícito de competência em record linkage e entity resolution.",
+    "confianca": 0.88,
+    "requisitos": {
+      "obrigatorios": [
+        "Python",
+        "Julia",
+        "STATA",
+        "SAS",
+        "R",
+        "record linkage"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 4,
+    "ingles": "fluente",
+    "foco_er": 0.7,
+    "encaixe": 0.06,
+    "compat_detalhe": {
+      "habilidades": 33,
+      "senioridade": 100,
+      "local": 12,
+      "ingles": 85,
+      "foco": 96,
+      "senioridade_txt": "pede 4+ anos (você tem 3)",
+      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "faltam": [
+        "Julia",
+        "STATA",
+        "SAS",
+        "R"
+      ],
+      "parciais": [],
+      "estimado": false
+    },
+    "desde": "2026-11-16",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true,
+    "publicada_em": "2026-11-11",
+    "local": "Miami, Flórida, Estados Unidos",
+    "empresa": "University of Miami"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Lead Research Analyst",
+    "url": "https://umiami.wd1.myworkdayjobs.com/en-US/UMCareerStaff/job/Miami-FL/Lead-Research-Analyst_R100102381",
+    "empresa": "200 UM Corp (Enterprise)",
+    "local": "Anywhere",
+    "fonte": "Google Jobs",
+    "publicada_em": null,
+    "score": 9,
+    "juiz": "anthropic",
+    "motivo": "Vaga de analista sênior focada explicitamente em record linkage de registros de câncer, incluindo metodologias probabilísticas, determinísticas e híbridas, desenvolvimento e validação de software de matching.",
+    "resumo": "Lead Research Analyst na Universidade de Miami para atividades de record linkage em registro de câncer, desenvolvimento de metodologias probabilísticas/determinísticas/híbridas, integração de dados e vigilância em saúde pública.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "Python",
+        "Julia",
+        "STATA",
+        "SAS",
+        "R",
+        "record linkage"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 4,
+    "ingles": "fluente",
+    "foco_er": 0.8,
+    "encaixe": 0.06,
+    "compat_detalhe": {
+      "habilidades": 33,
+      "senioridade": 100,
+      "local": 12,
+      "ingles": 85,
+      "foco": 97,
+      "senioridade_txt": "pede 4+ anos (você tem 3)",
+      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "faltam": [
+        "Julia",
+        "STATA",
+        "SAS",
+        "R"
+      ],
+      "parciais": [],
+      "estimado": false
+    },
+    "desde": "2026-11-10",
+    "verificada_em": "2026-12-14",
+    "nova": false
   },
   {
     "tipo": "vaga",
@@ -2285,7 +2690,7 @@
       "local": 8,
       "ingles": 100,
       "foco": 90,
-      "senioridade_txt": "pede 3+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 3+ anos (você tem 3)",
       "local_txt": "presencial em United States, sem patrocínio de visto",
       "faltam": [
         "R"
@@ -2296,179 +2701,12 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-23",
     "local": "Nova Jersey, Estados Unidos",
     "empresa": "Princeton University"
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Product Manager - Entity Resolution (OpenData)",
-    "url": "https://himalayas.app/companies/lifelancer/jobs/senior-product-manager-entity-resolution-opendata-7551233334",
-    "empresa": "Lifelancer",
-    "local": "Remoto · Germany",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-12-04",
-    "score": 6,
-    "juiz": "anthropic",
-    "motivo": "Vaga de Senior Product Manager focada especificamente em Entity Resolution tool, com responsabilidade clara sobre roadmap global do produto de matching de dados.",
-    "resumo": "Senior Product Manager para liderar roadmap global de ferramenta de Entity Resolution on-premises da Veeva OpenData. Remoto, Berlin, full-time.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "Machine Learning",
-        "LLMs"
-      ],
-      "desejaveis": [
-        "On-premises enterprise software"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "Germany"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 1,
-    "encaixe": 0.05,
-    "compat_detalhe": {
-      "habilidades": 69,
-      "senioridade": 60,
-      "local": 12,
-      "ingles": 85,
-      "foco": 100,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "remoto só para Germany: exige autorização de trabalho lá",
-      "faltam": [],
-      "parciais": [
-        "LLMs"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-12-05",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Product Manager - Entity Resolution (OpenData)",
-    "url": "https://de.linkedin.com/jobs/view/senior-product-manager-entity-resolution-opendata-at-veeva-systems-4496904479",
-    "data": "",
-    "fonte": "LinkedIn Jobs",
-    "score": 3,
-    "juiz": "anthropic",
-    "motivo": "Vaga de Senior Product Manager com entity resolution como responsabilidade central explícita no título e na organização (Veeva Systems, OpenData).",
-    "resumo": "Vaga de Senior Product Manager focada em Entity Resolution na Veeva Systems (Deutschland), posição em tempo integral.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "Machine Learning",
-        "LLMs"
-      ],
-      "desejaveis": [
-        "On-premises enterprise software"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "Germany"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 1,
-    "encaixe": 0.05,
-    "compat_detalhe": {
-      "habilidades": 69,
-      "senioridade": 60,
-      "local": 12,
-      "ingles": 85,
-      "foco": 100,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "remoto só para Germany: exige autorização de trabalho lá",
-      "faltam": [],
-      "parciais": [
-        "LLMs"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-12-03",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-12-03",
-    "local": "Alemanha",
-    "empresa": "Veeva Systems"
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Product Manager - Entity Resolution (OpenData)",
-    "url": "https://himalayas.app/companies/veeva-systems/jobs/senior-product-manager-entity-resolution-opendata",
-    "empresa": "Veeva Systems",
-    "local": "Remoto · United Kingdom",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-12-02",
-    "score": 6,
-    "juiz": "anthropic",
-    "motivo": "Vaga de PM liderando roadmap global de ferramenta de Entity Resolution para matching de dados HCP/HCO com sistemas de CRM e MDM em on-premises.",
-    "resumo": "Veeva Systems busca Senior Product Manager para liderar produto de Entity Resolution que faz matching de dados de provedores de saúde com registros internos em sistemas de CRM e MDM. Requer liderança de squad de dados e ML engineers.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "Machine Learning",
-        "LLMs"
-      ],
-      "desejaveis": [
-        "On-premises enterprise software"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United Kingdom"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.8,
-    "encaixe": 0.05,
-    "compat_detalhe": {
-      "habilidades": 69,
-      "senioridade": 60,
-      "local": 12,
-      "ingles": 85,
-      "foco": 97,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "remoto só para United Kingdom: exige autorização de trabalho lá",
-      "faltam": [],
-      "parciais": [
-        "LLMs"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-12-02",
-    "verificada_em": "2026-12-13",
-    "nova": false
   },
   {
     "tipo": "vaga",
@@ -2526,7 +2764,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2605,7 +2843,7 @@
       "estimado": false
     },
     "desde": "2026-11-19",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2663,7 +2901,7 @@
       "estimado": false
     },
     "desde": "2026-11-17",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-17",
@@ -2713,7 +2951,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 91,
-      "senioridade_txt": "pede 2+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 2+ anos (você tem 3)",
       "local_txt": "em United Kingdom, sem patrocínio de visto",
       "faltam": [],
       "parciais": [
@@ -2722,7 +2960,7 @@
       "estimado": false
     },
     "desde": "2026-11-15",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-11",
@@ -2731,27 +2969,39 @@
   },
   {
     "tipo": "vaga",
-    "titulo": "Lead Research Analyst",
-    "url": "https://himalayas.app/companies/university-of-miami/jobs/lead-research-analyst",
-    "empresa": "University of Miami",
-    "local": "Remoto · United States",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-11-10",
-    "score": 9,
-    "juiz": "anthropic",
-    "motivo": "Vaga de Lead Research Analyst focada em record linkage de registros de câncer, com desenvolvimento e implementação de metodologias probabilísticas, determinísticas e híbridas.",
-    "resumo": "Posição de analista sênior na Universidade de Miami para liderar atividades de record linkage probabilístico e determinístico em registro de câncer, incluindo desenvolvimento, validação e melhoria contínua de metodologias e infraestrutura técnica.",
-    "confianca": 0.95,
+    "titulo": "Senior Data Engineer at People Data Labs - LinkedIn Jobs",
+    "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-people-data-labs-4484005345",
+    "data": "Oct 27, 2026",
+    "fonte": "LinkedIn Jobs",
+    "score": 7,
+    "juiz": "groq",
+    "motivo": "Vaga de Senior Data Engineer que exige experiência em entity resolution/record linkage.",
+    "resumo": "A posição é para Senior Data Engineer na People Data Labs. O anúncio destaca a necessidade de trabalhar com resolução de entidades e integração de dados usando Python.",
+    "confianca": 0.96,
     "requisitos": {
       "obrigatorios": [
         "Python",
-        "Julia",
-        "STATA",
-        "SAS",
-        "R",
-        "record linkage"
+        "Spark",
+        "SQL",
+        "Airflow",
+        "Databricks",
+        "AWS",
+        "Delta Lake"
       ],
-      "desejaveis": []
+      "desejaveis": [
+        "dbt",
+        "Dagster",
+        "GCP",
+        "Azure",
+        "Snowflake",
+        "Redshift",
+        "BigQuery",
+        "Kafka",
+        "numpy",
+        "pandas",
+        "Entity Resolution",
+        "Record Linkage"
+      ]
     },
     "senioridade": "senior",
     "modalidade": "remoto",
@@ -2764,29 +3014,166 @@
     },
     "patrocina_visto": null,
     "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 4,
+    "anos_experiencia_min": 5,
     "ingles": "fluente",
-    "foco_er": 0.9,
+    "foco_er": 0.4,
     "encaixe": 0.05,
     "compat_detalhe": {
-      "habilidades": 33,
+      "habilidades": 44,
       "senioridade": 80,
       "local": 12,
       "ingles": 85,
-      "foco": 98,
-      "senioridade_txt": "pede 4+ anos (você tem 2.9)",
+      "foco": 91,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
       "local_txt": "remoto só para United States: exige autorização de trabalho lá",
       "faltam": [
-        "Julia",
-        "STATA",
-        "SAS",
-        "R"
+        "Databricks",
+        "AWS"
       ],
-      "parciais": [],
+      "parciais": [
+        "SQL",
+        "Airflow",
+        "Delta Lake"
+      ],
       "estimado": false
     },
-    "desde": "2026-11-11",
-    "verificada_em": "2026-12-13",
+    "desde": "2026-10-29",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true,
+    "publicada_em": "2026-10-28",
+    "local": "Estados Unidos",
+    "empresa": "People Data Labs"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Product Manager - Power Infrastructure Data - LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/product-manager-power-infrastructure-data-at-enverus-4469717577",
+    "data": "Sep 25, 2026",
+    "fonte": "LinkedIn Jobs",
+    "score": 3,
+    "juiz": "groq",
+    "motivo": "Vaga de Product Manager que menciona explicitamente entity resolution na pipeline de dados.",
+    "resumo": "A posição de Product Manager, Power Infrastructure Data busca liderar pipelines automatizados com lógica de entity resolution e validação mensurável.",
+    "confianca": 0.99,
+    "requisitos": {
+      "obrigatorios": [
+        "SQL"
+      ],
+      "desejaveis": [
+        "Python"
+      ]
+    },
+    "senioridade": "pleno",
+    "modalidade": null,
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "Canada"
+      ],
+      "cidades": [
+        "Calgary"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 4,
+    "ingles": "fluente",
+    "foco_er": 0.3,
+    "encaixe": 0.05,
+    "compat_detalhe": {
+      "habilidades": 62,
+      "senioridade": 100,
+      "local": 8,
+      "ingles": 85,
+      "foco": 90,
+      "senioridade_txt": "pede 4+ anos (você tem 3)",
+      "local_txt": "em Canada, sem patrocínio de visto",
+      "faltam": [],
+      "parciais": [
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-10-16",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true,
+    "publicada_em": "2026-11-12",
+    "local": "Calgary, Alberta, Canadá",
+    "empresa": "Enverus"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Software Engineer – Identity Resolution",
+    "url": "https://abletoowork.com/nashville-tn/senior-software-engineer-identity-resolution/191052010671402FB7E548A249716807/job/",
+    "empresa": "Acxiom",
+    "local": "Nashville, TN",
+    "fonte": "Google Jobs",
+    "publicada_em": null,
+    "score": 26,
+    "juiz": "anthropic",
+    "motivo": "Vaga focada em Identity Resolution e Entity Resolution em sistemas de larga escala, com matching e linking de identidades em múltiplos datasets, stack técnico compatível (Spark, Python, SQL, AWS).",
+    "resumo": "Acxiom procura Senior Software Engineer para equipe de Identity Resolution focada em design e desenvolvimento de sistemas de entity resolution em larga escala que fazem matching, linking e consolidação de identidades em múltiplos datasets. Stack: Java, Python, Scala, Spark, SQL, AWS, Databricks.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "Java",
+        "Python",
+        "Scala",
+        "Spark",
+        "SQL",
+        "AWS",
+        "Databricks"
+      ],
+      "desejaveis": [
+        "Graph databases",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "CloudFormation",
+        "Grafana",
+        "CloudWatch",
+        "Fuzzy matching",
+        "Record linkage"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 1,
+    "encaixe": 0.05,
+    "compat_detalhe": {
+      "habilidades": 34,
+      "senioridade": 80,
+      "local": 12,
+      "ingles": 85,
+      "foco": 100,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "faltam": [
+        "Java",
+        "Scala",
+        "AWS",
+        "Databricks"
+      ],
+      "parciais": [
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-07",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2840,7 +3227,7 @@
       "local": 8,
       "ingles": 100,
       "foco": 92,
-      "senioridade_txt": "pede 6+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 6+ anos (você tem 3)",
       "local_txt": "em Georgia, sem patrocínio de visto",
       "faltam": [],
       "parciais": [
@@ -2849,7 +3236,7 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-08",
@@ -2905,7 +3292,7 @@
       "local": 8,
       "ingles": 100,
       "foco": 91,
-      "senioridade_txt": "pede 3+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 3+ anos (você tem 3)",
       "local_txt": "em India, sem patrocínio de visto",
       "faltam": [
         "BigQuery",
@@ -2918,7 +3305,7 @@
       "estimado": false
     },
     "desde": "2026-12-09",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -2981,7 +3368,7 @@
       "estimado": false
     },
     "desde": "2026-12-08",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -3046,7 +3433,7 @@
       "estimado": false
     },
     "desde": "2026-12-08",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -3109,7 +3496,7 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-02",
@@ -3181,7 +3568,7 @@
       "estimado": false
     },
     "desde": "2026-11-27",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-26",
@@ -3259,7 +3646,7 @@
       "estimado": false
     },
     "desde": "2026-11-26",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -3322,134 +3709,12 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-20",
     "local": "Bangalore, Carnataca, Índia",
     "empresa": "TransUnion"
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Lead Research Analyst at University of Miami - LinkedIn Jobs",
-    "url": "https://www.linkedin.com/jobs/view/lead-research-analyst-at-university-of-miami-4488477791",
-    "data": "Nov 7, 2026",
-    "fonte": "LinkedIn Jobs",
-    "score": 7,
-    "juiz": "anthropic",
-    "motivo": "Vaga que cita explicitamente record linkage e entity resolution como habilidades principais para pesquisador de dados.",
-    "resumo": "Vaga de Lead Research Analyst na Universidade de Miami com requisito explícito de competência em record linkage e entity resolution.",
-    "confianca": 0.88,
-    "requisitos": {
-      "obrigatorios": [
-        "Python",
-        "Julia",
-        "STATA",
-        "SAS",
-        "R",
-        "record linkage"
-      ],
-      "desejaveis": []
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 4,
-    "ingles": "fluente",
-    "foco_er": 0.7,
-    "encaixe": 0.04,
-    "compat_detalhe": {
-      "habilidades": 33,
-      "senioridade": 80,
-      "local": 12,
-      "ingles": 85,
-      "foco": 96,
-      "senioridade_txt": "pede 4+ anos (você tem 2.9)",
-      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
-      "faltam": [
-        "Julia",
-        "STATA",
-        "SAS",
-        "R"
-      ],
-      "parciais": [],
-      "estimado": false
-    },
-    "desde": "2026-11-16",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-11",
-    "local": "Miami, Flórida, Estados Unidos",
-    "empresa": "University of Miami"
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Lead Research Analyst",
-    "url": "https://umiami.wd1.myworkdayjobs.com/en-US/UMCareerStaff/job/Miami-FL/Lead-Research-Analyst_R100102381",
-    "empresa": "200 UM Corp (Enterprise)",
-    "local": "Anywhere",
-    "fonte": "Google Jobs",
-    "publicada_em": null,
-    "score": 9,
-    "juiz": "anthropic",
-    "motivo": "Vaga de analista sênior focada explicitamente em record linkage de registros de câncer, incluindo metodologias probabilísticas, determinísticas e híbridas, desenvolvimento e validação de software de matching.",
-    "resumo": "Lead Research Analyst na Universidade de Miami para atividades de record linkage em registro de câncer, desenvolvimento de metodologias probabilísticas/determinísticas/híbridas, integração de dados e vigilância em saúde pública.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "Python",
-        "Julia",
-        "STATA",
-        "SAS",
-        "R",
-        "record linkage"
-      ],
-      "desejaveis": []
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 4,
-    "ingles": "fluente",
-    "foco_er": 0.8,
-    "encaixe": 0.04,
-    "compat_detalhe": {
-      "habilidades": 33,
-      "senioridade": 80,
-      "local": 12,
-      "ingles": 85,
-      "foco": 97,
-      "senioridade_txt": "pede 4+ anos (você tem 2.9)",
-      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
-      "faltam": [
-        "Julia",
-        "STATA",
-        "SAS",
-        "R"
-      ],
-      "parciais": [],
-      "estimado": false
-    },
-    "desde": "2026-11-10",
-    "verificada_em": "2026-12-13",
-    "nova": false
   },
   {
     "tipo": "vaga",
@@ -3514,7 +3779,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-04",
@@ -3565,94 +3830,16 @@
       "local": 8,
       "ingles": 100,
       "foco": 86,
-      "senioridade_txt": "pede 3+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 3+ anos (você tem 3)",
       "local_txt": "em Spain, sem patrocínio de visto",
       "faltam": [],
       "parciais": [],
       "estimado": false
     },
     "desde": "2026-11-05",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Data Engineer at People Data Labs - LinkedIn Jobs",
-    "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-people-data-labs-4484005345",
-    "data": "Oct 27, 2026",
-    "fonte": "LinkedIn Jobs",
-    "score": 7,
-    "juiz": "groq",
-    "motivo": "Vaga de Senior Data Engineer que exige experiência em entity resolution/record linkage.",
-    "resumo": "A posição é para Senior Data Engineer na People Data Labs. O anúncio destaca a necessidade de trabalhar com resolução de entidades e integração de dados usando Python.",
-    "confianca": 0.96,
-    "requisitos": {
-      "obrigatorios": [
-        "Python",
-        "Spark",
-        "SQL",
-        "Airflow",
-        "Databricks",
-        "AWS",
-        "Delta Lake"
-      ],
-      "desejaveis": [
-        "dbt",
-        "Dagster",
-        "GCP",
-        "Azure",
-        "Snowflake",
-        "Redshift",
-        "BigQuery",
-        "Kafka",
-        "numpy",
-        "pandas",
-        "Entity Resolution",
-        "Record Linkage"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.4,
-    "encaixe": 0.04,
-    "compat_detalhe": {
-      "habilidades": 44,
-      "senioridade": 60,
-      "local": 12,
-      "ingles": 85,
-      "foco": 91,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
-      "faltam": [
-        "Databricks",
-        "AWS"
-      ],
-      "parciais": [
-        "SQL",
-        "Airflow",
-        "Delta Lake"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-10-29",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-10-28",
-    "local": "Estados Unidos",
-    "empresa": "People Data Labs"
   },
   {
     "tipo": "vaga",
@@ -3708,7 +3895,7 @@
       "estimado": false
     },
     "desde": "2026-10-21",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-11",
@@ -3717,61 +3904,394 @@
   },
   {
     "tipo": "vaga",
-    "titulo": "Product Manager - Power Infrastructure Data - LinkedIn",
-    "url": "https://ca.linkedin.com/jobs/view/product-manager-power-infrastructure-data-at-enverus-4469717577",
-    "data": "Sep 25, 2026",
-    "fonte": "LinkedIn Jobs",
-    "score": 3,
-    "juiz": "groq",
-    "motivo": "Vaga de Product Manager que menciona explicitamente entity resolution na pipeline de dados.",
-    "resumo": "A posição de Product Manager, Power Infrastructure Data busca liderar pipelines automatizados com lógica de entity resolution e validação mensurável.",
-    "confianca": 0.99,
+    "titulo": "Senior Data Engineer",
+    "url": "https://himalayas.app/companies/acxiom/jobs/senior-data-engineer",
+    "empresa": "Acxiom",
+    "local": "Remoto · United States",
+    "fonte": "Himalayas",
+    "publicada_em": "2026-11-18",
+    "score": 11,
+    "juiz": "anthropic",
+    "motivo": "Vaga de engenheiro sênior com foco explícito em arquitetura de identity graphs em larga escala, entity resolution e match/merge logic em bilhões de registros.",
+    "resumo": "Acxiom busca Senior Data Engineer para projetar infraestrutura de dados que conecta mídia, comércio e dados de engajamento através de identity graphs de bilhões de registros. Responsabilidades incluem ingestão, resolução de entidades, lógica de match/merge e manutenção de grafos de identidade em escala massiva.",
+    "confianca": 0.95,
     "requisitos": {
       "obrigatorios": [
-        "SQL"
+        "SQL",
+        "Python",
+        "Scala",
+        "Java",
+        "Snowflake",
+        "Databricks",
+        "AWS",
+        "Airflow",
+        "Entity Resolution",
+        "Identity Graphs",
+        "Record Linkage",
+        "Graph Databases",
+        "Neo4j",
+        "TigerGraph",
+        "Clean Rooms"
       ],
       "desejaveis": [
-        "Python"
+        "Kafka",
+        "Kinesis",
+        "Snowflake Data Clean Rooms",
+        "LiveRamp",
+        "InfoSum",
+        "REST",
+        "GraphQL",
+        "LLMs",
+        "RAG",
+        "MCP",
+        "GitHub Copilot"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0.7,
+    "encaixe": 0.04,
+    "compat_detalhe": {
+      "habilidades": 27,
+      "senioridade": 80,
+      "local": 12,
+      "ingles": 85,
+      "foco": 96,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "faltam": [
+        "Scala",
+        "Java",
+        "Snowflake",
+        "Databricks",
+        "AWS",
+        "Neo4j",
+        "TigerGraph",
+        "Clean Rooms"
+      ],
+      "parciais": [
+        "SQL",
+        "Airflow",
+        "Identity Graphs",
+        "Graph Databases"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-18",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Data Engineer (Databricks) at Onit India - LinkedIn India",
+    "url": "https://in.linkedin.com/jobs/view/data-engineer-databricks-at-onit-india-4484659970",
+    "data": "Nov 3, 2026",
+    "fonte": "LinkedIn Jobs",
+    "score": 9,
+    "juiz": "anthropic",
+    "motivo": "Post menciona deduplicação, record linkage e entity resolution como experiências práticas necessárias, além de Spark e qualidade de dados em escala.",
+    "resumo": "Vaga de Data Engineer em Databricks na Onit India que requer experiência prática com deduplicação, record linkage, entity resolution e qualidade de dados em escala, incluindo Spark e otimização de pipeline.",
+    "confianca": 0.85,
+    "requisitos": {
+      "obrigatorios": [
+        "Spark",
+        "SQL",
+        "Delta Lake",
+        "Databricks",
+        "Python",
+        "AWS",
+        "Git",
+        "CI/CD",
+        "entity resolution",
+        "record linkage"
+      ],
+      "desejaveis": [
+        "Databricks certification",
+        "Auto Loader",
+        "Structured Streaming",
+        "Delta Live Tables"
       ]
     },
     "senioridade": "pleno",
+    "modalidade": "nao_informado",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "India"
+      ],
+      "cidades": [
+        "Pune"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "nao_informado",
+    "foco_er": 0.5,
+    "encaixe": 0.04,
+    "compat_detalhe": {
+      "habilidades": 48,
+      "senioridade": 80,
+      "local": 8,
+      "ingles": 100,
+      "foco": 92,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "em India, sem patrocínio de visto",
+      "faltam": [
+        "Databricks",
+        "AWS",
+        "CI/CD"
+      ],
+      "parciais": [
+        "SQL",
+        "Delta Lake",
+        "Git"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-04",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true,
+    "publicada_em": "2026-11-04",
+    "local": "Pune, Maharashtra, Índia",
+    "empresa": "Onit India"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Team Lead - Item Coding Management - LinkedIn",
+    "url": "https://za.linkedin.com/jobs/view/team-lead-item-coding-management-at-circana-4472938765",
+    "data": "Oct 1, 2026",
+    "fonte": "LinkedIn Jobs",
+    "score": 4,
+    "juiz": "groq",
+    "motivo": "Post descreve vaga de Team Lead com responsabilidade de Matching & Identity Resolution.",
+    "resumo": "Team Lead - Item Coding Management lidera equipe de aquisição, codificação, enriquecimento, matching e resolução de identidade.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "matching",
+        "identity resolution",
+        "master data management"
+      ],
+      "desejaveis": [
+        "AI",
+        "automation"
+      ]
+    },
+    "senioridade": "gerencia",
     "modalidade": null,
     "local_contratacao": {
       "escopo": "cidade",
       "paises": [
-        "Canada"
+        "South Africa"
       ],
       "cidades": [
-        "Calgary"
+        "Cape Town",
+        "Johannesburg"
       ]
     },
     "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": 4,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
     "ingles": "fluente",
-    "foco_er": 0.3,
+    "foco_er": 0.5,
     "encaixe": 0.04,
     "compat_detalhe": {
-      "habilidades": 62,
+      "habilidades": 69,
       "senioridade": 80,
       "local": 8,
       "ingles": 85,
+      "foco": 92,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "em South Africa, sem patrocínio de visto",
+      "faltam": [
+        "master data management"
+      ],
+      "parciais": [],
+      "estimado": false
+    },
+    "desde": "2026-10-24",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true,
+    "publicada_em": "2026-11-15",
+    "local": "Cidade do Cabo, Cabo Ocidental, África do Sul",
+    "empresa": "Circana"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Worldly hiring Senior Data Engineer in Concord, CA | LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-worldly-4468395278",
+    "empresa": "Worldly",
+    "local": "Concord, Califórnia, Estados Unidos",
+    "fonte": "Post · linkedin.com",
+    "social": true,
+    "publicada_em": "2026-09-20",
+    "score": 4,
+    "motivo": "Vaga de Senior Data Engineer na Worldly com foco explícito em aplicar técnicas de entity matching em produção usando generative AI e embeddings.",
+    "resumo": "Worldly contrata Senior Data Engineer para aplicar técnicas generativas e baseadas em embeddings já em produção, incluindo entity matching e extração de documentos. Foco em expandir capacidades dos dados.",
+    "confianca": 0.8,
+    "requisitos": {
+      "obrigatorios": [
+        "SQL",
+        "PostgreSQL",
+        "MongoDB",
+        "graph database",
+        "Apache Iceberg",
+        "Trino",
+        "Kafka",
+        "Python",
+        "dbt",
+        "Dagster",
+        "AWS",
+        "Terraform",
+        "Docker"
+      ],
+      "desejaveis": [
+        "Superset",
+        "OPA",
+        "Keycloak",
+        "Presto",
+        "Pulsar",
+        "Debezium",
+        "Flink",
+        "Airflow"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "nao_informado",
+    "foco_er": 0.3,
+    "encaixe": 0.04,
+    "compat_detalhe": {
+      "habilidades": 15,
+      "senioridade": 80,
+      "local": 12,
+      "ingles": 100,
       "foco": 90,
-      "senioridade_txt": "pede 4+ anos (você tem 2.9)",
-      "local_txt": "em Canada, sem patrocínio de visto",
-      "faltam": [],
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "faltam": [
+        "PostgreSQL",
+        "MongoDB",
+        "graph database",
+        "Apache Iceberg",
+        "Kafka",
+        "dbt",
+        "Dagster",
+        "AWS"
+      ],
       "parciais": [
-        "SQL"
+        "SQL",
+        "Trino"
       ],
       "estimado": false
     },
-    "desde": "2026-10-16",
-    "verificada_em": "2026-12-13",
+    "desde": "2026-10-15",
+    "verificada_em": "2026-12-14",
     "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-12",
-    "local": "Calgary, Alberta, Canadá",
-    "empresa": "Enverus"
+    "enriquecida": true
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Remote Staff Software Engineer - Data Platform & Entity Resolution",
+    "url": "https://www.talent.com/view?id=650234918828119057",
+    "empresa": "6sense",
+    "local": "Anywhere",
+    "fonte": "Google Jobs",
+    "publicada_em": "2026-12-13",
+    "score": 13,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Staff Engineer focada explicitamente em entity resolution, identity graph, data mastering pipelines e identity resolution systems em plataforma de dados.",
+    "resumo": "6sense busca Staff Software Engineer para liderar direção técnica de plataforma de dados com foco em entity resolution, identity graphs e matching de empresas e pessoas. Responsabilidades incluem data mastering, identity resolution systems e infraestrutura que alimentam produtos de inteligência de dados.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "Python",
+        "Java",
+        "Scala",
+        "Spark",
+        "Hive",
+        "Trino",
+        "Hadoop",
+        "SQL",
+        "ETL",
+        "Entity Resolution",
+        "Record linkage",
+        "Iceberg",
+        "AWS"
+      ],
+      "desejaveis": [
+        "Redis",
+        "Elasticsearch",
+        "Elasticsearch/OpenSearch",
+        "Milvus",
+        "LLMs",
+        "Machine Learning"
+      ]
+    },
+    "senioridade": "staff/principal",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 10,
+    "ingles": "fluente",
+    "foco_er": 0.8,
+    "encaixe": 0.03,
+    "compat_detalhe": {
+      "habilidades": 58,
+      "senioridade": 40,
+      "local": 12,
+      "ingles": 85,
+      "foco": 97,
+      "senioridade_txt": "pede 10+ anos (você tem 3)",
+      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "faltam": [
+        "Java",
+        "Scala",
+        "AWS"
+      ],
+      "parciais": [
+        "Hive",
+        "Trino",
+        "Hadoop",
+        "SQL",
+        "Iceberg"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-14",
+    "verificada_em": "2026-12-14",
+    "nova": true
   },
   {
     "tipo": "vaga",
@@ -3836,7 +4356,7 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -3899,7 +4419,7 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-07",
@@ -3963,7 +4483,7 @@
       "local": 12,
       "ingles": 85,
       "foco": 96,
-      "senioridade_txt": "pede 10+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 10+ anos (você tem 3)",
       "local_txt": "remoto só para United States: exige autorização de trabalho lá",
       "faltam": [
         "Java",
@@ -3980,7 +4500,7 @@
       "estimado": false
     },
     "desde": "2026-12-11",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -4040,7 +4560,7 @@
       "local": 12,
       "ingles": 85,
       "foco": 96,
-      "senioridade_txt": "pede 10+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 10+ anos (você tem 3)",
       "local_txt": "remoto só para United States: exige autorização de trabalho lá",
       "faltam": [
         "Java",
@@ -4057,7 +4577,7 @@
       "estimado": false
     },
     "desde": "2026-12-11",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -4113,7 +4633,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 92,
-      "senioridade_txt": "pede 6+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 6+ anos (você tem 3)",
       "local_txt": "hibrido em United States, sem patrocínio de visto",
       "faltam": [
         "PostgreSQL"
@@ -4124,100 +4644,8 @@
       "estimado": false
     },
     "desde": "2026-12-11",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Data Engineer at Siemens Healthineers - LinkedIn India",
-    "url": "https://in.linkedin.com/jobs/view/data-engineer-at-siemens-healthineers-4494840183",
-    "data": "",
-    "fonte": "LinkedIn Jobs",
-    "score": 3,
-    "juiz": "anthropic",
-    "motivo": "Entity resolution e relationship mapping em múltiplas fontes de dados é descrito como competência central para um Data Engineer em contexto de saúde (Siemens Healthineers), alinhado com o perfil do leitor.",
-    "resumo": "Vaga de Data Engineer na Siemens Healthineers com foco em entity resolution e relationship mapping entre múltiplas fontes, pipeline optimization e cloud services em Azure.",
-    "confianca": 0.85,
-    "requisitos": {
-      "obrigatorios": [
-        "Python",
-        "SQL",
-        "Databricks",
-        "Spark",
-        "Delta Lake",
-        "Azure AI Search",
-        "Neo4j",
-        "RDF",
-        "OWL",
-        "SPARQL",
-        "REST API",
-        "Git",
-        "CI/CD"
-      ],
-      "desejaveis": [
-        "Protégé",
-        "GraphRAG",
-        "Snowflake",
-        "Unity Catalog",
-        "Microsoft Purview",
-        "MLflow",
-        "Azure OpenAI",
-        "LangChain",
-        "LlamaIndex",
-        "Kafka",
-        "Azure Event Hubs",
-        "Docker"
-      ]
-    },
-    "senioridade": "nao_informado",
-    "modalidade": "nao_informado",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "India"
-      ],
-      "cidades": [
-        "Bangalore"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": null,
-    "ingles": "nao_informado",
-    "foco_er": 0.2,
-    "encaixe": 0.03,
-    "compat_detalhe": {
-      "habilidades": 26,
-      "senioridade": 85,
-      "local": 8,
-      "ingles": 100,
-      "foco": 88,
-      "senioridade_txt": "nível nao informado",
-      "local_txt": "em India, sem patrocínio de visto",
-      "faltam": [
-        "Databricks",
-        "Neo4j",
-        "RDF",
-        "OWL",
-        "SPARQL",
-        "CI/CD"
-      ],
-      "parciais": [
-        "SQL",
-        "Delta Lake",
-        "Azure AI Search",
-        "REST API",
-        "Git"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-12-09",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-12-02",
-    "local": "Bangalore, Carnataca, Índia",
-    "empresa": "Siemens Healthineers"
   },
   {
     "tipo": "vaga",
@@ -4281,7 +4709,7 @@
       "estimado": false
     },
     "desde": "2026-12-08",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -4333,7 +4761,7 @@
       "local": 8,
       "ingles": 100,
       "foco": 92,
-      "senioridade_txt": "pede 6+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 6+ anos (você tem 3)",
       "local_txt": "presencial em India, sem patrocínio de visto",
       "faltam": [
         "Node.js",
@@ -4348,7 +4776,7 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-03",
@@ -4410,7 +4838,7 @@
       "estimado": false
     },
     "desde": "2026-12-02",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -4456,7 +4884,7 @@
       "local": 12,
       "ingles": 85,
       "foco": 92,
-      "senioridade_txt": "pede 12+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 12+ anos (você tem 3)",
       "local_txt": "remoto só para Canada: exige autorização de trabalho lá",
       "faltam": [
         "GCP"
@@ -4467,7 +4895,7 @@
       "estimado": false
     },
     "desde": "2026-12-02",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-02",
@@ -4531,7 +4959,7 @@
       "estimado": false
     },
     "desde": "2026-11-28",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-27",
@@ -4587,7 +5015,7 @@
       "local": 12,
       "ingles": 85,
       "foco": 98,
-      "senioridade_txt": "pede 12+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 12+ anos (você tem 3)",
       "local_txt": "remoto só para United States: exige autorização de trabalho lá",
       "faltam": [
         "Master Data Management"
@@ -4598,7 +5026,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -4662,7 +5090,7 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -4728,97 +5156,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Data Engineer",
-    "url": "https://himalayas.app/companies/acxiom/jobs/senior-data-engineer",
-    "empresa": "Acxiom",
-    "local": "Remoto · United States",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-11-18",
-    "score": 11,
-    "juiz": "anthropic",
-    "motivo": "Vaga de engenheiro sênior com foco explícito em arquitetura de identity graphs em larga escala, entity resolution e match/merge logic em bilhões de registros.",
-    "resumo": "Acxiom busca Senior Data Engineer para projetar infraestrutura de dados que conecta mídia, comércio e dados de engajamento através de identity graphs de bilhões de registros. Responsabilidades incluem ingestão, resolução de entidades, lógica de match/merge e manutenção de grafos de identidade em escala massiva.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "SQL",
-        "Python",
-        "Scala",
-        "Java",
-        "Snowflake",
-        "Databricks",
-        "AWS",
-        "Airflow",
-        "Entity Resolution",
-        "Identity Graphs",
-        "Record Linkage",
-        "Graph Databases",
-        "Neo4j",
-        "TigerGraph",
-        "Clean Rooms"
-      ],
-      "desejaveis": [
-        "Kafka",
-        "Kinesis",
-        "Snowflake Data Clean Rooms",
-        "LiveRamp",
-        "InfoSum",
-        "REST",
-        "GraphQL",
-        "LLMs",
-        "RAG",
-        "MCP",
-        "GitHub Copilot"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.7,
-    "encaixe": 0.03,
-    "compat_detalhe": {
-      "habilidades": 27,
-      "senioridade": 60,
-      "local": 12,
-      "ingles": 85,
-      "foco": 96,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
-      "faltam": [
-        "Scala",
-        "Java",
-        "Snowflake",
-        "Databricks",
-        "AWS",
-        "Neo4j",
-        "TigerGraph",
-        "Clean Rooms"
-      ],
-      "parciais": [
-        "SQL",
-        "Airflow",
-        "Identity Graphs",
-        "Graph Databases"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-18",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -4875,7 +5213,7 @@
       "estimado": false
     },
     "desde": "2026-11-16",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -4924,7 +5262,7 @@
       "local": 12,
       "ingles": 85,
       "foco": 92,
-      "senioridade_txt": "pede 12+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 12+ anos (você tem 3)",
       "local_txt": "remoto só para Canada: exige autorização de trabalho lá",
       "faltam": [
         "GCP"
@@ -4935,157 +5273,8 @@
       "estimado": false
     },
     "desde": "2026-11-12",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Software Engineer – Identity Resolution",
-    "url": "https://abletoowork.com/nashville-tn/senior-software-engineer-identity-resolution/191052010671402FB7E548A249716807/job/",
-    "empresa": "Acxiom",
-    "local": "Nashville, TN",
-    "fonte": "Google Jobs",
-    "publicada_em": null,
-    "score": 26,
-    "juiz": "anthropic",
-    "motivo": "Vaga focada em Identity Resolution e Entity Resolution em sistemas de larga escala, com matching e linking de identidades em múltiplos datasets, stack técnico compatível (Spark, Python, SQL, AWS).",
-    "resumo": "Acxiom procura Senior Software Engineer para equipe de Identity Resolution focada em design e desenvolvimento de sistemas de entity resolution em larga escala que fazem matching, linking e consolidação de identidades em múltiplos datasets. Stack: Java, Python, Scala, Spark, SQL, AWS, Databricks.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "Java",
-        "Python",
-        "Scala",
-        "Spark",
-        "SQL",
-        "AWS",
-        "Databricks"
-      ],
-      "desejaveis": [
-        "Graph databases",
-        "Docker",
-        "Kubernetes",
-        "Terraform",
-        "CloudFormation",
-        "Grafana",
-        "CloudWatch",
-        "Fuzzy matching",
-        "Record linkage"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 1,
-    "encaixe": 0.03,
-    "compat_detalhe": {
-      "habilidades": 34,
-      "senioridade": 60,
-      "local": 12,
-      "ingles": 85,
-      "foco": 100,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
-      "faltam": [
-        "Java",
-        "Scala",
-        "AWS",
-        "Databricks"
-      ],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-07",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Data Engineer (Databricks) at Onit India - LinkedIn India",
-    "url": "https://in.linkedin.com/jobs/view/data-engineer-databricks-at-onit-india-4484659970",
-    "data": "Nov 3, 2026",
-    "fonte": "LinkedIn Jobs",
-    "score": 9,
-    "juiz": "anthropic",
-    "motivo": "Post menciona deduplicação, record linkage e entity resolution como experiências práticas necessárias, além de Spark e qualidade de dados em escala.",
-    "resumo": "Vaga de Data Engineer em Databricks na Onit India que requer experiência prática com deduplicação, record linkage, entity resolution e qualidade de dados em escala, incluindo Spark e otimização de pipeline.",
-    "confianca": 0.85,
-    "requisitos": {
-      "obrigatorios": [
-        "Spark",
-        "SQL",
-        "Delta Lake",
-        "Databricks",
-        "Python",
-        "AWS",
-        "Git",
-        "CI/CD",
-        "entity resolution",
-        "record linkage"
-      ],
-      "desejaveis": [
-        "Databricks certification",
-        "Auto Loader",
-        "Structured Streaming",
-        "Delta Live Tables"
-      ]
-    },
-    "senioridade": "pleno",
-    "modalidade": "nao_informado",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "India"
-      ],
-      "cidades": [
-        "Pune"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "nao_informado",
-    "foco_er": 0.5,
-    "encaixe": 0.03,
-    "compat_detalhe": {
-      "habilidades": 48,
-      "senioridade": 60,
-      "local": 8,
-      "ingles": 100,
-      "foco": 92,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "em India, sem patrocínio de visto",
-      "faltam": [
-        "Databricks",
-        "AWS",
-        "CI/CD"
-      ],
-      "parciais": [
-        "SQL",
-        "Delta Lake",
-        "Git"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-04",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-04",
-    "local": "Pune, Maharashtra, Índia",
-    "empresa": "Onit India"
   },
   {
     "tipo": "vaga",
@@ -5141,7 +5330,7 @@
       "local": 12,
       "ingles": 85,
       "foco": 90,
-      "senioridade_txt": "pede 6+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 6+ anos (você tem 3)",
       "local_txt": "remoto só para United Kingdom: exige autorização de trabalho lá",
       "faltam": [
         "Salesforce Marketing Cloud",
@@ -5153,7 +5342,7 @@
       "estimado": false
     },
     "desde": "2026-11-03",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -5211,11 +5400,11 @@
     "encaixe": 0.03,
     "compat_detalhe": {
       "habilidades": 29,
-      "senioridade": 80,
+      "senioridade": 100,
       "local": 8,
       "ingles": 85,
       "foco": 90,
-      "senioridade_txt": "pede 4+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 4+ anos (você tem 3)",
       "local_txt": "em Mexico, sem patrocínio de visto",
       "faltam": [
         "Java",
@@ -5229,153 +5418,7 @@
       "estimado": false
     },
     "desde": "2026-10-24",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Team Lead - Item Coding Management - LinkedIn",
-    "url": "https://za.linkedin.com/jobs/view/team-lead-item-coding-management-at-circana-4472938765",
-    "data": "Oct 1, 2026",
-    "fonte": "LinkedIn Jobs",
-    "score": 4,
-    "juiz": "groq",
-    "motivo": "Post descreve vaga de Team Lead com responsabilidade de Matching & Identity Resolution.",
-    "resumo": "Team Lead - Item Coding Management lidera equipe de aquisição, codificação, enriquecimento, matching e resolução de identidade.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "matching",
-        "identity resolution",
-        "master data management"
-      ],
-      "desejaveis": [
-        "AI",
-        "automation"
-      ]
-    },
-    "senioridade": "gerencia",
-    "modalidade": null,
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "South Africa"
-      ],
-      "cidades": [
-        "Cape Town",
-        "Johannesburg"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.5,
-    "encaixe": 0.03,
-    "compat_detalhe": {
-      "habilidades": 69,
-      "senioridade": 60,
-      "local": 8,
-      "ingles": 85,
-      "foco": 92,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "em South Africa, sem patrocínio de visto",
-      "faltam": [
-        "master data management"
-      ],
-      "parciais": [],
-      "estimado": false
-    },
-    "desde": "2026-10-24",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-15",
-    "local": "Cidade do Cabo, Cabo Ocidental, África do Sul",
-    "empresa": "Circana"
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Worldly hiring Senior Data Engineer in Concord, CA | LinkedIn",
-    "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-worldly-4468395278",
-    "empresa": "Worldly",
-    "local": "Concord, Califórnia, Estados Unidos",
-    "fonte": "Post · linkedin.com",
-    "social": true,
-    "publicada_em": "2026-09-20",
-    "score": 4,
-    "motivo": "Vaga de Senior Data Engineer na Worldly com foco explícito em aplicar técnicas de entity matching em produção usando generative AI e embeddings.",
-    "resumo": "Worldly contrata Senior Data Engineer para aplicar técnicas generativas e baseadas em embeddings já em produção, incluindo entity matching e extração de documentos. Foco em expandir capacidades dos dados.",
-    "confianca": 0.8,
-    "requisitos": {
-      "obrigatorios": [
-        "SQL",
-        "PostgreSQL",
-        "MongoDB",
-        "graph database",
-        "Apache Iceberg",
-        "Trino",
-        "Kafka",
-        "Python",
-        "dbt",
-        "Dagster",
-        "AWS",
-        "Terraform",
-        "Docker"
-      ],
-      "desejaveis": [
-        "Superset",
-        "OPA",
-        "Keycloak",
-        "Presto",
-        "Pulsar",
-        "Debezium",
-        "Flink",
-        "Airflow"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "nao_informado",
-    "foco_er": 0.3,
-    "encaixe": 0.03,
-    "compat_detalhe": {
-      "habilidades": 15,
-      "senioridade": 60,
-      "local": 12,
-      "ingles": 100,
-      "foco": 90,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
-      "faltam": [
-        "PostgreSQL",
-        "MongoDB",
-        "graph database",
-        "Apache Iceberg",
-        "Kafka",
-        "dbt",
-        "Dagster",
-        "AWS"
-      ],
-      "parciais": [
-        "SQL",
-        "Trino"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-10-15",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -5417,14 +5460,14 @@
     "anos_experiencia_min": 7,
     "ingles": "fluente",
     "foco_er": 0.7,
-    "encaixe": 0.02,
+    "encaixe": 0.03,
     "compat_detalhe": {
       "habilidades": 25,
-      "senioridade": 40,
+      "senioridade": 60,
       "local": 12,
       "ingles": 85,
       "foco": 96,
-      "senioridade_txt": "pede 7+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 7+ anos (você tem 3)",
       "local_txt": "remoto só para United States: exige autorização de trabalho lá",
       "faltam": [
         "TensorFlow",
@@ -5438,8 +5481,521 @@
       "estimado": false
     },
     "desde": "2026-12-13",
-    "verificada_em": "2026-12-13",
-    "nova": true
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Staff Data Scientist at Thomson Reuters - LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/staff-data-scientist-at-thomson-reuters-4494924664",
+    "data": "",
+    "fonte": "LinkedIn Jobs",
+    "score": 7,
+    "juiz": "anthropic",
+    "motivo": "Vaga Staff Data Scientist explicitamente voltada para large-scale entity resolution, record linkage e gestão de programas de anotação de dados, dentro do escopo técnico e de produção do perfil.",
+    "resumo": "Posição de Staff Data Scientist na Thomson Reuters exigindo experience em entity resolution e record linkage em larga escala, gestão de labelling, active learning e weak supervision.",
+    "confianca": 0.9,
+    "requisitos": {
+      "obrigatorios": [
+        "Python",
+        "SQL",
+        "Airflow",
+        "AWS"
+      ],
+      "desejaveis": [
+        "entity resolution",
+        "record linkage",
+        "dbt",
+        "Great Expectations",
+        "MLflow",
+        "Pandera"
+      ]
+    },
+    "senioridade": "staff/principal",
+    "modalidade": "hibrido",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "Canada"
+      ],
+      "cidades": [
+        "Toronto"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0.2,
+    "encaixe": 0.03,
+    "compat_detalhe": {
+      "habilidades": 48,
+      "senioridade": 80,
+      "local": 8,
+      "ingles": 85,
+      "foco": 88,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "hibrido em Canada, sem patrocínio de visto",
+      "faltam": [
+        "AWS"
+      ],
+      "parciais": [
+        "SQL",
+        "Airflow"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-10",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true,
+    "publicada_em": "2026-11-26",
+    "local": "Toronto, Ontário, Canadá",
+    "empresa": "Thomson Reuters"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Mid-Level/Lead DA Engineer (GRAPH DATABASE ENGINEER): HYBRID",
+    "url": "https://www.linkedin.com/jobs/view/mid-level-lead-da-engineer-graph-database-engineer-hybrid-at-state-farm-4484104086",
+    "empresa": "State Farm",
+    "local": "Atlanta, Geórgia, Estados Unidos",
+    "fonte": "Post · linkedin.com",
+    "social": true,
+    "publicada_em": "2026-11-10",
+    "score": 4,
+    "juiz": "anthropic",
+    "motivo": "Post concreto de vaga que cita entity resolution e identity matching como experiências relevantes para graph database engineer.",
+    "resumo": "Vaga híbrida de Lead Data/Graph Database Engineer com requisito de experiência em entity resolution, identity matching e integração de múltiplas fontes.",
+    "confianca": 0.9,
+    "requisitos": {
+      "obrigatorios": [
+        "Neo4j",
+        "Amazon Neptune",
+        "Cypher",
+        "Gremlin",
+        "SQL",
+        "Python",
+        "Java",
+        "Scala",
+        "ETL"
+      ],
+      "desejaveis": [
+        "Spark",
+        "Databricks",
+        "Entity Resolution",
+        "Embeddings",
+        "LLMs",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "GraphQL",
+        "REST"
+      ]
+    },
+    "senioridade": "pleno",
+    "modalidade": "hibrido",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": [
+        "Richardson",
+        "Dunwoody",
+        "Tempe",
+        "Bloomington"
+      ]
+    },
+    "patrocina_visto": false,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "nao_informado",
+    "foco_er": 0.3,
+    "encaixe": 0.03,
+    "compat_detalhe": {
+      "habilidades": 30,
+      "senioridade": 80,
+      "local": 8,
+      "ingles": 100,
+      "foco": 90,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "hibrido em United States, sem patrocínio de visto",
+      "faltam": [
+        "Neo4j",
+        "Amazon Neptune",
+        "Cypher",
+        "Gremlin",
+        "Java",
+        "Scala"
+      ],
+      "parciais": [
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-24",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Founding Data Engineer, Pricing and Comps",
+    "url": "https://himalayas.app/companies/clera/jobs/founding-data-engineer-pricing-and-comps-8142192912",
+    "empresa": "Clera",
+    "local": "Remoto · United States",
+    "fonte": "Himalayas",
+    "publicada_em": "2026-11-07",
+    "score": 3,
+    "juiz": "anthropic",
+    "motivo": "Vaga de data engineer focada em entity resolution (matching de listing inconsistentes), design de sistemas de resolução de entidades e data quality em pipeline de dados de marketplace.",
+    "resumo": "Vaga de founding data engineer em marketplace que requer construir pipelines de ingestão de dados de vendas e sistemas de entity resolution para unificar listagens inconsistentes em vendas comparáveis confiáveis, com foco em data quality e matching de itens.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "SQL",
+        "dbt",
+        "Airflow",
+        "Dagster",
+        "Spark",
+        "Entity Resolution",
+        "Record Linkage"
+      ],
+      "desejaveis": [
+        "Pricing intelligence",
+        "Third-party data licensing"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "hibrido",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "United States"
+      ],
+      "cidades": [
+        "New York"
+      ]
+    },
+    "patrocina_visto": false,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0.6,
+    "encaixe": 0.03,
+    "compat_detalhe": {
+      "habilidades": 43,
+      "senioridade": 80,
+      "local": 8,
+      "ingles": 85,
+      "foco": 94,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "hibrido em United States, sem patrocínio de visto",
+      "faltam": [
+        "dbt",
+        "Dagster"
+      ],
+      "parciais": [
+        "SQL",
+        "Airflow"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-08",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Software Engineer - Identity Resolution",
+    "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-identity-resolution-at-acxiom-4487284849",
+    "data": "Nov 4, 2026",
+    "fonte": "LinkedIn Jobs",
+    "score": 17,
+    "juiz": "anthropic",
+    "motivo": "Vaga de engenheiro sênior com foco explícito em Identity Resolution, Entity Resolution, MDM e record linkage como responsabilidades centrais.",
+    "resumo": "Vaga de Senior Software Engineer especializada em Identity Resolution, Entity Resolution, Customer 360, Master Data Management e record linkage.",
+    "confianca": 0.95,
+    "requisitos": {
+      "obrigatorios": [
+        "Java",
+        "Python",
+        "Scala",
+        "Spark",
+        "SQL",
+        "AWS",
+        "Databricks",
+        "Entity Resolution",
+        "Record Linkage"
+      ],
+      "desejaveis": [
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "CloudFormation",
+        "Grafana",
+        "Graph Databases"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "nao_informado",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 1,
+    "encaixe": 0.03,
+    "compat_detalhe": {
+      "habilidades": 40,
+      "senioridade": 80,
+      "local": 8,
+      "ingles": 85,
+      "foco": 100,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "em United States, sem patrocínio de visto",
+      "faltam": [
+        "Java",
+        "Scala",
+        "AWS",
+        "Databricks"
+      ],
+      "parciais": [
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-07",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true,
+    "publicada_em": "2026-11-11",
+    "local": "Estados Unidos",
+    "empresa": "Acxiom"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Advanced Customer Engineer-Level 1",
+    "url": "https://job-boards.greenhouse.io/reltio/jobs/6237312004",
+    "empresa": "reltio",
+    "local": "Bangalore",
+    "fonte": "Greenhouse/reltio",
+    "publicada_em": "2026-11-03",
+    "score": 5,
+    "juiz": "anthropic",
+    "motivo": "Vaga em Reltio (plataforma MDM de entity matching e data governance) com foco em unificação de dados, harmonização e resolução de identidades em escala empresarial.",
+    "resumo": "Vaga de Advanced Customer Engineer na Reltio (SAP Company), plataforma de Master Data Management que harmoniza, unifica e governa dados fragmentados em tempo real para criar contexto de dados confiável e conectado para AI em escala empresarial.",
+    "confianca": 0.85,
+    "requisitos": {
+      "obrigatorios": [
+        "Master Data Management",
+        "NoSQL",
+        "Java",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Reltio",
+        "JavaScript",
+        "Bitbucket",
+        "SVN",
+        "API Design"
+      ],
+      "desejaveis": [
+        "OOP",
+        "Data Structures",
+        "Big Data"
+      ]
+    },
+    "senioridade": "pleno",
+    "modalidade": "nao_informado",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "India"
+      ],
+      "cidades": [
+        "Bangalore"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 5,
+    "ingles": "nao_informado",
+    "foco_er": 0.4,
+    "encaixe": 0.03,
+    "compat_detalhe": {
+      "habilidades": 30,
+      "senioridade": 80,
+      "local": 8,
+      "ingles": 100,
+      "foco": 91,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "em India, sem patrocínio de visto",
+      "faltam": [
+        "Master Data Management",
+        "Java",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Reltio",
+        "JavaScript",
+        "API Design"
+      ],
+      "parciais": [
+        "Bitbucket",
+        "SVN"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-04",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Data Scientist at Onit India — Pune Division, Maharashtra, India ...",
+    "url": "https://in.linkedin.com/jobs/view/data-scientist-at-onit-india-4485343096",
+    "empresa": "Onit India",
+    "local": "Pune, Maharashtra, Índia",
+    "fonte": "Post · linkedin.com",
+    "social": true,
+    "publicada_em": "2026-11-12",
+    "score": 12,
+    "juiz": "anthropic",
+    "motivo": "Vaga concreta anunciando posição de Data Scientist com foco explícito em entity resolution, record linkage, deduplicação e MDM, competências centrais do leitor.",
+    "resumo": "Vaga de Data Scientist na Onit India (Pune) requer experiência prática em entity resolution, record linkage, deduplicação e master data management, com stack em SQL, Python, Spark e Databricks.",
+    "confianca": 0.92,
+    "requisitos": {
+      "obrigatorios": [
+        "SQL",
+        "Python",
+        "Databricks",
+        "Spark",
+        "Delta Lake",
+        "Entity Resolution",
+        "Record Linkage",
+        "Master Data Management",
+        "Applied Statistics"
+      ],
+      "desejaveis": [
+        "Ruby",
+        "Anonymisation",
+        "Benchmarking",
+        "Data Warehouse"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "nao_informado",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "India"
+      ],
+      "cidades": [
+        "Pune"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 7,
+    "ingles": "nao_informado",
+    "foco_er": 0.5,
+    "encaixe": 0.03,
+    "compat_detalhe": {
+      "habilidades": 59,
+      "senioridade": 60,
+      "local": 8,
+      "ingles": 100,
+      "foco": 92,
+      "senioridade_txt": "pede 7+ anos (você tem 3)",
+      "local_txt": "em India, sem patrocínio de visto",
+      "faltam": [
+        "Databricks",
+        "Master Data Management"
+      ],
+      "parciais": [
+        "SQL",
+        "Delta Lake"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-01",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Data Modeler (Telco)",
+    "url": "https://himalayas.app/companies/techsa/jobs/senior-data-modeler-telco",
+    "empresa": "Techsa",
+    "local": "Remoto · United States",
+    "fonte": "Himalayas",
+    "publicada_em": "2026-10-11",
+    "score": 4,
+    "motivo": "Vaga de Data Modeler em telco com foco em canonical entities, identity rules e data model de fontes, que são responsabilidades centrais de record linkage e entity resolution.",
+    "resumo": "Senior Data Modeler na Techsa responsável por possuir e entregar modelo de dados telco desde sistemas fonte até entidades canônicas, regras de identidade e definições de atributos. Requer 7+ anos de experiência e trabalho com stakeholders em descoberta de dados.",
+    "confianca": 0.85,
+    "requisitos": {
+      "obrigatorios": [
+        "SQL",
+        "TM Forum SID",
+        "eTOM",
+        "3GPP",
+        "CDR",
+        "Identity Resolution",
+        "Data Mapping"
+      ],
+      "desejaveis": [
+        "Customer Data Platform",
+        "Single Customer View",
+        "Data Governance"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 7,
+    "ingles": "fluente",
+    "foco_er": 0.5,
+    "encaixe": 0.03,
+    "compat_detalhe": {
+      "habilidades": 34,
+      "senioridade": 60,
+      "local": 12,
+      "ingles": 85,
+      "foco": 92,
+      "senioridade_txt": "pede 7+ anos (você tem 3)",
+      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "faltam": [
+        "TM Forum SID",
+        "eTOM",
+        "3GPP",
+        "CDR"
+      ],
+      "parciais": [
+        "SQL",
+        "Data Mapping"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-10-15",
+    "verificada_em": "2026-12-14",
+    "nova": false
   },
   {
     "tipo": "vaga",
@@ -5498,7 +6054,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 97,
-      "senioridade_txt": "pede 10+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 10+ anos (você tem 3)",
       "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
         "Java",
@@ -5515,7 +6071,7 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-10",
@@ -5570,7 +6126,7 @@
       "local": 12,
       "ingles": 100,
       "foco": 91,
-      "senioridade_txt": "pede 8+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 8+ anos (você tem 3)",
       "local_txt": "remoto só para United States: exige autorização de trabalho lá",
       "faltam": [
         "Snowflake",
@@ -5584,77 +6140,8 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Staff Data Scientist at Thomson Reuters - LinkedIn",
-    "url": "https://ca.linkedin.com/jobs/view/staff-data-scientist-at-thomson-reuters-4494924664",
-    "data": "",
-    "fonte": "LinkedIn Jobs",
-    "score": 7,
-    "juiz": "anthropic",
-    "motivo": "Vaga Staff Data Scientist explicitamente voltada para large-scale entity resolution, record linkage e gestão de programas de anotação de dados, dentro do escopo técnico e de produção do perfil.",
-    "resumo": "Posição de Staff Data Scientist na Thomson Reuters exigindo experience em entity resolution e record linkage em larga escala, gestão de labelling, active learning e weak supervision.",
-    "confianca": 0.9,
-    "requisitos": {
-      "obrigatorios": [
-        "Python",
-        "SQL",
-        "Airflow",
-        "AWS"
-      ],
-      "desejaveis": [
-        "entity resolution",
-        "record linkage",
-        "dbt",
-        "Great Expectations",
-        "MLflow",
-        "Pandera"
-      ]
-    },
-    "senioridade": "staff/principal",
-    "modalidade": "hibrido",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "Canada"
-      ],
-      "cidades": [
-        "Toronto"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.2,
-    "encaixe": 0.02,
-    "compat_detalhe": {
-      "habilidades": 48,
-      "senioridade": 60,
-      "local": 8,
-      "ingles": 85,
-      "foco": 88,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "hibrido em Canada, sem patrocínio de visto",
-      "faltam": [
-        "AWS"
-      ],
-      "parciais": [
-        "SQL",
-        "Airflow"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-12-10",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-26",
-    "local": "Toronto, Ontário, Canadá",
-    "empresa": "Thomson Reuters"
   },
   {
     "tipo": "vaga",
@@ -5712,11 +6199,11 @@
     "encaixe": 0.02,
     "compat_detalhe": {
       "habilidades": 42,
-      "senioridade": 40,
+      "senioridade": 60,
       "local": 8,
       "ingles": 85,
       "foco": 97,
-      "senioridade_txt": "pede 7+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 7+ anos (você tem 3)",
       "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
         "GCP",
@@ -5739,7 +6226,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-01",
@@ -5808,7 +6295,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 98,
-      "senioridade_txt": "pede 15+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 15+ anos (você tem 3)",
       "local_txt": "em India, sem patrocínio de visto",
       "faltam": [
         "Databricks",
@@ -5827,7 +6314,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-30",
@@ -5877,14 +6364,14 @@
       "local": 8,
       "ingles": 85,
       "foco": 90,
-      "senioridade_txt": "pede 15+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 15+ anos (você tem 3)",
       "local_txt": "em Switzerland, sem patrocínio de visto",
       "faltam": [],
       "parciais": [],
       "estimado": false
     },
     "desde": "2026-11-30",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-16",
@@ -5945,7 +6432,7 @@
       "local": 8,
       "ingles": 100,
       "foco": 90,
-      "senioridade_txt": "pede 6+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 6+ anos (você tem 3)",
       "local_txt": "em Singapore, sem patrocínio de visto",
       "faltam": [
         "Unity Catalog",
@@ -5960,7 +6447,7 @@
       "estimado": false
     },
     "desde": "2026-11-27",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-25",
@@ -6020,7 +6507,7 @@
       "local": 12,
       "ingles": 85,
       "foco": 97,
-      "senioridade_txt": "pede 10+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 10+ anos (você tem 3)",
       "local_txt": "remoto só para United States: exige autorização de trabalho lá",
       "faltam": [
         "Master Data Management",
@@ -6035,93 +6522,8 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Mid-Level/Lead DA Engineer (GRAPH DATABASE ENGINEER): HYBRID",
-    "url": "https://www.linkedin.com/jobs/view/mid-level-lead-da-engineer-graph-database-engineer-hybrid-at-state-farm-4484104086",
-    "empresa": "State Farm",
-    "local": "Atlanta, Geórgia, Estados Unidos",
-    "fonte": "Post · linkedin.com",
-    "social": true,
-    "publicada_em": "2026-11-10",
-    "score": 4,
-    "juiz": "anthropic",
-    "motivo": "Post concreto de vaga que cita entity resolution e identity matching como experiências relevantes para graph database engineer.",
-    "resumo": "Vaga híbrida de Lead Data/Graph Database Engineer com requisito de experiência em entity resolution, identity matching e integração de múltiplas fontes.",
-    "confianca": 0.9,
-    "requisitos": {
-      "obrigatorios": [
-        "Neo4j",
-        "Amazon Neptune",
-        "Cypher",
-        "Gremlin",
-        "SQL",
-        "Python",
-        "Java",
-        "Scala",
-        "ETL"
-      ],
-      "desejaveis": [
-        "Spark",
-        "Databricks",
-        "Entity Resolution",
-        "Embeddings",
-        "LLMs",
-        "Docker",
-        "Kubernetes",
-        "Terraform",
-        "GraphQL",
-        "REST"
-      ]
-    },
-    "senioridade": "pleno",
-    "modalidade": "hibrido",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
-      "cidades": [
-        "Richardson",
-        "Dunwoody",
-        "Tempe",
-        "Bloomington"
-      ]
-    },
-    "patrocina_visto": false,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "nao_informado",
-    "foco_er": 0.3,
-    "encaixe": 0.02,
-    "compat_detalhe": {
-      "habilidades": 30,
-      "senioridade": 60,
-      "local": 8,
-      "ingles": 100,
-      "foco": 90,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "hibrido em United States, sem patrocínio de visto",
-      "faltam": [
-        "Neo4j",
-        "Amazon Neptune",
-        "Cypher",
-        "Gremlin",
-        "Java",
-        "Scala"
-      ],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-24",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true
   },
   {
     "tipo": "vaga",
@@ -6167,7 +6569,7 @@
       "local": 12,
       "ingles": 85,
       "foco": 90,
-      "senioridade_txt": "pede 8+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 8+ anos (você tem 3)",
       "local_txt": "remoto só para United States: exige autorização de trabalho lá",
       "faltam": [],
       "parciais": [
@@ -6176,7 +6578,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -6230,7 +6632,7 @@
       "estimado": false
     },
     "desde": "2026-11-22",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -6289,7 +6691,7 @@
       "estimado": false
     },
     "desde": "2026-11-17",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-12",
@@ -6361,7 +6763,7 @@
       "local": 8,
       "ingles": 100,
       "foco": 88,
-      "senioridade_txt": "pede 6+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 6+ anos (você tem 3)",
       "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
         "AWS",
@@ -6379,7 +6781,7 @@
       "estimado": false
     },
     "desde": "2026-11-16",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-13",
@@ -6454,7 +6856,7 @@
       "estimado": false
     },
     "desde": "2026-11-16",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-14",
@@ -6507,7 +6909,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 90,
-      "senioridade_txt": "pede 6+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 6+ anos (você tem 3)",
       "local_txt": "em Reino Unido, sem patrocínio de visto",
       "faltam": [
         "TypeScript",
@@ -6523,7 +6925,7 @@
       "estimado": false
     },
     "desde": "2026-11-15",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-12",
@@ -6585,7 +6987,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 98,
-      "senioridade_txt": "pede 10+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 10+ anos (você tem 3)",
       "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
         "PyTorch",
@@ -6598,7 +7000,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -6652,7 +7054,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 97,
-      "senioridade_txt": "pede 10+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 10+ anos (você tem 3)",
       "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
         "PyTorch"
@@ -6661,7 +7063,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -6736,153 +7138,12 @@
       "estimado": false
     },
     "desde": "2026-11-12",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-16",
     "local": "Londres, Inglaterra, Reino Unido",
     "empresa": "Bain & Company"
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Founding Data Engineer, Pricing and Comps",
-    "url": "https://himalayas.app/companies/clera/jobs/founding-data-engineer-pricing-and-comps-8142192912",
-    "empresa": "Clera",
-    "local": "Remoto · United States",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-11-07",
-    "score": 3,
-    "juiz": "anthropic",
-    "motivo": "Vaga de data engineer focada em entity resolution (matching de listing inconsistentes), design de sistemas de resolução de entidades e data quality em pipeline de dados de marketplace.",
-    "resumo": "Vaga de founding data engineer em marketplace que requer construir pipelines de ingestão de dados de vendas e sistemas de entity resolution para unificar listagens inconsistentes em vendas comparáveis confiáveis, com foco em data quality e matching de itens.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "SQL",
-        "dbt",
-        "Airflow",
-        "Dagster",
-        "Spark",
-        "Entity Resolution",
-        "Record Linkage"
-      ],
-      "desejaveis": [
-        "Pricing intelligence",
-        "Third-party data licensing"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "hibrido",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "United States"
-      ],
-      "cidades": [
-        "New York"
-      ]
-    },
-    "patrocina_visto": false,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.6,
-    "encaixe": 0.02,
-    "compat_detalhe": {
-      "habilidades": 43,
-      "senioridade": 60,
-      "local": 8,
-      "ingles": 85,
-      "foco": 94,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "hibrido em United States, sem patrocínio de visto",
-      "faltam": [
-        "dbt",
-        "Dagster"
-      ],
-      "parciais": [
-        "SQL",
-        "Airflow"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-08",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Software Engineer - Identity Resolution",
-    "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-identity-resolution-at-acxiom-4487284849",
-    "data": "Nov 4, 2026",
-    "fonte": "LinkedIn Jobs",
-    "score": 17,
-    "juiz": "anthropic",
-    "motivo": "Vaga de engenheiro sênior com foco explícito em Identity Resolution, Entity Resolution, MDM e record linkage como responsabilidades centrais.",
-    "resumo": "Vaga de Senior Software Engineer especializada em Identity Resolution, Entity Resolution, Customer 360, Master Data Management e record linkage.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "Java",
-        "Python",
-        "Scala",
-        "Spark",
-        "SQL",
-        "AWS",
-        "Databricks",
-        "Entity Resolution",
-        "Record Linkage"
-      ],
-      "desejaveis": [
-        "Docker",
-        "Kubernetes",
-        "Terraform",
-        "CloudFormation",
-        "Grafana",
-        "Graph Databases"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "nao_informado",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 1,
-    "encaixe": 0.02,
-    "compat_detalhe": {
-      "habilidades": 40,
-      "senioridade": 60,
-      "local": 8,
-      "ingles": 85,
-      "foco": 100,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "em United States, sem patrocínio de visto",
-      "faltam": [
-        "Java",
-        "Scala",
-        "AWS",
-        "Databricks"
-      ],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-07",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-11",
-    "local": "Estados Unidos",
-    "empresa": "Acxiom"
   },
   {
     "tipo": "vaga",
@@ -6935,85 +7196,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Advanced Customer Engineer-Level 1",
-    "url": "https://job-boards.greenhouse.io/reltio/jobs/6237312004",
-    "empresa": "reltio",
-    "local": "Bangalore",
-    "fonte": "Greenhouse/reltio",
-    "publicada_em": "2026-11-03",
-    "score": 5,
-    "juiz": "anthropic",
-    "motivo": "Vaga em Reltio (plataforma MDM de entity matching e data governance) com foco em unificação de dados, harmonização e resolução de identidades em escala empresarial.",
-    "resumo": "Vaga de Advanced Customer Engineer na Reltio (SAP Company), plataforma de Master Data Management que harmoniza, unifica e governa dados fragmentados em tempo real para criar contexto de dados confiável e conectado para AI em escala empresarial.",
-    "confianca": 0.85,
-    "requisitos": {
-      "obrigatorios": [
-        "Master Data Management",
-        "NoSQL",
-        "Java",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Reltio",
-        "JavaScript",
-        "Bitbucket",
-        "SVN",
-        "API Design"
-      ],
-      "desejaveis": [
-        "OOP",
-        "Data Structures",
-        "Big Data"
-      ]
-    },
-    "senioridade": "pleno",
-    "modalidade": "nao_informado",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "India"
-      ],
-      "cidades": [
-        "Bangalore"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": 5,
-    "ingles": "nao_informado",
-    "foco_er": 0.4,
-    "encaixe": 0.02,
-    "compat_detalhe": {
-      "habilidades": 30,
-      "senioridade": 60,
-      "local": 8,
-      "ingles": 100,
-      "foco": 91,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "em India, sem patrocínio de visto",
-      "faltam": [
-        "Master Data Management",
-        "Java",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Reltio",
-        "JavaScript",
-        "API Design"
-      ],
-      "parciais": [
-        "Bitbucket",
-        "SVN"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-04",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -7073,11 +7256,11 @@
     "encaixe": 0.02,
     "compat_detalhe": {
       "habilidades": 41,
-      "senioridade": 40,
+      "senioridade": 60,
       "local": 8,
       "ingles": 85,
       "foco": 98,
-      "senioridade_txt": "pede 7+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 7+ anos (você tem 3)",
       "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
         "Informatica MDM (IDMC)"
@@ -7089,81 +7272,8 @@
       "estimado": false
     },
     "desde": "2026-11-03",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Data Scientist at Onit India — Pune Division, Maharashtra, India ...",
-    "url": "https://in.linkedin.com/jobs/view/data-scientist-at-onit-india-4485343096",
-    "empresa": "Onit India",
-    "local": "Pune, Maharashtra, Índia",
-    "fonte": "Post · linkedin.com",
-    "social": true,
-    "publicada_em": "2026-11-12",
-    "score": 12,
-    "juiz": "anthropic",
-    "motivo": "Vaga concreta anunciando posição de Data Scientist com foco explícito em entity resolution, record linkage, deduplicação e MDM, competências centrais do leitor.",
-    "resumo": "Vaga de Data Scientist na Onit India (Pune) requer experiência prática em entity resolution, record linkage, deduplicação e master data management, com stack em SQL, Python, Spark e Databricks.",
-    "confianca": 0.92,
-    "requisitos": {
-      "obrigatorios": [
-        "SQL",
-        "Python",
-        "Databricks",
-        "Spark",
-        "Delta Lake",
-        "Entity Resolution",
-        "Record Linkage",
-        "Master Data Management",
-        "Applied Statistics"
-      ],
-      "desejaveis": [
-        "Ruby",
-        "Anonymisation",
-        "Benchmarking",
-        "Data Warehouse"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "nao_informado",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "India"
-      ],
-      "cidades": [
-        "Pune"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": 7,
-    "ingles": "nao_informado",
-    "foco_er": 0.5,
-    "encaixe": 0.02,
-    "compat_detalhe": {
-      "habilidades": 59,
-      "senioridade": 40,
-      "local": 8,
-      "ingles": 100,
-      "foco": 92,
-      "senioridade_txt": "pede 7+ anos (você tem 2.9)",
-      "local_txt": "em India, sem patrocínio de visto",
-      "faltam": [
-        "Databricks",
-        "Master Data Management"
-      ],
-      "parciais": [
-        "SQL",
-        "Delta Lake"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-01",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true
   },
   {
     "tipo": "vaga",
@@ -7214,11 +7324,11 @@
     "encaixe": 0.02,
     "compat_detalhe": {
       "habilidades": 5,
-      "senioridade": 60,
+      "senioridade": 80,
       "local": 8,
       "ingles": 100,
       "foco": 96,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
       "local_txt": "em India, sem patrocínio de visto",
       "faltam": [
         "CDP",
@@ -7235,7 +7345,7 @@
       "estimado": false
     },
     "desde": "2026-10-24",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-19",
@@ -7294,7 +7404,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 100,
-      "senioridade_txt": "pede 10+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 10+ anos (você tem 3)",
       "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
         "Java",
@@ -7313,7 +7423,7 @@
       "estimado": false
     },
     "desde": "2026-10-21",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-19",
@@ -7369,7 +7479,7 @@
       "local": 8,
       "ingles": 100,
       "foco": 88,
-      "senioridade_txt": "pede 6+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 6+ anos (você tem 3)",
       "local_txt": "presencial em Israel, sem patrocínio de visto",
       "faltam": [
         "Go",
@@ -7382,7 +7492,7 @@
       "estimado": false
     },
     "desde": "2026-10-16",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-04",
@@ -7391,34 +7501,39 @@
   },
   {
     "tipo": "vaga",
-    "titulo": "Senior Data Modeler (Telco)",
-    "url": "https://himalayas.app/companies/techsa/jobs/senior-data-modeler-telco",
-    "empresa": "Techsa",
-    "local": "Remoto · United States",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-10-11",
+    "titulo": "Blood Cancer United hiring Senior Technical Lead Master Data Management ...",
+    "url": "https://www.linkedin.com/jobs/view/senior-technical-lead-master-data-management-at-blood-cancer-united-4481725143",
+    "empresa": "Blood Cancer United",
+    "local": "Estados Unidos",
+    "fonte": "Post · linkedin.com",
+    "social": true,
+    "publicada_em": "2026-11-12",
     "score": 4,
-    "motivo": "Vaga de Data Modeler em telco com foco em canonical entities, identity rules e data model de fontes, que são responsabilidades centrais de record linkage e entity resolution.",
-    "resumo": "Senior Data Modeler na Techsa responsável por possuir e entregar modelo de dados telco desde sistemas fonte até entidades canônicas, regras de identidade e definições de atributos. Requer 7+ anos de experiência e trabalho com stakeholders em descoberta de dados.",
-    "confianca": 0.85,
+    "juiz": "groq",
+    "motivo": "Cargo de Senior Technical Lead em MDM inclui configuração e operação diária de master data, implicando matching.",
+    "resumo": "O líder técnico será responsável pela configuração funcional e operação diária do Master Data Management da Blood Cancer United.",
+    "confianca": 0.96,
     "requisitos": {
       "obrigatorios": [
         "SQL",
-        "TM Forum SID",
-        "eTOM",
-        "3GPP",
-        "CDR",
-        "Identity Resolution",
-        "Data Mapping"
+        "Master Data Management",
+        "Entity Resolution",
+        "Informatica MDM",
+        "Semarchy",
+        "Stibo STEP"
       ],
       "desejaveis": [
-        "Customer Data Platform",
-        "Single Customer View",
-        "Data Governance"
+        "Python",
+        "Power Query",
+        "Salesforce",
+        "Microsoft Dynamics 365",
+        "Snowflake",
+        "BigQuery",
+        "DAMA-DMBOK"
       ]
     },
     "senioridade": "senior",
-    "modalidade": "remoto",
+    "modalidade": null,
     "local_contratacao": {
       "escopo": "pais",
       "paises": [
@@ -7427,34 +7542,34 @@
       "cidades": []
     },
     "patrocina_visto": null,
-    "contratacao": "nao_informado",
+    "contratacao": "clt_ou_fulltime",
     "anos_experiencia_min": 7,
     "ingles": "fluente",
-    "foco_er": 0.5,
+    "foco_er": 0.8,
     "encaixe": 0.02,
     "compat_detalhe": {
-      "habilidades": 34,
-      "senioridade": 40,
-      "local": 12,
+      "habilidades": 24,
+      "senioridade": 60,
+      "local": 8,
       "ingles": 85,
-      "foco": 92,
-      "senioridade_txt": "pede 7+ anos (você tem 2.9)",
-      "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+      "foco": 97,
+      "senioridade_txt": "pede 7+ anos (você tem 3)",
+      "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
-        "TM Forum SID",
-        "eTOM",
-        "3GPP",
-        "CDR"
+        "Master Data Management",
+        "Informatica MDM",
+        "Semarchy",
+        "Stibo STEP"
       ],
       "parciais": [
-        "SQL",
-        "Data Mapping"
+        "SQL"
       ],
       "estimado": false
     },
-    "desde": "2026-10-15",
-    "verificada_em": "2026-12-13",
-    "nova": false
+    "desde": "2026-10-24",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true
   },
   {
     "tipo": "vaga",
@@ -7509,7 +7624,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 90,
-      "senioridade_txt": "pede 8+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 8+ anos (você tem 3)",
       "local_txt": "em Ireland, sem patrocínio de visto",
       "faltam": [
         "Java",
@@ -7527,7 +7642,7 @@
       "estimado": false
     },
     "desde": "2026-12-09",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -7581,7 +7696,7 @@
       "local": 8,
       "ingles": 100,
       "foco": 90,
-      "senioridade_txt": "pede 10+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 10+ anos (você tem 3)",
       "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
         "OWL",
@@ -7597,7 +7712,7 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -7661,65 +7776,9 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Head of Data and Artificial Intelligence - LinkedIn",
-    "url": "https://za.linkedin.com/jobs/view/head-of-data-and-artificial-intelligence-at-old-mutual-south-africa-4490717246",
-    "data": "Nov 13, 2026",
-    "fonte": "LinkedIn Jobs",
-    "score": 8,
-    "juiz": "anthropic",
-    "motivo": "Foco central em customer identity resolution, matching e golden record, com pipeline de dados e integração de arquitetura.",
-    "resumo": "Liderança em data e IA na LinkedIn com responsabilidade de construir identity resolution, matching e single customer view em arquitetura de dados batch/streaming com restrições de privacidade.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "Databricks"
-      ],
-      "desejaveis": []
-    },
-    "senioridade": "gerencia",
-    "modalidade": "nao_informado",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "South Africa"
-      ],
-      "cidades": [
-        "Pinelands"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": null,
-    "ingles": "fluente",
-    "foco_er": 0.4,
-    "encaixe": 0.01,
-    "compat_detalhe": {
-      "habilidades": 0,
-      "senioridade": 35,
-      "local": 8,
-      "ingles": 85,
-      "foco": 91,
-      "senioridade_txt": "nível gerencia",
-      "local_txt": "em South Africa, sem patrocínio de visto",
-      "faltam": [
-        "Databricks"
-      ],
-      "parciais": [],
-      "estimado": false
-    },
-    "desde": "2026-11-17",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-14",
-    "local": "Pinelands, Cabo Ocidental, África do Sul",
-    "empresa": "Old Mutual South Africa"
   },
   {
     "tipo": "vaga",
@@ -7771,7 +7830,7 @@
       "local": 8,
       "ingles": 100,
       "foco": 90,
-      "senioridade_txt": "pede 8+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 8+ anos (você tem 3)",
       "local_txt": "em Spain, sem patrocínio de visto",
       "faltam": [
         "Microsoft Fabric",
@@ -7788,7 +7847,7 @@
       "estimado": false
     },
     "desde": "2026-11-12",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -7840,7 +7899,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 92,
-      "senioridade_txt": "pede 8+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 8+ anos (você tem 3)",
       "local_txt": "em Reino Unido, sem patrocínio de visto",
       "faltam": [
         "Java"
@@ -7849,7 +7908,7 @@
       "estimado": false
     },
     "desde": "2026-11-09",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -7907,7 +7966,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 94,
-      "senioridade_txt": "pede 8+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 8+ anos (você tem 3)",
       "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
         "Java",
@@ -7924,7 +7983,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -7981,7 +8040,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 94,
-      "senioridade_txt": "pede 12+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 12+ anos (você tem 3)",
       "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
         "Master Data Management",
@@ -7995,7 +8054,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -8087,7 +8146,7 @@
       "local": 8,
       "ingles": 85,
       "foco": 92,
-      "senioridade_txt": "pede 10+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 10+ anos (você tem 3)",
       "local_txt": "hibrido em United States, sem patrocínio de visto",
       "faltam": [
         "Master Data Management",
@@ -8102,79 +8161,7 @@
       "estimado": false
     },
     "desde": "2026-10-24",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Blood Cancer United hiring Senior Technical Lead Master Data Management ...",
-    "url": "https://www.linkedin.com/jobs/view/senior-technical-lead-master-data-management-at-blood-cancer-united-4481725143",
-    "empresa": "Blood Cancer United",
-    "local": "Estados Unidos",
-    "fonte": "Post · linkedin.com",
-    "social": true,
-    "publicada_em": "2026-11-12",
-    "score": 4,
-    "juiz": "groq",
-    "motivo": "Cargo de Senior Technical Lead em MDM inclui configuração e operação diária de master data, implicando matching.",
-    "resumo": "O líder técnico será responsável pela configuração funcional e operação diária do Master Data Management da Blood Cancer United.",
-    "confianca": 0.96,
-    "requisitos": {
-      "obrigatorios": [
-        "SQL",
-        "Master Data Management",
-        "Entity Resolution",
-        "Informatica MDM",
-        "Semarchy",
-        "Stibo STEP"
-      ],
-      "desejaveis": [
-        "Python",
-        "Power Query",
-        "Salesforce",
-        "Microsoft Dynamics 365",
-        "Snowflake",
-        "BigQuery",
-        "DAMA-DMBOK"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": null,
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 7,
-    "ingles": "fluente",
-    "foco_er": 0.8,
-    "encaixe": 0.01,
-    "compat_detalhe": {
-      "habilidades": 24,
-      "senioridade": 40,
-      "local": 8,
-      "ingles": 85,
-      "foco": 97,
-      "senioridade_txt": "pede 7+ anos (você tem 2.9)",
-      "local_txt": "em United States, sem patrocínio de visto",
-      "faltam": [
-        "Master Data Management",
-        "Informatica MDM",
-        "Semarchy",
-        "Stibo STEP"
-      ],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-10-24",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   }

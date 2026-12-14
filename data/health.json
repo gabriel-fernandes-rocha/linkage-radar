@@ -1,5 +1,5 @@
 {
- "data": "2026-12-13",
+ "data": "2026-12-14",
  "status": "problema",
  "checks": [
   {
@@ -11,28 +11,33 @@
    "status": "problema",
    "nome": "Etapa com erro (a coleta continuou)",
    "detalhe": "brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File \"/home/runner/work/linkage-radar/linkage"
+  },
+  {
+   "status": "atencao",
+   "nome": "LinkedIn logado",
+   "detalhe": "sem varredura com sucesso há 4 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
   }
  ],
  "fontes": {
   "jobs/adzuna": 0,
   "jobs/remoteok": 100,
   "jobs/remotive": 180,
-  "jobs/greenhouse": 1259,
+  "jobs/greenhouse": 1257,
   "jobs/lever": 309,
   "jobs/ashby": 58,
   "jobs/hn_who_is_hiring": 2,
-  "jobs/serpapi_google_jobs": 1,
-  "jobs/gupy": 160,
+  "jobs/serpapi_google_jobs": 10,
+  "jobs/gupy": 155,
   "jobs/himalayas": 97,
   "jobs/jobicy": 150,
   "jobs/workable": 280,
-  "jobs/weworkremotely": 906,
+  "jobs/weworkremotely": 919,
   "jobs/social_posts": 0,
-  "jobs/linkedin_guest": 35,
-  "papers/arxiv": 5,
+  "jobs/linkedin_guest": 34,
+  "papers/arxiv": 6,
   "papers/openalex": 175,
-  "linkedin/posts": 7,
-  "network/perfis": 5
+  "linkedin/posts": 10,
+  "network/perfis": 8
  },
  "falhas": [
   "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)",

@@ -44,7 +44,7 @@
       "local": 100,
       "ingles": 85,
       "foco": 85,
-      "senioridade_txt": "pede 3+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 3+ anos (você tem 3)",
       "local_txt": "aceita candidatos do mundo todo",
       "faltam": [],
       "parciais": [
@@ -53,7 +53,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -119,7 +119,278 @@
       "estimado": false
     },
     "desde": "2026-11-05",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Data Engineer - Python ETL & Entity Resolution - Remote - Latin ...",
+    "url": "https://br.linkedin.com/jobs/view/senior-data-engineer-python-etl-entity-resolution-remote-latin-america-at-fullstack-4492228470",
+    "empresa": "FullStack",
+    "local": "Brasil",
+    "fonte": "LinkedIn Jobs (Brasil)",
+    "score": 6,
+    "categoria": "linkage",
+    "termos": [
+      "entity resolution",
+      "fuzzy matching",
+      "record linkage"
+    ],
+    "juiz": "anthropic",
+    "motivo": "Vaga sênior em Python com entity resolution, record linkage, fuzzy matching e deduplicação explícitos, além de modelagem em PostgreSQL.",
+    "resumo": "Vaga remota para Senior Data Engineer com foco em entity resolution, record linkage, fuzzy matching e deduplicação de registros em múltiplas fontes, incluindo modelagem em PostgreSQL para workloads operacionais e analíticos.",
+    "confianca": 0.95,
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "Python",
+        "SQL",
+        "PostgreSQL",
+        "record linkage",
+        "fuzzy matching",
+        "entity resolution"
+      ],
+      "desejaveis": [
+        "Databricks",
+        "Snowflake",
+        "Go",
+        "TypeScript",
+        "LLMs",
+        "embeddings",
+        "RAG"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "regiao",
+      "paises": [
+        "LATAM"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": false,
+    "contratacao": "contractor_global",
+    "anos_experiencia_min": 5,
+    "ingles": "intermediario",
+    "foco_er": 0.5,
+    "encaixe": 0.55,
+    "compat_detalhe": {
+      "habilidades": 60,
+      "senioridade": 80,
+      "local": 100,
+      "ingles": 100,
+      "foco": 92,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "remoto e aceita Brasil/LATAM",
+      "faltam": [
+        "PostgreSQL"
+      ],
+      "parciais": [
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-22",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "enriquecida": true,
+    "publicada_em": "2026-11-19"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "AI Senior Engineer - Graph",
+    "url": "https://himalayas.app/companies/able-co/jobs/ai-senior-engineer-graph",
+    "empresa": "Able",
+    "local": "Remoto · Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Cuba, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Trinidad and Tobago, Uruguay, Venezuela",
+    "fonte": "Himalayas",
+    "publicada_em": "2026-10-07",
+    "score": 2,
+    "categoria": "linkage",
+    "termos": [
+      "deduplication",
+      "entity resolution"
+    ],
+    "nao_verificado": true,
+    "motivo": "Vaga de AI Senior Engineer com Entity Resolution e Deduplication como requisitos centrais, pipelines de dados ETL e Neo4j; aceita candidatos do Brasil em regime remoto.",
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "Entity Resolution",
+        "Data Pipelines",
+        "Deduplication",
+        "Cypher",
+        "Python",
+        "Kafka",
+        "Neo4j",
+        "ETL",
+        "RAG"
+      ],
+      "desejaveis": []
+    },
+    "anos_experiencia_min": 4,
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "regiao",
+      "paises": [
+        "LATAM",
+        "Brasil"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "ingles": "fluente",
+    "foco_er": 0.25,
+    "requisitos_estimados": true,
+    "encaixe": 0.54,
+    "compat_detalhe": {
+      "habilidades": 56,
+      "senioridade": 100,
+      "local": 100,
+      "ingles": 85,
+      "foco": 89,
+      "senioridade_txt": "pede 4+ anos (você tem 3)",
+      "local_txt": "remoto e aceita Brasil/LATAM",
+      "faltam": [
+        "Cypher",
+        "Kafka",
+        "Neo4j",
+        "RAG"
+      ],
+      "parciais": [],
+      "estimado": true
+    },
+    "desde": "2026-10-16",
+    "verificada_em": "2026-12-14",
+    "nova": false,
+    "juiz": "anthropic",
+    "resumo": "Able busca AI Senior Engineer remoto em graph databases com expertise em entity resolution, deduplicação, pipelines de dados, Neo4j, Python e Kafka. Inclui tecnologias como RAG e Cypher para soluções de identidade e linkedage.",
+    "confianca": 0.9
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Data Engineer (Databricks & Informatica Data Quality) - Remote Work | REF#312357",
+    "url": "https://www.linkedin.com/jobs/view/4500096130",
+    "empresa": "BairesDev",
+    "local": "Brasil",
+    "fonte": "LinkedIn Jobs (Brasil)",
+    "publicada_em": "2026-12-08",
+    "score": 0,
+    "categoria": "integracao",
+    "termos": [
+      "data quality"
+    ],
+    "juiz": "anthropic",
+    "motivo": "Data Engineer com Databricks e Informatica Data Quality: desenvolvimento de pipelines com qualidade de dados como core, ingestão de múltiplas fontes, regras de validação (completeness, accuracy, consistency) e profiling de datasets para anomalias.",
+    "resumo": "Data Engineer que desenvolve pipelines lakehouse com qualidade de dados embarcada, validação de múltiplas fontes, regras de completeness/accuracy/consistency e profiling para detectar anomalias.",
+    "confianca": 0.9,
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "Databricks",
+        "Informatica Data Quality",
+        "SQL",
+        "Python",
+        "Spark"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "pleno",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "global",
+      "paises": [],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 4,
+    "ingles": "fluente",
+    "foco_er": 0.1,
+    "encaixe": 0.54,
+    "compat_detalhe": {
+      "habilidades": 60,
+      "senioridade": 100,
+      "local": 100,
+      "ingles": 85,
+      "foco": 86,
+      "senioridade_txt": "pede 4+ anos (você tem 3)",
+      "local_txt": "aceita candidatos do mundo todo",
+      "faltam": [
+        "Databricks"
+      ],
+      "parciais": [
+        "Informatica Data Quality",
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-09",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Data Engineer (Databricks & Informatica Data Quality) - Remote Work | REF#310970",
+    "url": "https://www.linkedin.com/jobs/view/4491709566",
+    "empresa": "BairesDev",
+    "local": "Rio de Janeiro e Região",
+    "fonte": "LinkedIn Jobs (Brasil)",
+    "publicada_em": "2026-11-17",
+    "score": 0,
+    "categoria": "integracao",
+    "termos": [
+      "data quality"
+    ],
+    "juiz": "anthropic",
+    "motivo": "Vaga de engenheiro de dados focada em pipelines de ingestão e transformação de múltiplas fontes com data quality embarcada, definição de regras de qualidade e detecção de anomalias.",
+    "resumo": "Data Engineer que constrói lakehouse pipelines com ingestão de múltiplas fontes, define regras de qualidade para completude e consistência, e embarca validações em workflows com Databricks e Informatica.",
+    "confianca": 0.86,
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "Databricks",
+        "Informatica Data Quality",
+        "SQL",
+        "Spark",
+        "Python"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "pleno",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "global",
+      "paises": [],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "contractor_global",
+    "anos_experiencia_min": 4,
+    "ingles": "fluente",
+    "foco_er": 0.1,
+    "encaixe": 0.54,
+    "compat_detalhe": {
+      "habilidades": 60,
+      "senioridade": 100,
+      "local": 100,
+      "ingles": 85,
+      "foco": 86,
+      "senioridade_txt": "pede 4+ anos (você tem 3)",
+      "local_txt": "aceita candidatos do mundo todo",
+      "faltam": [
+        "Databricks"
+      ],
+      "parciais": [
+        "Informatica Data Quality",
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-19",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -139,7 +410,7 @@
       "fuzzy matching"
     ],
     "nao_verificado": true,
-    "motivo": "Vaga explicitamente exige Entity Resolution, Entity Matching, Fuzzy Matching, Deduplication e Amazon Neptune; alinha-se perfeitamente com a especialidade de record linkage e resolução de entidades.",
+    "motivo": "Vaga que explicita Entity Resolution, Entity Matching, fuzzy matching e Deduplication como requisitos principais; exatamente o escopo técnico do perfil do leitor.",
     "trilha": "brasil",
     "requisitos": {
       "obrigatorios": [
@@ -192,10 +463,10 @@
       "estimado": true
     },
     "desde": "2026-10-16",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "juiz": "anthropic",
-    "resumo": "CI&T contrata Master Data Developer com foco em Entity Resolution, Fuzzy Matching, Deduplication e graph databases (Neptune) para trabalho remoto no Brasil.",
+    "resumo": "CI&T contrata Master Data Developer remoto no Brasil especializado em entity resolution, entity matching, fuzzy matching e deduplicação com Amazon Neptune, Python e graph databases. Stack técnico totalmente alinhado ao perfil de record linkage.",
     "confianca": 0.95
   },
   {
@@ -260,7 +531,7 @@
       "estimado": false
     },
     "desde": "2026-11-06",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -322,7 +593,7 @@
       "estimado": false
     },
     "desde": "2026-11-20",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -379,131 +650,7 @@
       "estimado": false
     },
     "desde": "2026-12-10",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Data Engineer (Databricks & Informatica Data Quality) - Remote Work | REF#312357",
-    "url": "https://www.linkedin.com/jobs/view/4500096130",
-    "empresa": "BairesDev",
-    "local": "Brasil",
-    "fonte": "LinkedIn Jobs (Brasil)",
-    "publicada_em": "2026-12-08",
-    "score": 0,
-    "categoria": "integracao",
-    "termos": [
-      "data quality"
-    ],
-    "juiz": "anthropic",
-    "motivo": "Data Engineer com Databricks e Informatica Data Quality: desenvolvimento de pipelines com qualidade de dados como core, ingestão de múltiplas fontes, regras de validação (completeness, accuracy, consistency) e profiling de datasets para anomalias.",
-    "resumo": "Data Engineer que desenvolve pipelines lakehouse com qualidade de dados embarcada, validação de múltiplas fontes, regras de completeness/accuracy/consistency e profiling para detectar anomalias.",
-    "confianca": 0.9,
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "Databricks",
-        "Informatica Data Quality",
-        "SQL",
-        "Python",
-        "Spark"
-      ],
-      "desejaveis": []
-    },
-    "senioridade": "pleno",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "global",
-      "paises": [],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": 4,
-    "ingles": "fluente",
-    "foco_er": 0.1,
-    "encaixe": 0.44,
-    "compat_detalhe": {
-      "habilidades": 60,
-      "senioridade": 80,
-      "local": 100,
-      "ingles": 85,
-      "foco": 86,
-      "senioridade_txt": "pede 4+ anos (você tem 2.9)",
-      "local_txt": "aceita candidatos do mundo todo",
-      "faltam": [
-        "Databricks"
-      ],
-      "parciais": [
-        "Informatica Data Quality",
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-12-09",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Data Engineer (Databricks & Informatica Data Quality) - Remote Work | REF#310970",
-    "url": "https://www.linkedin.com/jobs/view/4491709566",
-    "empresa": "BairesDev",
-    "local": "Rio de Janeiro e Região",
-    "fonte": "LinkedIn Jobs (Brasil)",
-    "publicada_em": "2026-11-17",
-    "score": 0,
-    "categoria": "integracao",
-    "termos": [
-      "data quality"
-    ],
-    "juiz": "anthropic",
-    "motivo": "Vaga de engenheiro de dados focada em pipelines de ingestão e transformação de múltiplas fontes com data quality embarcada, definição de regras de qualidade e detecção de anomalias.",
-    "resumo": "Data Engineer que constrói lakehouse pipelines com ingestão de múltiplas fontes, define regras de qualidade para completude e consistência, e embarca validações em workflows com Databricks e Informatica.",
-    "confianca": 0.86,
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "Databricks",
-        "Informatica Data Quality",
-        "SQL",
-        "Spark",
-        "Python"
-      ],
-      "desejaveis": []
-    },
-    "senioridade": "pleno",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "global",
-      "paises": [],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "contractor_global",
-    "anos_experiencia_min": 4,
-    "ingles": "fluente",
-    "foco_er": 0.1,
-    "encaixe": 0.44,
-    "compat_detalhe": {
-      "habilidades": 60,
-      "senioridade": 80,
-      "local": 100,
-      "ingles": 85,
-      "foco": 86,
-      "senioridade_txt": "pede 4+ anos (você tem 2.9)",
-      "local_txt": "aceita candidatos do mundo todo",
-      "faltam": [
-        "Databricks"
-      ],
-      "parciais": [
-        "Informatica Data Quality",
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-19",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -572,7 +719,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -626,156 +773,9 @@
       "estimado": false
     },
     "desde": "2026-11-12",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "AI Senior Engineer - Graph",
-    "url": "https://himalayas.app/companies/able-co/jobs/ai-senior-engineer-graph",
-    "empresa": "Able",
-    "local": "Remoto · Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Cuba, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Trinidad and Tobago, Uruguay, Venezuela",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-10-07",
-    "score": 2,
-    "categoria": "linkage",
-    "termos": [
-      "deduplication",
-      "entity resolution"
-    ],
-    "nao_verificado": true,
-    "motivo": "Vaga de AI Senior Engineer que explicitamente exige Entity Resolution, Deduplication e Data Pipelines; aceita Brasil entre múltiplos países da América Latina e Caribe.",
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "Entity Resolution",
-        "Data Pipelines",
-        "Deduplication",
-        "Cypher",
-        "Python",
-        "Kafka",
-        "Neo4j",
-        "ETL",
-        "RAG"
-      ],
-      "desejaveis": []
-    },
-    "anos_experiencia_min": 4,
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "regiao",
-      "paises": [
-        "LATAM",
-        "Brasil"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "ingles": "fluente",
-    "foco_er": 0.25,
-    "requisitos_estimados": true,
-    "encaixe": 0.43,
-    "compat_detalhe": {
-      "habilidades": 56,
-      "senioridade": 80,
-      "local": 100,
-      "ingles": 85,
-      "foco": 89,
-      "senioridade_txt": "pede 4+ anos (você tem 2.9)",
-      "local_txt": "remoto e aceita Brasil/LATAM",
-      "faltam": [
-        "Cypher",
-        "Kafka",
-        "Neo4j",
-        "RAG"
-      ],
-      "parciais": [],
-      "estimado": true
-    },
-    "desde": "2026-10-16",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "juiz": "anthropic",
-    "resumo": "Able contrata AI Senior Engineer especializado em Entity Resolution, Deduplication, Data Pipelines e Neo4j para trabalho remoto em operações na América Latina e Caribe, incluindo Brasil.",
-    "confianca": 0.85
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Senior Data Engineer - Python ETL & Entity Resolution - Remote - Latin ...",
-    "url": "https://br.linkedin.com/jobs/view/senior-data-engineer-python-etl-entity-resolution-remote-latin-america-at-fullstack-4492228470",
-    "empresa": "FullStack",
-    "local": "Brasil",
-    "fonte": "LinkedIn Jobs (Brasil)",
-    "score": 6,
-    "categoria": "linkage",
-    "termos": [
-      "entity resolution",
-      "fuzzy matching",
-      "record linkage"
-    ],
-    "juiz": "anthropic",
-    "motivo": "Vaga sênior em Python com entity resolution, record linkage, fuzzy matching e deduplicação explícitos, além de modelagem em PostgreSQL.",
-    "resumo": "Vaga remota para Senior Data Engineer com foco em entity resolution, record linkage, fuzzy matching e deduplicação de registros em múltiplas fontes, incluindo modelagem em PostgreSQL para workloads operacionais e analíticos.",
-    "confianca": 0.95,
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "Python",
-        "SQL",
-        "PostgreSQL",
-        "record linkage",
-        "fuzzy matching",
-        "entity resolution"
-      ],
-      "desejaveis": [
-        "Databricks",
-        "Snowflake",
-        "Go",
-        "TypeScript",
-        "LLMs",
-        "embeddings",
-        "RAG"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "regiao",
-      "paises": [
-        "LATAM"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": false,
-    "contratacao": "contractor_global",
-    "anos_experiencia_min": 5,
-    "ingles": "intermediario",
-    "foco_er": 0.5,
-    "encaixe": 0.41,
-    "compat_detalhe": {
-      "habilidades": 60,
-      "senioridade": 60,
-      "local": 100,
-      "ingles": 100,
-      "foco": 92,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "remoto e aceita Brasil/LATAM",
-      "faltam": [
-        "PostgreSQL"
-      ],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-22",
-    "verificada_em": "2026-12-13",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-19"
   },
   {
     "tipo": "vaga",
@@ -855,7 +855,7 @@
       "estimado": false
     },
     "desde": "2026-12-05",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -926,7 +926,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -994,7 +994,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true
   },
@@ -1063,7 +1063,7 @@
       "estimado": false
     },
     "desde": "2026-11-11",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1129,7 +1129,7 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1189,7 +1189,7 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1245,7 +1245,7 @@
       "local": 75,
       "ingles": 100,
       "foco": 85,
-      "senioridade_txt": "pede 3+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 3+ anos (você tem 3)",
       "local_txt": "modalidade não informada, no Brasil (talvez mudança de cidade)",
       "faltam": [
         "Power BI",
@@ -1258,7 +1258,7 @@
       "estimado": false
     },
     "desde": "2026-12-06",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1329,7 +1329,7 @@
       "estimado": false
     },
     "desde": "2026-12-02",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1384,7 +1384,7 @@
       "estimado": false
     },
     "desde": "2026-10-30",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1478,7 +1478,7 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-12"
@@ -1548,7 +1548,7 @@
       "estimado": false
     },
     "desde": "2026-12-11",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1608,7 +1608,7 @@
       "local": 85,
       "ingles": 85,
       "foco": 85,
-      "senioridade_txt": "pede 3+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 3+ anos (você tem 3)",
       "local_txt": "hibrido, no Brasil (talvez mudança de cidade)",
       "faltam": [
         "JavaScript",
@@ -1626,7 +1626,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1686,7 +1686,7 @@
       "local": 85,
       "ingles": 85,
       "foco": 85,
-      "senioridade_txt": "pede 3+ anos (você tem 2.9)",
+      "senioridade_txt": "pede 3+ anos (você tem 3)",
       "local_txt": "hibrido, no Brasil (talvez mudança de cidade)",
       "faltam": [
         "JavaScript",
@@ -1704,7 +1704,7 @@
       "estimado": false
     },
     "desde": "2026-11-26",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1792,7 +1792,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1859,7 +1859,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1930,7 +1930,7 @@
       "estimado": false
     },
     "desde": "2026-11-01",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -1994,7 +1994,7 @@
       "estimado": false
     },
     "desde": "2026-12-05",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2061,7 +2061,7 @@
       "estimado": false
     },
     "desde": "2026-11-28",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2135,7 +2135,7 @@
       "estimado": false
     },
     "desde": "2026-11-27",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2207,7 +2207,7 @@
       "estimado": false
     },
     "desde": "2026-11-08",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2296,7 +2296,7 @@
       "estimado": false
     },
     "desde": "2026-12-10",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2345,7 +2345,7 @@
       "estimado": false
     },
     "desde": "2026-10-29",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2417,7 +2417,86 @@
       "estimado": false
     },
     "desde": "2026-10-28",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "JD Edwards Data & ERP Consultant",
+    "url": "https://jobicy.com/jobs/161620-jd-edwards-data-erp-consultant",
+    "empresa": "Particle41",
+    "local": "Remoto · LATAM",
+    "fonte": "Jobicy",
+    "publicada_em": "2026-11-12",
+    "score": 1,
+    "categoria": "integracao",
+    "termos": [
+      "data migration",
+      "data quality"
+    ],
+    "juiz": "anthropic",
+    "motivo": "Vaga para consultor JD Edwards com foco explícito em extração de dados de ERP, construção de pipelines ETL/ELT, data mapping, limpeza de dados e reconciliação em implementações e migrações.",
+    "resumo": "Consultor JD Edwards na Particle41 responsável por extrair dados do ERP, construir pipelines de transformação, fazer mapeamento, limpeza e reconciliação para migrações e implementações.",
+    "confianca": 0.8,
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "JD Edwards",
+        "SQL",
+        "Oracle",
+        "SQL Server",
+        "DB2"
+      ],
+      "desejaveis": [
+        "Snowflake",
+        "Azure Data Factory",
+        "Databricks",
+        "AWS",
+        "Glue",
+        "Redshift",
+        "dbt",
+        "Power BI",
+        "Tableau",
+        "OBIEE",
+        "Python"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "regiao",
+      "paises": [
+        "LATAM"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "contractor_global",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0,
+    "encaixe": 0.3,
+    "compat_detalhe": {
+      "habilidades": 25,
+      "senioridade": 80,
+      "local": 100,
+      "ingles": 85,
+      "foco": 85,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "remoto e aceita Brasil/LATAM",
+      "faltam": [
+        "JD Edwards",
+        "DB2"
+      ],
+      "parciais": [
+        "SQL",
+        "Oracle",
+        "SQL Server"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2508,7 +2587,86 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Data Engineer – Legal Entity Platform (AWS / Snowflake) (102)",
+    "url": "https://himalayas.app/companies/opsbrasil-servicos-cloud-ltda/jobs/data-engineer-legal-entity-platform-aws-snowflake-102",
+    "empresa": "OpsBrasil Serviços Cloud LTDA",
+    "local": "Remoto · Brazil",
+    "fonte": "Himalayas",
+    "publicada_em": "2026-11-22",
+    "score": 2,
+    "categoria": "linkage",
+    "termos": [
+      "entity resolution",
+      "master data management"
+    ],
+    "juiz": "anthropic",
+    "motivo": "Vaga de engenheiro de dados com foco em resolução de entidades, entity ID único, fuzzy matching de nomes, e construção de grafo de propriedade determinístico: core do record linkage e entity resolution.",
+    "resumo": "Construir pipelines de ingestão em AWS/Snowflake e modelo de entidade unificado com ID único para plataforma de propriedade legal, incluindo fuzzy matching de nomes, grafo de propriedade point-in-time e cálculos determinísticos de propriedade econômica. Capturar linhagem e confiança de matches de IA com fila de revisão manual.",
+    "confianca": 0.95,
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "SQL",
+        "Python",
+        "AWS",
+        "Terraform",
+        "CloudFormation",
+        "Git",
+        "Entity Resolution",
+        "Master Data Management",
+        "Graph Data Modeling"
+      ],
+      "desejaveis": [
+        "Snowflake",
+        "Snowpipe",
+        "Neptune",
+        "Neo4j",
+        "Amazon Bedrock"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "United States"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "contractor_global",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0.5,
+    "encaixe": 0.29,
+    "compat_detalhe": {
+      "habilidades": 29,
+      "senioridade": 80,
+      "local": 85,
+      "ingles": 85,
+      "foco": 92,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "freelance/contractor (United States)",
+      "faltam": [
+        "AWS",
+        "Terraform",
+        "CloudFormation",
+        "Master Data Management"
+      ],
+      "parciais": [
+        "SQL",
+        "Git",
+        "Graph Data Modeling"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-11-24",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2568,7 +2726,7 @@
       "estimado": false
     },
     "desde": "2026-10-18",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2647,7 +2805,7 @@
       "estimado": false
     },
     "desde": "2026-12-11",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2707,7 +2865,7 @@
       "estimado": false
     },
     "desde": "2026-12-03",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -2779,8 +2937,161 @@
       "estimado": false
     },
     "desde": "2026-10-31",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Engenheiro de Software e Migração de Dados",
+    "url": "https://www.glassdoor.com.br/job-listing/engenheiro-de-software-e-migra%C3%A7%C3%A3o-de-dados-4solution-group-JV_KO0,42_KE43,58.htm?jl=1010330900029",
+    "empresa": "4Solution Group",
+    "local": "Brasil",
+    "fonte": "Google Jobs (Brasil)",
+    "publicada_em": "2026-11-19",
+    "score": 0,
+    "categoria": "integracao",
+    "termos": [
+      "migracao de dados"
+    ],
+    "juiz": "anthropic",
+    "motivo": "Vaga de engenheiro sênior com 5+ anos em migração de dados, SQL avançado e integração entre sistemas; migração e integração de dados entre plataformas estão dentro do escopo do tema.",
+    "resumo": "4Solution Group busca Engenheiro de Software Sênior para projeto de 3 meses em São Paulo com foco em migração de dados, operação de sites e integração com SQL Server e PostgreSQL. Contrato híbrido CLT.",
+    "confianca": 0.8,
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "HTML",
+        "JavaScript",
+        "CSS",
+        "XML",
+        "JSON",
+        "SQL",
+        "SQL Server",
+        "PostgreSQL",
+        "ASP.NET Core",
+        "MVC",
+        "APIs .NET",
+        "IIS"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "senior",
+    "modalidade": "hibrido",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "Brazil"
+      ],
+      "cidades": [
+        "São Paulo"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 5,
+    "ingles": "nao_informado",
+    "foco_er": 0,
+    "encaixe": 0.26,
+    "compat_detalhe": {
+      "habilidades": 17,
+      "senioridade": 80,
+      "local": 85,
+      "ingles": 100,
+      "foco": 85,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "hibrido, no Brasil (talvez mudança de cidade)",
+      "faltam": [
+        "HTML",
+        "JavaScript",
+        "CSS",
+        "PostgreSQL",
+        "ASP.NET Core",
+        "MVC",
+        "APIs .NET",
+        "IIS"
+      ],
+      "parciais": [
+        "XML",
+        "JSON",
+        "SQL",
+        "SQL Server"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-01",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Especialista em Tracking e Governança da Qualidade de Dados",
+    "url": "https://www.jobleads.com/br/job/especialista-em-tracking-e-governanca-da-qualidade-de-dados--brazil--e9d3c70fc4af1b7c4da93c389aa71ea96",
+    "empresa": "Auren Growth | Consultoria Executiva",
+    "local": "Brasil",
+    "fonte": "Google Jobs (Brasil)",
+    "publicada_em": "2026-12-08",
+    "score": 2,
+    "categoria": "linkage",
+    "termos": [
+      "deduplicacao"
+    ],
+    "juiz": "anthropic",
+    "motivo": "Vaga de governança e qualidade de dados com foco em tracking e instrumentação digital, áreas relacionadas a padronização e conformidade de dados cadastrais.",
+    "resumo": "Auren Growth busca especialista em arquitetura de tracking, instrumentação digital e governança da qualidade de dados para consultoria executiva. Responsável por assegurar rastreabilidade e conformidade de dados em iniciativas estratégicas.",
+    "confianca": 0.85,
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "Google Tag Manager",
+        "Google Analytics 4",
+        "JavaScript",
+        "JSON",
+        "SQL",
+        "BigQuery"
+      ],
+      "desejaveis": [
+        "Firebase",
+        "CDP"
+      ]
+    },
+    "senioridade": "nao_informado",
+    "modalidade": "nao_informado",
+    "local_contratacao": {
+      "escopo": "pais",
+      "paises": [
+        "Brasil"
+      ],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": null,
+    "ingles": "nao_informado",
+    "foco_er": 0.1,
+    "encaixe": 0.24,
+    "compat_detalhe": {
+      "habilidades": 12,
+      "senioridade": 85,
+      "local": 75,
+      "ingles": 100,
+      "foco": 86,
+      "senioridade_txt": "nível nao informado",
+      "local_txt": "modalidade não informada, no Brasil (talvez mudança de cidade)",
+      "faltam": [
+        "Google Tag Manager",
+        "Google Analytics 4",
+        "JavaScript",
+        "BigQuery"
+      ],
+      "parciais": [
+        "JSON",
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-14",
+    "verificada_em": "2026-12-14",
+    "nova": true
   },
   {
     "tipo": "vaga",
@@ -2846,201 +3157,116 @@
       "estimado": false
     },
     "desde": "2026-12-10",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
     "tipo": "vaga",
-    "titulo": "Data Engineer – Legal Entity Platform (AWS / Snowflake) (102)",
-    "url": "https://himalayas.app/companies/opsbrasil-servicos-cloud-ltda/jobs/data-engineer-legal-entity-platform-aws-snowflake-102",
-    "empresa": "OpsBrasil Serviços Cloud LTDA",
-    "local": "Remoto · Brazil",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-11-22",
+    "titulo": "Data Integration Engineer (Microsoft Fabric)",
+    "url": "https://www.linkedin.com/jobs/view/4495854493",
+    "empresa": "Applaudo",
+    "local": "Brasília, DF",
+    "fonte": "LinkedIn Jobs (Brasil)",
+    "publicada_em": "2026-11-27",
     "score": 2,
     "categoria": "linkage",
     "termos": [
-      "entity resolution",
-      "master data management"
+      "deduplication"
     ],
     "juiz": "anthropic",
-    "motivo": "Vaga de engenheiro de dados com foco em resolução de entidades, entity ID único, fuzzy matching de nomes, e construção de grafo de propriedade determinístico: core do record linkage e entity resolution.",
-    "resumo": "Construir pipelines de ingestão em AWS/Snowflake e modelo de entidade unificado com ID único para plataforma de propriedade legal, incluindo fuzzy matching de nomes, grafo de propriedade point-in-time e cálculos determinísticos de propriedade econômica. Capturar linhagem e confiança de matches de IA com fila de revisão manual.",
-    "confianca": 0.95,
+    "motivo": "Vaga de engenheiro de dados em Brasília com foco em pipelines de integração, transformação, reconciliação de dados, qualidade de dados e processamento incremental com Spark e Delta Lake, competências centrais para entity resolution.",
+    "resumo": "Aplaudo busca Data Integration Engineer com 5+ anos em Brasília para construir pipelines confiáveis em Microsoft Fabric, com experiência em PySpark, SQL, Delta Lake MERGE e qualidade de dados em ambientes de produção.",
+    "confianca": 0.85,
     "trilha": "brasil",
     "requisitos": {
       "obrigatorios": [
+        "Microsoft Fabric",
+        "Spark",
         "SQL",
-        "Python",
-        "AWS",
-        "Terraform",
-        "CloudFormation",
+        "Delta Lake",
+        "CDC",
         "Git",
-        "Entity Resolution",
-        "Master Data Management",
-        "Graph Data Modeling"
+        "CI/CD",
+        "Azure DevOps"
       ],
       "desejaveis": [
-        "Snowflake",
-        "Snowpipe",
-        "Neptune",
-        "Neo4j",
-        "Amazon Bedrock"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "United States"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "contractor_global",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.5,
-    "encaixe": 0.22,
-    "compat_detalhe": {
-      "habilidades": 29,
-      "senioridade": 60,
-      "local": 85,
-      "ingles": 85,
-      "foco": 92,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "freelance/contractor (United States)",
-      "faltam": [
-        "AWS",
-        "Terraform",
-        "CloudFormation",
-        "Master Data Management"
-      ],
-      "parciais": [
-        "SQL",
-        "Git",
-        "Graph Data Modeling"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-24",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "JD Edwards Data & ERP Consultant",
-    "url": "https://jobicy.com/jobs/161620-jd-edwards-data-erp-consultant",
-    "empresa": "Particle41",
-    "local": "Remoto · LATAM",
-    "fonte": "Jobicy",
-    "publicada_em": "2026-11-12",
-    "score": 1,
-    "categoria": "integracao",
-    "termos": [
-      "data migration",
-      "data quality"
-    ],
-    "juiz": "anthropic",
-    "motivo": "Vaga para consultor JD Edwards com foco explícito em extração de dados de ERP, construção de pipelines ETL/ELT, data mapping, limpeza de dados e reconciliação em implementações e migrações.",
-    "resumo": "Consultor JD Edwards na Particle41 responsável por extrair dados do ERP, construir pipelines de transformação, fazer mapeamento, limpeza e reconciliação para migrações e implementações.",
-    "confianca": 0.8,
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "JD Edwards",
-        "SQL",
-        "Oracle",
+        "Oracle GoldenGate",
         "SQL Server",
-        "DB2"
-      ],
-      "desejaveis": [
-        "Snowflake",
-        "Azure Data Factory",
-        "Databricks",
-        "AWS",
-        "Glue",
-        "Redshift",
-        "dbt",
-        "Power BI",
-        "Tableau",
-        "OBIEE",
-        "Python"
+        "MongoDB",
+        "Azure AI Document Intelligence",
+        "Azure AI Search",
+        "Azure"
       ]
     },
-    "senioridade": "senior",
-    "modalidade": "remoto",
+    "senioridade": "pleno",
+    "modalidade": "nao_informado",
     "local_contratacao": {
-      "escopo": "regiao",
-      "paises": [
-        "LATAM"
-      ],
+      "escopo": "nao_informado",
+      "paises": [],
       "cidades": []
     },
     "patrocina_visto": null,
-    "contratacao": "contractor_global",
+    "contratacao": "nao_informado",
     "anos_experiencia_min": 5,
-    "ingles": "fluente",
+    "ingles": "intermediario",
     "foco_er": 0,
-    "encaixe": 0.22,
+    "encaixe": 0.23,
     "compat_detalhe": {
-      "habilidades": 25,
-      "senioridade": 60,
-      "local": 100,
-      "ingles": 85,
+      "habilidades": 32,
+      "senioridade": 80,
+      "local": 60,
+      "ingles": 100,
       "foco": 85,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "remoto e aceita Brasil/LATAM",
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "local de contratação não informado",
       "faltam": [
-        "JD Edwards",
-        "DB2"
+        "Microsoft Fabric",
+        "CI/CD",
+        "Azure DevOps"
       ],
       "parciais": [
         "SQL",
-        "Oracle",
-        "SQL Server"
+        "Delta Lake",
+        "CDC",
+        "Git"
       ],
       "estimado": false
     },
-    "desde": "2026-11-13",
-    "verificada_em": "2026-12-13",
+    "desde": "2026-11-28",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
     "tipo": "vaga",
-    "titulo": "Engenheiro de Software e Migração de Dados",
-    "url": "https://www.glassdoor.com.br/job-listing/engenheiro-de-software-e-migra%C3%A7%C3%A3o-de-dados-4solution-group-JV_KO0,42_KE43,58.htm?jl=1010330900029",
-    "empresa": "4Solution Group",
-    "local": "Brasil",
-    "fonte": "Google Jobs (Brasil)",
-    "publicada_em": "2026-11-19",
-    "score": 0,
+    "titulo": "Especialista Master Data",
+    "url": "https://www.linkedin.com/jobs/view/4490472800",
+    "empresa": "Caldic LATAM",
+    "local": "São Paulo, SP",
+    "fonte": "LinkedIn Jobs (Brasil)",
+    "publicada_em": "2026-11-17",
+    "score": 2,
     "categoria": "integracao",
     "termos": [
-      "migracao de dados"
+      "data cleansing",
+      "mapeamento de dados",
+      "padronizacao de dados"
     ],
     "juiz": "anthropic",
-    "motivo": "Vaga de engenheiro sênior com 5+ anos em migração de dados, SQL avançado e integração entre sistemas; migração e integração de dados entre plataformas estão dentro do escopo do tema.",
-    "resumo": "4Solution Group busca Engenheiro de Software Sênior para projeto de 3 meses em São Paulo com foco em migração de dados, operação de sites e integração com SQL Server e PostgreSQL. Contrato híbrido CLT.",
-    "confianca": 0.8,
+    "motivo": "Vaga de Master Data com foco em padronização, limpeza, mapeamento de dados e regras de negócio para deduplicação e qualidade de cadastros em nível LATAM.",
+    "resumo": "Especialista responsável pela operacionalização e otimização de processos de cadastros de clientes, fornecedores e materiais com foco em data cleansing, mapeamento de dados e mitigação de redundância através de padronização e automação.",
+    "confianca": 0.85,
     "trilha": "brasil",
     "requisitos": {
       "obrigatorios": [
-        "HTML",
-        "JavaScript",
-        "CSS",
-        "XML",
-        "JSON",
-        "SQL",
-        "SQL Server",
-        "PostgreSQL",
-        "ASP.NET Core",
-        "MVC",
-        "APIs .NET",
-        "IIS"
+        "SAP S/4HANA",
+        "Master Data Management",
+        "Power BI",
+        "SQL"
       ],
-      "desejaveis": []
+      "desejaveis": [
+        "Salesforce",
+        "DAMA-DMBOK"
+      ]
     },
     "senioridade": "senior",
     "modalidade": "hibrido",
@@ -3054,39 +3280,115 @@
       ]
     },
     "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
+    "contratacao": "nao_informado",
     "anos_experiencia_min": 5,
-    "ingles": "nao_informado",
-    "foco_er": 0,
-    "encaixe": 0.2,
+    "ingles": "fluente",
+    "foco_er": 0.1,
+    "encaixe": 0.23,
     "compat_detalhe": {
-      "habilidades": 17,
-      "senioridade": 60,
+      "habilidades": 16,
+      "senioridade": 80,
       "local": 85,
-      "ingles": 100,
-      "foco": 85,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
+      "ingles": 85,
+      "foco": 86,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
       "local_txt": "hibrido, no Brasil (talvez mudança de cidade)",
       "faltam": [
-        "HTML",
-        "JavaScript",
-        "CSS",
-        "PostgreSQL",
-        "ASP.NET Core",
-        "MVC",
-        "APIs .NET",
-        "IIS"
+        "SAP S/4HANA",
+        "Master Data Management",
+        "Power BI"
       ],
       "parciais": [
-        "XML",
-        "JSON",
-        "SQL",
-        "SQL Server"
+        "SQL"
       ],
       "estimado": false
     },
-    "desde": "2026-12-01",
-    "verificada_em": "2026-12-13",
+    "desde": "2026-11-19",
+    "verificada_em": "2026-12-14",
+    "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Especialista Master Data",
+    "url": "https://br.trabajo.org/emprego-4037-fdd95d8c0a3ab2320bf9c7a73ae6ca1f",
+    "empresa": "Caldic",
+    "local": "Brasil",
+    "fonte": "Google Jobs (Brasil)",
+    "publicada_em": "2026-11-15",
+    "score": 2,
+    "categoria": "integracao",
+    "termos": [
+      "data cleansing",
+      "mapeamento de dados",
+      "padronizacao de dados"
+    ],
+    "juiz": "anthropic",
+    "motivo": "Vaga de Master Data que inclui data cleansing, data mapping, padronização, mitigação de redundância (deduplicação implícita) e regras de negócio para cadastros em nível LATAM, alinhada com integração e qualidade de dados cadastrais.",
+    "resumo": "Especialista Master Data responsável por operacionalização, padronização e automatização de cadastros de clientes, fornecedores e materiais com foco em data cleansing, deduplicação e integridade de dados.",
+    "confianca": 0.92,
+    "trilha": "brasil",
+    "requisitos": {
+      "obrigatorios": [
+        "SAP S/4HANA",
+        "SAP MM",
+        "SAP SD",
+        "Master Data Management",
+        "LSMW",
+        "Migration Cockpit",
+        "Salesforce",
+        "DAMA-DMBOK",
+        "Power BI",
+        "SQL"
+      ],
+      "desejaveis": [
+        "DMBOK",
+        "SAP",
+        "Espanhol intermediário"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "hibrido",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "Brazil"
+      ],
+      "cidades": [
+        "São Paulo"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 5,
+    "ingles": "fluente",
+    "foco_er": 0.2,
+    "encaixe": 0.22,
+    "compat_detalhe": {
+      "habilidades": 12,
+      "senioridade": 80,
+      "local": 85,
+      "ingles": 85,
+      "foco": 88,
+      "senioridade_txt": "pede 5+ anos (você tem 3)",
+      "local_txt": "hibrido, no Brasil (talvez mudança de cidade)",
+      "faltam": [
+        "SAP S/4HANA",
+        "SAP MM",
+        "SAP SD",
+        "Master Data Management",
+        "LSMW",
+        "Migration Cockpit",
+        "Salesforce",
+        "Power BI"
+      ],
+      "parciais": [
+        "DAMA-DMBOK",
+        "SQL"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-09",
+    "verificada_em": "2026-12-14",
     "nova": false
   },
   {
@@ -3161,238 +3463,7 @@
       "estimado": false
     },
     "desde": "2026-10-30",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Data Integration Engineer (Microsoft Fabric)",
-    "url": "https://www.linkedin.com/jobs/view/4495854493",
-    "empresa": "Applaudo",
-    "local": "Brasília, DF",
-    "fonte": "LinkedIn Jobs (Brasil)",
-    "publicada_em": "2026-11-27",
-    "score": 2,
-    "categoria": "linkage",
-    "termos": [
-      "deduplication"
-    ],
-    "juiz": "anthropic",
-    "motivo": "Vaga de engenheiro de dados em Brasília com foco em pipelines de integração, transformação, reconciliação de dados, qualidade de dados e processamento incremental com Spark e Delta Lake, competências centrais para entity resolution.",
-    "resumo": "Aplaudo busca Data Integration Engineer com 5+ anos em Brasília para construir pipelines confiáveis em Microsoft Fabric, com experiência em PySpark, SQL, Delta Lake MERGE e qualidade de dados em ambientes de produção.",
-    "confianca": 0.85,
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "Microsoft Fabric",
-        "Spark",
-        "SQL",
-        "Delta Lake",
-        "CDC",
-        "Git",
-        "CI/CD",
-        "Azure DevOps"
-      ],
-      "desejaveis": [
-        "Oracle GoldenGate",
-        "SQL Server",
-        "MongoDB",
-        "Azure AI Document Intelligence",
-        "Azure AI Search",
-        "Azure"
-      ]
-    },
-    "senioridade": "pleno",
-    "modalidade": "nao_informado",
-    "local_contratacao": {
-      "escopo": "nao_informado",
-      "paises": [],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": 5,
-    "ingles": "intermediario",
-    "foco_er": 0,
-    "encaixe": 0.17,
-    "compat_detalhe": {
-      "habilidades": 32,
-      "senioridade": 60,
-      "local": 60,
-      "ingles": 100,
-      "foco": 85,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "local de contratação não informado",
-      "faltam": [
-        "Microsoft Fabric",
-        "CI/CD",
-        "Azure DevOps"
-      ],
-      "parciais": [
-        "SQL",
-        "Delta Lake",
-        "CDC",
-        "Git"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-28",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Especialista Master Data",
-    "url": "https://www.linkedin.com/jobs/view/4490472800",
-    "empresa": "Caldic LATAM",
-    "local": "São Paulo, SP",
-    "fonte": "LinkedIn Jobs (Brasil)",
-    "publicada_em": "2026-11-17",
-    "score": 2,
-    "categoria": "integracao",
-    "termos": [
-      "data cleansing",
-      "mapeamento de dados",
-      "padronizacao de dados"
-    ],
-    "juiz": "anthropic",
-    "motivo": "Vaga de Master Data com foco em padronização, limpeza, mapeamento de dados e regras de negócio para deduplicação e qualidade de cadastros em nível LATAM.",
-    "resumo": "Especialista responsável pela operacionalização e otimização de processos de cadastros de clientes, fornecedores e materiais com foco em data cleansing, mapeamento de dados e mitigação de redundância através de padronização e automação.",
-    "confianca": 0.85,
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "SAP S/4HANA",
-        "Master Data Management",
-        "Power BI",
-        "SQL"
-      ],
-      "desejaveis": [
-        "Salesforce",
-        "DAMA-DMBOK"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "hibrido",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "Brazil"
-      ],
-      "cidades": [
-        "São Paulo"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.1,
-    "encaixe": 0.17,
-    "compat_detalhe": {
-      "habilidades": 16,
-      "senioridade": 60,
-      "local": 85,
-      "ingles": 85,
-      "foco": 86,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "hibrido, no Brasil (talvez mudança de cidade)",
-      "faltam": [
-        "SAP S/4HANA",
-        "Master Data Management",
-        "Power BI"
-      ],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-19",
-    "verificada_em": "2026-12-13",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Especialista Master Data",
-    "url": "https://br.trabajo.org/emprego-4037-fdd95d8c0a3ab2320bf9c7a73ae6ca1f",
-    "empresa": "Caldic",
-    "local": "Brasil",
-    "fonte": "Google Jobs (Brasil)",
-    "publicada_em": "2026-11-15",
-    "score": 2,
-    "categoria": "integracao",
-    "termos": [
-      "data cleansing",
-      "mapeamento de dados",
-      "padronizacao de dados"
-    ],
-    "juiz": "anthropic",
-    "motivo": "Vaga de Master Data que inclui data cleansing, data mapping, padronização, mitigação de redundância (deduplicação implícita) e regras de negócio para cadastros em nível LATAM, alinhada com integração e qualidade de dados cadastrais.",
-    "resumo": "Especialista Master Data responsável por operacionalização, padronização e automatização de cadastros de clientes, fornecedores e materiais com foco em data cleansing, deduplicação e integridade de dados.",
-    "confianca": 0.92,
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "SAP S/4HANA",
-        "SAP MM",
-        "SAP SD",
-        "Master Data Management",
-        "LSMW",
-        "Migration Cockpit",
-        "Salesforce",
-        "DAMA-DMBOK",
-        "Power BI",
-        "SQL"
-      ],
-      "desejaveis": [
-        "DMBOK",
-        "SAP",
-        "Espanhol intermediário"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "hibrido",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "Brazil"
-      ],
-      "cidades": [
-        "São Paulo"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": 5,
-    "ingles": "fluente",
-    "foco_er": 0.2,
-    "encaixe": 0.16,
-    "compat_detalhe": {
-      "habilidades": 12,
-      "senioridade": 60,
-      "local": 85,
-      "ingles": 85,
-      "foco": 88,
-      "senioridade_txt": "pede 5+ anos (você tem 2.9)",
-      "local_txt": "hibrido, no Brasil (talvez mudança de cidade)",
-      "faltam": [
-        "SAP S/4HANA",
-        "SAP MM",
-        "SAP SD",
-        "Master Data Management",
-        "LSMW",
-        "Migration Cockpit",
-        "Salesforce",
-        "Power BI"
-      ],
-      "parciais": [
-        "DAMA-DMBOK",
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-12-09",
-    "verificada_em": "2026-12-13",
+    "verificada_em": "2026-12-14",
     "nova": false
   }
 ]
