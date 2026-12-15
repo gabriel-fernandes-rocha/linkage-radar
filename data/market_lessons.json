@@ -1,5 +1,51 @@
 [
  {
+  "data": "2026-12-15",
+  "habilidade": "Hadoop",
+  "pct_vagas": 1,
+  "nivel_atual": "parcial",
+  "o_que_e": "Hadoop é um ecossistema de armazenamento e processamento distribuído composto principalmente por HDFS (sistema de arquivos distribuído), YARN (gerenciador de recursos) e MapReduce (modelo de processamento batch). Spark geralmente roda sobre esse ecossistema, usando HDFS como camada de armazenamento e YARN como orquestrador de recursos. Hoje em muitas empresas Hadoop convive ou foi substituído por object storage (S3, GCS) e Kubernetes, mas o conhecimento conceitual ainda é cobrado em vagas de plataformas de dados legadas ou híbridas.",
+  "por_que_pedem": "Vagas de Staff Software Engineer em Data Platform costumam lidar com infraestrutura legada ou híbrida onde Spark roda em clusters Hadoop on-premise (YARN + HDFS), especialmente em empresas grandes e reguladas como as de saúde. Pedem Hadoop como obrigatório porque esperam que o engenheiro entenda como o cluster é gerenciado, como dados são particionados fisicamente, como lidar com falhas de nó, permissões HDFS e tuning de YARN, não apenas escrever código Spark.",
+  "ponte_com_o_que_voce_sabe": "Você já usa Spark em produção com bilhões de registros, então os conceitos de particionamento, shuffle, paralelismo e otimização de jobs já fazem parte do seu dia a dia. A diferença é que Spark hoje você provavelmente roda sobre object storage ou Kubernetes; o que falta é entender a camada HDFS/YARN por baixo, que é mais sobre infraestrutura do que sobre lógica de dados. Isso é rápido de aprender porque é 'onde o Spark roda', não 'como processar dados'.",
+  "minimo_para_ficar_apto": [
+   "Saber explicar a arquitetura HDFS: NameNode, DataNode, blocos, replicação",
+   "Entender YARN: ResourceManager, NodeManager, filas de recursos, como Spark submete jobs via YARN",
+   "Saber rodar e configurar spark-submit com master yarn e entender client vs cluster mode",
+   "Conhecer comandos básicos de hdfs dfs (ls, put, get, du) e permissões",
+   "Entender diferenças entre HDFS e object storage (S3) no contexto de performance e custo",
+   "Saber o que é um cluster Hadoop gerenciado (EMR, Cloudera, HDInsight) e como isso difere de gerenciar HDFS puro"
+  ],
+  "plano_rapido": [
+   "2h: ler a documentação oficial do Apache Hadoop sobre HDFS Architecture e YARN Architecture",
+   "2h: montar um cluster local single-node com Docker (imagem oficial ou Cloudera QuickStart) e rodar hdfs dfs put/get",
+   "2h: rodar um job Spark existente seu apontando para esse HDFS local, usando --master yarn",
+   "1h: estudar diferenças práticas entre HDFS e S3 (consistência, latência, custo) para falar com segurança em entrevista",
+   "1h: revisar conceitos de tuning YARN (memória de executor, núcleos, filas) que já se relacionam com o que você sabe de Spark tuning"
+  ],
+  "mini_projeto": "Pegue um dos seus pipelines de record linkage em Spark e rode uma versão reduzida localmente sobre um cluster Hadoop single-node (via Docker), lendo os dados de entrada do HDFS em vez de disco local ou S3, documentando no README as diferenças de configuração e performance observadas.",
+  "como_colocar_no_curriculo": "Experiência com execução de pipelines Spark em clusters Hadoop (HDFS/YARN), incluindo configuração de spark-submit e otimização de recursos em ambientes distribuídos.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre client mode e cluster mode ao submeter um job Spark no YARN?",
+    "resposta": "No client mode o driver roda na máquina que fez o submit, fora do cluster, útil para debug interativo. No cluster mode o driver roda dentro de um container gerenciado pelo YARN no próprio cluster, mais usado em produção porque não depende da máquina local ficar ativa e reduz latência de rede entre driver e executores."
+   },
+   {
+    "pergunta": "Como o HDFS garante tolerância a falhas?",
+    "resposta": "Os arquivos são divididos em blocos (tipicamente 128MB) e cada bloco é replicado em múltiplos DataNodes, geralmente com fator de replicação 3. O NameNode mantém o metadado de onde cada bloco está e, se um DataNode falha, o sistema automaticamente re-replica os blocos afetados usando as cópias restantes."
+   },
+   {
+    "pergunta": "Quando você usaria HDFS em vez de object storage como S3 para um pipeline de dados?",
+    "resposta": "HDFS faz sentido quando há necessidade de baixíssima latência de leitura/escrita e processamento fortemente acoplado ao cluster de computação, como em cargas intensivas de I/O local. S3 é preferível quando se quer desacoplar armazenamento de computação, elasticidade de custo e durabilidade gerenciada, o que é mais comum hoje em arquiteturas cloud-native, inclusive nas que uso com Spark e Elasticsearch."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial do Apache Hadoop (HDFS Architecture Guide e YARN Architecture)",
+   "Documentação oficial do Apache Spark sobre Running Spark on YARN",
+   "Curso Big Data Essentials ou Hadoop Platform and Application Framework (Coursera, UC San Diego)",
+   "Cloudera Documentation sobre administração básica de cluster Hadoop"
+  ]
+ },
+ {
   "data": "2026-12-14",
   "habilidade": "Machine Learning",
   "pct_vagas": 3,

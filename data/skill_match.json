@@ -38,6 +38,11 @@
   "nivel": "nao",
   "nome": "ActiveVOS"
  },
+ "acxiom": {
+  "motivo": "plataforma de dados de marketing não mencionada",
+  "nivel": "nao",
+  "nome": "Acxiom"
+ },
  "address standardization": {
   "motivo": "Normaliza dados, mas não há foco específico em endereços.",
   "nivel": "parcial",
@@ -47,6 +52,11 @@
   "motivo": "sem evidência",
   "nivel": "nao",
   "nome": "Adobe"
+ },
+ "adobe experience cloud": {
+  "motivo": "sem evidência de uso",
+  "nivel": "nao",
+  "nome": "Adobe Experience Cloud"
  },
  "adobe real-time cdp": {
   "motivo": "sem evidência de uso de CDPs comerciais",
@@ -157,6 +167,11 @@
   "motivo": "sem evidência",
   "nivel": "nao",
   "nome": "Apache Jena"
+ },
+ "apache jena/fuseki": {
+  "motivo": "sem evidência de RDF/semantic web no currículo",
+  "nivel": "nao",
+  "nome": "Apache Jena/Fuseki"
  },
  "apex": {
   "motivo": "sem evidência no currículo",
@@ -993,6 +1008,11 @@
   "nivel": "tem",
   "nome": "Data Quality"
  },
+ "data quality frameworks": {
+  "motivo": "faz QA de matching, sem framework formal citado",
+  "nivel": "parcial",
+  "nome": "Data Quality Frameworks"
+ },
  "data quality management": {
   "motivo": "Fala de garantia de qualidade e dados ruidosos",
   "nivel": "parcial",
@@ -1022,6 +1042,11 @@
   "motivo": "QA de matching próximo a revisão de dados",
   "nivel": "parcial",
   "nome": "Data Review"
+ },
+ "data stewardship": {
+  "motivo": "próximo de MDM/governança, sem evidência direta",
+  "nivel": "parcial",
+  "nome": "Data Stewardship"
  },
  "data streams": {
   "motivo": "Só pipelines batch, não streams.",
@@ -1747,6 +1772,11 @@
   "motivo": "sem experiência em GCP",
   "nivel": "nao",
   "nome": "Google Cloud Pub/Sub"
+ },
+ "google marketing platform": {
+  "motivo": "sem evidência de uso",
+  "nivel": "nao",
+  "nome": "Google Marketing Platform"
  },
  "google tag manager": {
   "motivo": "sem evidência no currículo",
@@ -2528,6 +2558,11 @@
   "nivel": "tem",
   "nome": "Merging"
  },
+ "meta": {
+  "motivo": "sem evidência de uso",
+  "nivel": "nao",
+  "nome": "Meta"
+ },
  "metabase": {
   "motivo": "sem evidência de BI tool específica",
   "nivel": "nao",
@@ -2632,6 +2667,11 @@
   "motivo": "implícito em pipelines de dados estruturados",
   "nivel": "tem",
   "nome": "modelagem de dados"
+ },
+ "modelagem dimensional": {
+  "motivo": "DW/BI citados, modelagem não explícita",
+  "nivel": "parcial",
+  "nome": "Modelagem Dimensional"
  },
  "mongodb": {
   "motivo": "sem evidência de NoSQL documental",
@@ -2957,6 +2997,11 @@
   "motivo": "sem evidência",
   "nivel": "nao",
   "nome": "PMI-PBA"
+ },
+ "pmp": {
+  "motivo": "sem evidência de certificação/gestão de projetos",
+  "nivel": "nao",
+  "nome": "PMP"
  },
  "postgis": {
   "motivo": "sem evidência de extensão espacial de SQL",
@@ -3473,6 +3518,11 @@
   "nivel": "nao",
   "nome": "SAS"
  },
+ "sas viya/dataflux": {
+  "motivo": "sem uso de SAS, só stack open-source",
+  "nivel": "nao",
+  "nome": "SAS Viya/DataFlux"
+ },
  "scala": {
   "motivo": "sem evidência, usa Python no Spark",
   "nivel": "nao",
@@ -3622,6 +3672,11 @@
   "motivo": "Nenhum trabalho com modelos de linguagem pequeno",
   "nivel": "nao",
   "nome": "small language models"
+ },
+ "smt solvers": {
+  "motivo": "sem evidência de uso de solvers formais",
+  "nivel": "nao",
+  "nome": "SMT solvers"
  },
  "snomed ct": {
   "motivo": "sem evidência",
@@ -3863,6 +3918,11 @@
   "nivel": "parcial",
   "nome": "Taxonomy mapping"
  },
+ "tdd": {
+  "motivo": "sem menção a testes/TDD no currículo",
+  "nivel": "nao",
+  "nome": "TDD"
+ },
  "tealium": {
   "motivo": "sem evidência",
   "nivel": "nao",
@@ -4007,6 +4067,11 @@
   "motivo": "sem evidência de uso de bancos vetoriais",
   "nivel": "nao",
   "nome": "Vector store"
+ },
+ "veeva crm": {
+  "motivo": "ferramenta específica nunca usada",
+  "nivel": "nao",
+  "nome": "Veeva CRM"
  },
  "vertex ai": {
   "motivo": "sem evidência, só scikit-learn/Jupyter local",
