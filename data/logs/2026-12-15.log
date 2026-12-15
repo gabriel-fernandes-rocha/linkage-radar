@@ -87,3 +87,97 @@ INFO brasil: {'novas': 7, 'abertas': 52, 'arquivadas': 117, 'rede': {}}
 INFO saúde: problema (3 alertas)
 INFO OK → data/2026-12-15.json
 
+===== coleta 2026-12-15 19:26 =====
+INFO serpapi: 75 restantes no mês; orçamento de hoje = 6 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 165
+INFO jobs/greenhouse: 1235
+INFO jobs/lever: 312
+INFO jobs/ashby: 64
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'entity resolution': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 1
+INFO jobs/gupy: 148
+INFO jobs/himalayas: 97
+INFO jobs/jobicy: 150
+INFO jobs/workable: 280
+INFO jobs/weworkremotely: 901
+INFO jobs/social_linkedin/ddg: 3 aceitos de 3
+INFO jobs/social_posts: 3
+INFO linkedin_guest: 32 vagas, 25 descrições abertas, 38 consultas no total
+INFO jobs/linkedin_guest: 32
+INFO judge: tokens in=1200 out=167
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO requisitos: tokens in=2169 out=175
+INFO vagas: {'brutos': 3490, 'pos_palavras_chave': 1, 'aprovados': 1}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 9
+INFO papers/openalex: 175
+INFO papers: {'brutos': 184, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO linkedin/ddg: 11 aceitos de 11
+INFO linkedin: 11 candidatos
+INFO judge: tokens in=1144 out=155
+INFO requisitos: tokens in=2073 out=153
+INFO linkedin: {'brutos': 11, 'pos_palavras_chave': 1, 'aprovados': 0}
+INFO open_jobs: fechou Principal ML Engineer – Graph Analytics
+INFO open_jobs: expirou (61d) Principal Software Architect (Graph Architect)
+INFO open_jobs: expirou (61d) Product Manager - Power Infrastructure Data - LinkedIn
+INFO open_jobs: fechou Remote Staff Software Engineer - Data Platform & Entity Resolution
+INFO open_jobs: fechou Principal Engineer - Applied AI & Data - LinkedIn Jobs
+INFO open_jobs: expirou (61d) ‏CrowdStrike‏ גיוס ‏Software Engineer - Cloud, Identity Protection ...
+INFO open_jobs: 120 abertas (2 novas)
+INFO open_jobs: 0 vagas do LinkedIn completadas pela página pública, 1 encerradas
+INFO requisitos: tokens in=6848 out=808
+INFO requisitos: tokens in=6452 out=704
+INFO requisitos: tokens in=6827 out=916
+INFO requisitos: tokens in=7790 out=806
+INFO requisitos: tokens in=8006 out=855
+INFO requisitos: tokens in=9137 out=762
+INFO requisitos: tokens in=7458 out=1038
+INFO requisitos: tokens in=7940 out=972
+INFO mercado amplo: +40 vagas na amostra (total 360)
+INFO mercado: 304 vagas no nicho, 360 no mercado amplo
+INFO network/ddg: 11 aceitos de 11
+INFO network: 11 perfis após a consulta
+INFO judge: tokens in=2265 out=1078
+INFO judge: tokens in=1508 out=432
+INFO network: 106 pessoas (0 novas), 68 empresas (0 novas)
+INFO carreira: tokens in=1426 out=1801
+INFO brasil/inhire: 236
+INFO brasil/gupy: 281
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 6/6)
+INFO brasil/google_jobs_br: 4
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 6/6)
+INFO brasil/linkedin_posts/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 6/6)
+INFO brasil/linkedin_posts/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 35 vagas, 35 descrições abertas, 94 consultas no total
+INFO brasil/linkedin_guest_br: 35
+INFO brasil/linkedin_local: 2
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 831
+INFO brasil/lever: 104
+INFO brasil/ashby: 97
+INFO brasil: 5080 brutas, 2 candidatas para o juiz
+INFO judge: tokens in=1237 out=293
+INFO brasil: 1 vaga(s) não verificadas removidas após o juiz
+INFO open_jobs: fechou Data Engineer (Databricks & Informatica Data Quality) - Remote Work | REF#310970
+INFO open_jobs: expirou (61d) AI Senior Engineer - Graph
+INFO open_jobs: fechou Selecionada, Analista Data Quality
+INFO open_jobs: 48 abertas (0 novas)
+INFO mercado: 117 vagas no nicho, 360 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 6/6)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 6/6)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+WARNING etapa brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 238, in _safe     return fn()            ^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 341, in <lambda>     rede = _safe("pessoas e empresas", lambda: network.update(net_cfg, day, [], approved, judge_net,                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/sources/network.py", line 144, in update     c = _merge(companies_path or COMPANIES, companies, day, net.get("max_companies", 3))         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) 
+INFO brasil: {'novas': 1, 'abertas': 48, 'arquivadas': 117, 'rede': {}}
+INFO saúde: problema (3 alertas)
+INFO OK → data/2026-12-16.json
+

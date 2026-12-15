@@ -53,7 +53,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -126,7 +126,7 @@
       "estimado": false
     },
     "desde": "2026-11-22",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-19"
@@ -194,7 +194,7 @@
       "estimado": false
     },
     "desde": "2026-11-05",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -256,218 +256,8 @@
       "estimado": false
     },
     "desde": "2026-12-09",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Data Engineer (Databricks & Informatica Data Quality) - Remote Work | REF#310970",
-    "url": "https://www.linkedin.com/jobs/view/4491709566",
-    "empresa": "BairesDev",
-    "local": "Rio de Janeiro e Região",
-    "fonte": "LinkedIn Jobs (Brasil)",
-    "publicada_em": "2026-11-17",
-    "score": 0,
-    "categoria": "integracao",
-    "termos": [
-      "data quality"
-    ],
-    "juiz": "anthropic",
-    "motivo": "Vaga de engenheiro de dados focada em pipelines de ingestão e transformação de múltiplas fontes com data quality embarcada, definição de regras de qualidade e detecção de anomalias.",
-    "resumo": "Data Engineer que constrói lakehouse pipelines com ingestão de múltiplas fontes, define regras de qualidade para completude e consistência, e embarca validações em workflows com Databricks e Informatica.",
-    "confianca": 0.86,
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "Databricks",
-        "Informatica Data Quality",
-        "SQL",
-        "Spark",
-        "Python"
-      ],
-      "desejaveis": []
-    },
-    "senioridade": "pleno",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "global",
-      "paises": [],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "contractor_global",
-    "anos_experiencia_min": 4,
-    "ingles": "fluente",
-    "foco_er": 0.1,
-    "encaixe": 0.54,
-    "compat_detalhe": {
-      "habilidades": 60,
-      "senioridade": 100,
-      "local": 100,
-      "ingles": 85,
-      "foco": 86,
-      "senioridade_txt": "pede 4+ anos (você tem 3)",
-      "local_txt": "aceita candidatos do mundo todo",
-      "faltam": [
-        "Databricks"
-      ],
-      "parciais": [
-        "Informatica Data Quality",
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-19",
-    "verificada_em": "2026-12-15",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "AI Senior Engineer - Graph",
-    "url": "https://himalayas.app/companies/able-co/jobs/ai-senior-engineer-graph",
-    "empresa": "Able",
-    "local": "Remoto · Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Cuba, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Trinidad and Tobago, Uruguay, Venezuela",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-10-07",
-    "score": 2,
-    "categoria": "linkage",
-    "termos": [
-      "deduplication",
-      "entity resolution"
-    ],
-    "nao_verificado": true,
-    "motivo": "Vaga remota em nível sênior com requisitos explícitos de Entity Resolution, Deduplication, Entity Matching e fuzzy matching em graph database, com localização aceitando Brasil.",
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "Entity Resolution",
-        "Data Pipelines",
-        "Deduplication",
-        "Cypher",
-        "Python",
-        "Kafka",
-        "Neo4j",
-        "ETL",
-        "RAG"
-      ],
-      "desejaveis": []
-    },
-    "anos_experiencia_min": 4,
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "regiao",
-      "paises": [
-        "LATAM",
-        "Brasil"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "ingles": "fluente",
-    "foco_er": 0.25,
-    "requisitos_estimados": true,
-    "encaixe": 0.54,
-    "compat_detalhe": {
-      "habilidades": 56,
-      "senioridade": 100,
-      "local": 100,
-      "ingles": 85,
-      "foco": 89,
-      "senioridade_txt": "pede 4+ anos (você tem 3)",
-      "local_txt": "remoto e aceita Brasil/LATAM",
-      "faltam": [
-        "Cypher",
-        "Kafka",
-        "Neo4j",
-        "RAG"
-      ],
-      "parciais": [],
-      "estimado": true
-    },
-    "desde": "2026-10-16",
-    "verificada_em": "2026-12-15",
-    "nova": false,
-    "juiz": "anthropic",
-    "resumo": "AI Senior Engineer - Graph na Able (remoto, múltiplos países da LATAM incluindo Brasil) com requisitos diretos em entity resolution, deduplication e fuzzy matching usando Neo4j e Python.",
-    "confianca": 0.98
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "[Job - 30900] Master Data Developer (Amazon Neptune), Brazil",
-    "url": "https://himalayas.app/companies/ci-t/jobs/job-30900-master-data-developer-amazon-neptune-brazil",
-    "empresa": "CI&T",
-    "local": "Remoto · Brazil",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-08-20",
-    "score": 4,
-    "categoria": "linkage",
-    "termos": [
-      "deduplication",
-      "entity matching",
-      "entity resolution",
-      "fuzzy matching"
-    ],
-    "nao_verificado": true,
-    "motivo": "Vaga remota para Brasil com requisitos explícitos de Entity Resolution, Entity Matching, Deduplication e fuzzy matching em graph database (Neptune), alinhada com record linkage.",
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "Entity Resolution",
-        "Machine Learning",
-        "Entity Matching",
-        "Amazon Neptune",
-        "fuzzy matching",
-        "Deduplication",
-        "Retrieval",
-        "MarTech",
-        "Python"
-      ],
-      "desejaveis": [
-        "graph databases",
-        "AWS"
-      ]
-    },
-    "anos_experiencia_min": null,
-    "senioridade": "nao_informado",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "regiao",
-      "paises": [
-        "LATAM",
-        "Brasil"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "ingles": "fluente",
-    "foco_er": 0.75,
-    "requisitos_estimados": true,
-    "encaixe": 0.5,
-    "compat_detalhe": {
-      "habilidades": 56,
-      "senioridade": 85,
-      "local": 100,
-      "ingles": 85,
-      "foco": 96,
-      "senioridade_txt": "nível nao informado",
-      "local_txt": "remoto e aceita Brasil/LATAM",
-      "faltam": [
-        "Amazon Neptune",
-        "Retrieval",
-        "MarTech"
-      ],
-      "parciais": [],
-      "estimado": true
-    },
-    "desde": "2026-10-16",
-    "verificada_em": "2026-12-15",
-    "nova": false,
-    "juiz": "anthropic",
-    "resumo": "Master Data Developer (Amazon Neptune) na CI&T (remoto, Brasil) com foco em entity resolution, entity matching, deduplication e fuzzy matching em arquitetura de graph database.",
-    "confianca": 0.97
   },
   {
     "tipo": "vaga",
@@ -531,7 +321,7 @@
       "estimado": false
     },
     "desde": "2026-11-06",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -600,8 +390,8 @@
       "estimado": false
     },
     "desde": "2026-12-15",
-    "verificada_em": "2026-12-15",
-    "nova": true
+    "verificada_em": "2026-12-16",
+    "nova": false
   },
   {
     "tipo": "vaga",
@@ -662,7 +452,7 @@
       "estimado": false
     },
     "desde": "2026-11-20",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -719,7 +509,7 @@
       "estimado": false
     },
     "desde": "2026-12-10",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -773,7 +563,7 @@
       "estimado": false
     },
     "desde": "2026-11-12",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false,
     "enriquecida": true
   },
@@ -849,8 +639,8 @@
       "estimado": false
     },
     "desde": "2026-12-15",
-    "verificada_em": "2026-12-15",
-    "nova": true
+    "verificada_em": "2026-12-16",
+    "nova": false
   },
   {
     "tipo": "vaga",
@@ -931,8 +721,8 @@
       "estimado": false
     },
     "desde": "2026-12-15",
-    "verificada_em": "2026-12-15",
-    "nova": true
+    "verificada_em": "2026-12-16",
+    "nova": false
   },
   {
     "tipo": "vaga",
@@ -1012,7 +802,7 @@
       "estimado": false
     },
     "desde": "2026-12-05",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -1083,77 +873,8 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Selecionada, Analista Data Quality",
-    "url": "https://www.linkedin.com/jobs/view/4489059347",
-    "empresa": "Analista Data Quality",
-    "local": "Brasil (Remoto)",
-    "fonte": "LinkedIn Jobs (Brasil)",
-    "publicada_em": "2026-11-11",
-    "visto_em": "2026-11-12",
-    "score": 1,
-    "categoria": "integracao",
-    "termos": [
-      "data quality",
-      "qualidade de dados"
-    ],
-    "juiz": "anthropic",
-    "motivo": "Analista de Data Quality Sênior com foco em regras, métricas, investigação de inconsistências, frameworks de qualidade (Great Expectations, DQX, Deequ), governança e SQL/PySpark/Databricks.",
-    "resumo": "Analista Data Quality Sênior em Jump para cliente do mercado financeiro, estruturando regras de qualidade, profiling, monitoramento e investigação de inconsistências com ferramentas de DQ.",
-    "confianca": 0.9,
-    "trilha": "brasil",
-    "requisitos": {
-      "obrigatorios": [
-        "SQL",
-        "Spark",
-        "Great Expectations",
-        "Deequ"
-      ],
-      "desejaveis": [
-        "Databricks",
-        "DQX"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "Brazil"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": null,
-    "ingles": "nao_informado",
-    "foco_er": 0.1,
-    "encaixe": 0.39,
-    "compat_detalhe": {
-      "habilidades": 38,
-      "senioridade": 75,
-      "local": 100,
-      "ingles": 100,
-      "foco": 86,
-      "senioridade_txt": "nível senior",
-      "local_txt": "remoto e aceita Brasil/LATAM",
-      "faltam": [
-        "Great Expectations"
-      ],
-      "parciais": [
-        "SQL",
-        "Deequ"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-11-13",
-    "verificada_em": "2026-12-15",
-    "nova": false,
-    "enriquecida": true
   },
   {
     "tipo": "vaga",
@@ -1220,7 +941,7 @@
       "estimado": false
     },
     "desde": "2026-11-11",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -1286,7 +1007,7 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -1346,7 +1067,7 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -1415,7 +1136,7 @@
       "estimado": false
     },
     "desde": "2026-12-06",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -1486,7 +1207,7 @@
       "estimado": false
     },
     "desde": "2026-12-02",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -1541,7 +1262,7 @@
       "estimado": false
     },
     "desde": "2026-10-30",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -1635,7 +1356,7 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-12"
@@ -1705,7 +1426,7 @@
       "estimado": false
     },
     "desde": "2026-12-11",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -1783,7 +1504,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -1861,7 +1582,7 @@
       "estimado": false
     },
     "desde": "2026-11-26",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -1949,7 +1670,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2016,7 +1737,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2087,7 +1808,7 @@
       "estimado": false
     },
     "desde": "2026-11-01",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2151,7 +1872,7 @@
       "estimado": false
     },
     "desde": "2026-12-05",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2218,7 +1939,7 @@
       "estimado": false
     },
     "desde": "2026-11-28",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2292,7 +2013,7 @@
       "estimado": false
     },
     "desde": "2026-11-27",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2364,7 +2085,7 @@
       "estimado": false
     },
     "desde": "2026-11-08",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2453,7 +2174,7 @@
       "estimado": false
     },
     "desde": "2026-12-10",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2532,7 +2253,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2581,7 +2302,7 @@
       "estimado": false
     },
     "desde": "2026-10-29",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2653,7 +2374,7 @@
       "estimado": false
     },
     "desde": "2026-10-28",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2732,7 +2453,7 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2823,7 +2544,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -2895,8 +2616,8 @@
       "estimado": false
     },
     "desde": "2026-12-15",
-    "verificada_em": "2026-12-15",
-    "nova": true
+    "verificada_em": "2026-12-16",
+    "nova": false
   },
   {
     "tipo": "vaga",
@@ -2955,7 +2676,7 @@
       "estimado": false
     },
     "desde": "2026-10-18",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -3034,7 +2755,7 @@
       "estimado": false
     },
     "desde": "2026-12-11",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -3094,7 +2815,7 @@
       "estimado": false
     },
     "desde": "2026-12-03",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -3176,7 +2897,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -3248,7 +2969,7 @@
       "estimado": false
     },
     "desde": "2026-10-31",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -3319,7 +3040,7 @@
       "estimado": false
     },
     "desde": "2026-12-14",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -3392,8 +3113,8 @@
       "estimado": false
     },
     "desde": "2026-12-15",
-    "verificada_em": "2026-12-15",
-    "nova": true
+    "verificada_em": "2026-12-16",
+    "nova": false
   },
   {
     "tipo": "vaga",
@@ -3459,7 +3180,7 @@
       "estimado": false
     },
     "desde": "2026-12-10",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -3535,7 +3256,7 @@
       "estimado": false
     },
     "desde": "2026-11-28",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -3606,7 +3327,7 @@
       "estimado": false
     },
     "desde": "2026-11-19",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   },
   {
@@ -3690,7 +3411,7 @@
       "estimado": false
     },
     "desde": "2026-12-09",
-    "verificada_em": "2026-12-15",
+    "verificada_em": "2026-12-16",
     "nova": false
   }
 ]

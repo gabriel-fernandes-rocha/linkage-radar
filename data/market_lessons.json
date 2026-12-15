@@ -1,5 +1,49 @@
 [
  {
+  "data": "2026-12-16",
+  "habilidade": "Semarchy",
+  "pct_vagas": 1,
+  "nivel_atual": "nao",
+  "o_que_e": "Semarchy é uma plataforma comercial de Master Data Management (MDM) que oferece modelagem de dados mestres, matching/merging de registros (survivorship), workflow de governança e integração via conectores, tudo numa interface low-code chamada xDM. É concorrente de Informatica MDM, Reltio e IBM MDM.",
+  "por_que_pedem": "Vagas de MDM pedem ferramentas específicas porque empresas já compraram a licença e precisam de gente que opere a plataforma no dia a dia (configurar modelos, regras de match/merge, workflows de aprovação), não necessariamente que entenda o algoritmo por trás. É mais familiaridade de ferramenta corporativa do que ciência de dados.",
+  "ponte_com_o_que_voce_sabe": "Você já domina o conceito central que qualquer MDM resolve: blocking, scoring, matching determinístico/probabilístico e survivorship, só que via Spark/Splink. No Semarchy isso vira configuração visual (regras de match, pesos, thresholds) em vez de código. Sua vantagem é entender profundamente o 'porquê' das regras, o que facilita MUITO aprender a interface, que é a parte mais mecânica.",
+  "minimo_para_ficar_apto": [
+   "Entender a arquitetura do Semarchy xDM: modelo de dados, hub, integrações",
+   "Saber explicar o processo de match/merge e survivorship rules na linguagem da ferramenta",
+   "Conhecer o conceito de workflow de data stewardship (aprovação manual de merges)",
+   "Ser capaz de mapear seu vocabulário Splink (blocking, scoring, clerical review) para o vocabulário Semarchy (matching rules, merge rules, certification)"
+  ],
+  "plano_rapido": [
+   "2h: assistir vídeos oficiais 'Semarchy xDM overview' e 'Semarchy Platform Demo' no site/YouTube oficial da Semarchy",
+   "3h: ler a documentação pública (Semarchy xDM Documentation) focando em Data Models, Matching & Merging, Survivorship",
+   "2h: fazer analogia escrita entre seus conceitos (blocking, scoring, clerical review) e os termos do Semarchy, criando um glossário pessoal",
+   "2h: se possível, pedir trial/demo account da Semarchy ou assistir um webinar com tela real do produto para ver a UI",
+   "1h: preparar 3 a 4 frases prontas conectando sua experiência em record linkage com os conceitos de MDM/Semarchy para usar na entrevista"
+  ],
+  "mini_projeto": "Não compensa criar um projeto de portfólio em Semarchy (ferramenta proprietária, sem acesso fácil). Em vez disso, escreva um documento de 1 página 'De Splink para Semarchy: mapeamento de conceitos de entity resolution para MDM' mostrando que você entende a lógica subjacente e pode se adaptar rápido. Isso serve como artefato para mostrar em entrevista ou LinkedIn.",
+  "como_colocar_no_curriculo": "Não coloque Semarchy no currículo como skill, já que você nunca usou. Em vez disso, inclua algo como: 'Experiência sólida em entity resolution e MDM concepts (matching, merge, survivorship) com Splink/Spark, pronto para aplicar em plataformas comerciais como Semarchy/Informatica MDM'.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Você já trabalhou com Semarchy?",
+    "resposta": "Nunca usei Semarchy diretamente, mas tenho experiência profunda nos conceitos que ele implementa: matching determinístico e probabilístico, blocking, scoring e survivorship, que apliquei em produção com Splink e Spark em bases de bilhões de registros. Estudei a documentação do Semarchy e consigo mapear rapidamente meu conhecimento para a ferramenta."
+   },
+   {
+    "pergunta": "Como você explicaria survivorship rules para alguém que não conhece MDM?",
+    "resposta": "São as regras que decidem qual valor de cada campo 'sobrevive' quando dois ou mais registros são identificados como o mesmo entidade e precisam ser mesclados, por exemplo, por fonte mais confiável, mais recente ou mais completo. É equivalente ao que eu já faço na etapa de resolução final após o matching no meu pipeline."
+   },
+   {
+    "pergunta": "Qual a diferença entre MDM e entity resolution clássico?",
+    "resposta": "Entity resolution foca em identificar se dois registros representam a mesma entidade real, enquanto MDM é mais amplo: além do matching, cobre governança, modelagem de dados mestres, workflows de aprovação e distribuição desses dados mestres para sistemas consumidores. MDM usa entity resolution como um dos seus componentes centrais."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial Semarchy xDM (semarchy.com/documentation)",
+   "Vídeos e webinars oficiais no canal Semarchy no YouTube",
+   "Whitepapers e webinars da Gartner/Forrester sobre MDM para contexto de mercado",
+   "Documentação Informatica MDM (para comparação de conceitos, já que é concorrente direto e mais documentado)"
+  ]
+ },
+ {
   "data": "2026-12-15",
   "habilidade": "Hadoop",
   "pct_vagas": 1,

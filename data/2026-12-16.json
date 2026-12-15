@@ -1,0 +1,184 @@
+{
+  "data": "2026-12-16",
+  "gerado_em": "2026-12-15T19:10-03:00",
+  "llm": true,
+  "serpapi_orcamento": 6,
+  "vagas": [
+    {
+      "tipo": "vaga",
+      "titulo": "Principal Graph ML Lead, Identity Resolution & Entity Matching",
+      "url": "https://www.jobleads.com/us/job/principal-graph-ml-lead-identity-resolution-entity-matching--hoboken--e13b8bc26acab973948441baa11a6263f",
+      "empresa": "Danta Technologies",
+      "local": "Hoboken, NJ",
+      "fonte": "Google Jobs",
+      "publicada_em": "2026-12-10",
+      "score": 10,
+      "juiz": "anthropic",
+      "motivo": "Vaga explicitamente focada em identity resolution e entity matching em produção, com requisitos técnicos alinhados (Fellegi-Sunter, EM, embeddings, graph ML).",
+      "resumo": "Danta Technologies busca líder principal em Graph ML e Identity Resolution para desenhar e otimizar sistemas de matching de identidades em produção. Requer experiência em modelos Fellegi-Sunter, EM, embeddings e algoritmos de grafos.",
+      "confianca": 0.95,
+      "requisitos": {
+        "obrigatorios": [
+          "Fellegi-Sunter",
+          "graph algorithms",
+          "embeddings"
+        ],
+        "desejaveis": []
+      },
+      "senioridade": "staff/principal",
+      "modalidade": "presencial",
+      "local_contratacao": {
+        "escopo": "cidade",
+        "paises": [
+          "United States"
+        ],
+        "cidades": [
+          "Hoboken"
+        ]
+      },
+      "patrocina_visto": false,
+      "contratacao": "nao_informado",
+      "anos_experiencia_min": null,
+      "ingles": "fluente",
+      "foco_er": 1,
+      "encaixe": 0.02,
+      "compat_detalhe": {
+        "habilidades": 50,
+        "senioridade": 45,
+        "local": 8,
+        "ingles": 85,
+        "foco": 100,
+        "senioridade_txt": "nível staff/principal",
+        "local_txt": "presencial em United States, sem patrocínio de visto",
+        "faltam": [],
+        "parciais": [
+          "Fellegi-Sunter",
+          "graph algorithms",
+          "embeddings"
+        ],
+        "estimado": false
+      }
+    },
+    {
+      "tipo": "vaga",
+      "titulo": "Senior Data Architect & Developer - Databricks / MDM",
+      "url": "https://in.linkedin.com/jobs/view/senior-data-architect-developer-%E2%80%93-databricks-mdm-at-tuteck-technologies-4500978536",
+      "texto": "The role requires a hands-on architect who can translate business and MDM requirements into scalable technical solutions, develop reusable data engineering frameworks, and implement complex data processing and entity resolution capabilities natively within Databricks.",
+      "data": "",
+      "fonte": "LinkedIn Jobs",
+      "score": 4,
+      "juiz": "anthropic",
+      "motivo": "Menciona explicitamente entity resolution como capacidade técnica central a implementar em plataforma de dados (Databricks), junto com MDM e processamento de dados complexo.",
+      "resumo": "Post anunciando vaga de Senior Data Architect em Databricks com foco em MDM e entity resolution nativa na plataforma. Requer implementação de capabilities complexas de matching de entidades e frameworks de engenharia de dados.",
+      "confianca": 0.85,
+      "requisitos": {
+        "obrigatorios": [
+          "Databricks"
+        ],
+        "desejaveis": []
+      },
+      "senioridade": "senior",
+      "modalidade": "nao_informado",
+      "local_contratacao": {
+        "escopo": "nao_informado",
+        "paises": [],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "nao_informado",
+      "anos_experiencia_min": null,
+      "ingles": "nao_informado",
+      "foco_er": 0.5,
+      "encaixe": 0.15,
+      "compat_detalhe": {
+        "habilidades": 0,
+        "senioridade": 75,
+        "local": 60,
+        "ingles": 100,
+        "foco": 92,
+        "senioridade_txt": "nível senior",
+        "local_txt": "local de contratação não informado",
+        "faltam": [
+          "Databricks"
+        ],
+        "parciais": [],
+        "estimado": false
+      }
+    }
+  ],
+  "eventos": [],
+  "papers": [],
+  "linkedin": [],
+  "vagas_abertas_total": 119,
+  "vagas_arquivadas_total": 305,
+  "rede": {
+    "pessoas_novas": 0,
+    "empresas_novas": 0
+  },
+  "pilula_mercado": "Semarchy",
+  "brasil": {
+    "novas": 1,
+    "abertas": 48,
+    "arquivadas": 117,
+    "rede": {}
+  },
+  "aula": {
+    "dia": 76,
+    "semana": 11,
+    "tema": "Canopy, mapping e comparação de técnicas",
+    "tipo": "laboratorio",
+    "titulo": "Laboratório: MinHash LSH para candidatos de nomes e comparação com standard blocking",
+    "modulo": "Semana 11: Canopy, mapping e comparação de técnicas",
+    "versao": 2,
+    "objetivo": "Implementar um pipeline de indexação baseado em MinHash LSH para geração de pares candidatos a partir de nomes com erros de digitação, e compará-lo quantitativamente (pares candidatos, cobertura de pares verdadeiros, razão de redução) com o standard blocking clássico, replicando o tipo de avaliação comparativa descrita por Christen (2012, Seção 4.10, p.90-91).",
+    "contexto": "Uma fintech brasileira recebe cadastros de clientes vindos de três canais (app, agência, WhatsApp) com nomes digitados de formas distintas, incluindo erros de teclado e abreviações. O time de dados precisa decidir entre usar um blocking key simples (primeiras letras do nome) ou uma técnica mais robusta a ruído como MinHash LSH antes de rodar o matching detalhado. Você vai construir um conjunto sintético com duplicatas conhecidas e medir qual técnica gera pares candidatos com melhor cobertura e menor custo.",
+    "passos": [
+      "Gere um conjunto sintético de nomes com duplicatas controladas: cada nome base aparece 2 a 4 vezes com variações (troca de letra, omissão de caractere, inversão).",
+      "Guarde o id do cluster verdadeiro de cada registro para poder calcular depois quantos pares verdadeiros existem no total (isso é a verdade de referência, não disponível em produção).",
+      "Implemente standard blocking usando os 3 primeiros caracteres do nome como chave de bloco, conforme a técnica base do Capítulo 4 de Christen (2012).",
+      "Implemente MinHash LSH: gere shingles de tamanho k=2 por nome, calcule uma assinatura MinHash com h funções de hash, particione a assinatura em bandas e agrupe registros que colidem em pelo menos uma banda.",
+      "Construa o conjunto de pares candidatos de cada técnica e calcule: número total de pares candidatos, razão de redução (1 menos pares candidatos sobre todos os pares possíveis) e pairs completeness (fração de pares verdadeiros capturados).",
+      "Compare os resultados das duas técnicas numa tabela simples e identifique em quais duplicatas (com que tipo de erro de digitação) cada técnica falha.",
+      "Repita variando o número de bandas e linhas por banda do MinHash e observe o trade-off entre cobertura e número de candidatos."
+    ],
+    "codigo": "import random, itertools, hashlib\n\ndef shingles(s, k=2):\n    return {s[i:i+k] for i in range(len(s)-k+1)}\n\ndef minhash_sig(s, num_hashes=20):\n    sh = shingles(s)\n    return tuple(min(int(hashlib.md5((str(i)+x).encode()).hexdigest(),16) for x in sh) for i in range(num_hashes))\n\nbases = [\"JOAO SILVA\",\"MARIA SOUZA\",\"ANA PEREIRA\",\"CARLOS OLIVEIRA\",\"PAULA SANTOS\"]\nrandom.seed(1)\nrecords, true_cluster = [], []\nfor cid, b in enumerate(bases):\n    for _ in range(random.randint(2,4)):\n        s = list(b)\n        if random.random() < 0.6:\n            i = random.randrange(len(s)); s[i] = random.choice(\"AEIOU\")\n        records.append(\"\".join(s)); true_cluster.append(cid)\n\nblocks = {}\nfor idx, name in enumerate(records):\n    blocks.setdefault(name[:3], []).append(idx)\nstd_pairs = {p for v in blocks.values() for p in itertools.combinations(v,2)}\n\nbands, rows = 5, 4\nlsh_blocks = {}\nfor idx, name in enumerate(records):\n    sig = minhash_sig(name, bands*rows)\n    for band in range(bands):\n        key = (band, sig[band*rows:(band+1)*rows])\n        lsh_blocks.setdefault(key, []).append(idx)\nlsh_pairs = {p for v in lsh_blocks.values() for p in itertools.combinations(v,2)}\n\ntrue_pairs = {p for p in itertools.combinations(range(len(records)),2) if true_cluster[p[0]]==true_cluster[p[1]]}\nprint(\"std:\", len(std_pairs), \"lsh:\", len(lsh_pairs), \"true:\", len(true_pairs))",
+    "como_avaliar": "Calcule pairs completeness = (pares verdadeiros capturados pela técnica) dividido pelo total de pares verdadeiros; a técnica ideal deve ter pairs completeness próximo de 1,0. Calcule razão de redução = 1 menos (pares candidatos / pares possíveis sem blocking, que é n*(n-1)/2). Compare as duas técnicas: standard blocking deve ter razão de redução alta mas pairs completeness menor quando a variação afeta os 3 primeiros caracteres; MinHash LSH deve manter pairs completeness mais alta à custa de mais pares candidatos, dependendo de bands e rows.",
+    "desafio": "Aumente o conjunto para 2000 registros sintéticos com taxa de erro de digitação maior (afetando inclusive as primeiras letras) e meça: (a) quantos pares verdadeiros o standard blocking perde porque a variação caiu justamente nos 3 primeiros caracteres; (b) como pairs completeness do MinHash LSH varia quando você aumenta rows de 4 para 6 (mais seletivo, menos candidatos, menor cobertura) versus diminuir para 2 (menos seletivo, mais candidatos, maior cobertura). Reporte os números e explique o trade-off em termos de rows e bands.",
+    "gabarito": "Com rows maior, a probabilidade de duas assinaturas colidirem numa banda cai (é necessário que todas as rows coincidam), então o número de pares candidatos cai e a pairs completeness tende a cair também, especialmente para duplicatas com mais shingles diferentes. Com rows menor, a colisão fica mais fácil, aumentando candidatos e cobertura, mas reduzindo a razão de redução. No experimento base, espera-se que o MinHash LSH capture duplicatas que o standard blocking perde quando a troca de caractere ocorre nas 3 primeiras posições do nome (por exemplo 'JOAO' virando 'JAAO'), porque o blocking key muda completamente enquanto os shingles de 2 caracteres ainda compartilham boa parte da assinatura. Isso ilustra o ponto de Christen (2012, Seção 4.10, p.90-91) de que a escolha da chave de indexação é o fator dominante na qualidade do blocking, mais do que a técnica em si: standard blocking é rápido e usa pouca memória mas depende de uma chave estável; técnicas baseadas em similaridade como LSH toleram mais ruído ao custo de mais pares candidatos e maior complexidade de implementação.",
+    "fontes": [
+      "Christen, P. (2012). Data Matching. Springer. Seção 4.9 e 4.10, páginas 89 a 91.",
+      "Christen, P. (2012). A survey of indexing techniques for scalable record linkage and deduplication. IEEE TKDE, 24(9).",
+      "McCallum, A., Nigam, K. & Ungar, L. H. (2000). Efficient clustering of high-dimensional data sets with application to reference matching. ACM KDD."
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        89,
+        97
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 3490,
+      "pos_palavras_chave": 1,
+      "aprovados": 1
+    },
+    "eventos": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 184,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "linkedin": {
+      "brutos": 11,
+      "pos_palavras_chave": 1,
+      "aprovados": 0
+    }
+  },
+  "saude": "problema"
+}
