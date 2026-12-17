@@ -1,5 +1,52 @@
 [
  {
+  "data": "2026-12-17",
+  "habilidade": "MLOps",
+  "pct_vagas": 1,
+  "nivel_atual": "parcial",
+  "o_que_e": "MLOps é o conjunto de práticas e ferramentas para colocar e manter modelos de machine learning em produção de forma confiável: versionamento de dados e modelos, pipelines de treino/deploy automatizados, monitoramento de performance e drift, e reprodutibilidade. Envolve CI/CD aplicado a ML, registries de modelos (MLflow, etc) e orquestração (Airflow, Kubeflow). É a ponte entre o notebook do cientista de dados e um sistema que roda de forma estável em produção.",
+  "por_que_pedem": "Vagas de entity resolution e record linkage cada vez mais usam modelos de ML (classificadores de match, scoring probabilístico) e empresas querem garantir que esses modelos sejam versionados, monitorados e re-treinados sem depender de execução manual. Como você já constrói pipelines de produção com milhões/bilhões de registros, o requisito de MLOps é sobre formalizar esse processo com ferramentas padrão de mercado.",
+  "ponte_com_o_que_voce_sabe": "Você já faz, na prática, boa parte do ciclo de MLOps: pipelines Spark para ingestão/normalização/scoring, QA de resultados, versionamento implícito de regras de matching e modelos scikit-learn no Splink. Falta formalizar isso com ferramentas específicas (MLflow para tracking e registry, Airflow para orquestração, monitoramento de drift) e falar a linguagem que recrutadores esperam ouvir.",
+  "minimo_para_ficar_apto": [
+   "Saber explicar o ciclo de vida de um modelo em produção (treino, versionamento, deploy, monitoramento, re-treino)",
+   "Conhecer MLflow na prática: tracking de experimentos, model registry, versionamento de artefatos",
+   "Entender conceitos de CI/CD aplicados a ML e diferença entre CI/CD tradicional e MLOps",
+   "Saber citar conceitos de monitoramento de drift (data drift, concept drift) e como isso se aplica a modelos de matching/scoring",
+   "Conhecer pelo menos um orquestrador (Airflow) mesmo que superficialmente, já que você provavelmente já usa algo parecido"
+  ],
+  "plano_rapido": [
+   "2h: ler a documentação oficial do MLflow (conceitos de Tracking, Projects, Models, Registry)",
+   "3h: fazer um tutorial prático de MLflow rodando localmente, logando um experimento scikit-learn simples",
+   "2h: ler sobre conceitos de CI/CD para ML (ex: artigo 'MLOps: Continuous delivery and automation pipelines in machine learning' do Google)",
+   "2h: estudar conceitos de monitoramento de drift (ex: documentação do Evidently AI ou NannyML)",
+   "2h: montar um mini pipeline integrando Airflow (ou um DAG simples) para orquestrar treino e deploy de um modelo",
+   "1h: preparar respostas de entrevista conectando sua experiência de produção em record linkage com os conceitos de MLOps"
+  ],
+  "mini_projeto": "Pegue seu pipeline de entity resolution (ex: Splink + scikit-learn para classificação de matches) e adicione uma camada de MLOps: use MLflow para registrar experimentos de treino do classificador de matches, versionar o modelo no Model Registry, e crie um DAG simples no Airflow que orquestra a etapa de scoring usando o modelo versionado. Documente no GitHub com README explicando o fluxo de versionamento e monitoramento de drift do score de matching ao longo do tempo.",
+  "como_colocar_no_curriculo": "Implementei práticas de MLOps (MLflow para tracking/versionamento de modelos e Airflow para orquestração) em pipeline de record linkage em produção, garantindo reprodutibilidade e monitoramento de modelos de classificação de matches.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "O que é MLOps e qual a diferença para DevOps tradicional?",
+    "resposta": "MLOps aplica princípios de DevOps (CI/CD, automação, monitoramento) ao ciclo de vida de modelos de ML, mas adiciona complexidade específica: versionamento de dados e modelos (não só código), necessidade de re-treino periódico, e monitoramento de drift de dados e de performance do modelo ao longo do tempo, algo que não existe em software tradicional."
+   },
+   {
+    "pergunta": "Como você garantiria reprodutibilidade em um pipeline de scoring de matches como o que você já constrói?",
+    "resposta": "Eu versionaria o código, os dados de treino e o modelo treinado usando uma ferramenta como MLflow, registrando hiperparâmetros, métricas e artefatos de cada execução, e usaria um registry para controlar qual versão do modelo está em produção, permitindo rollback se necessário."
+   },
+   {
+    "pergunta": "Como você detectaria que um modelo de classificação de matches está degradando em produção?",
+    "resposta": "Monitoraria métricas de distribuição dos scores de matching ao longo do tempo (data drift) e, quando possível, métricas de qualidade via amostragem manual ou feedback de QA (concept drift), comparando com a baseline do momento do treino, usando dashboards ou ferramentas como Evidently AI."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial do MLflow (mlflow.org/docs)",
+   "Documentação oficial do Apache Airflow",
+   "Artigo Google Cloud 'MLOps: Continuous delivery and automation pipelines in machine learning'",
+   "Curso 'Machine Learning Engineering for Production (MLOps)' da DeepLearning.AI no Coursera",
+   "Documentação do Evidently AI sobre monitoramento de drift"
+  ]
+ },
+ {
   "data": "2026-12-16",
   "habilidade": "Semarchy",
   "pct_vagas": 1,

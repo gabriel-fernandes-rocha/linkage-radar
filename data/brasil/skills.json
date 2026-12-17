@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16",
+ "atualizado_em": "2026-12-17",
  "geral": {
   "vagas_analisadas": 117,
   "ranking": [
@@ -276,14 +276,6 @@
     "voce": "nao"
    },
    {
-    "nome": "Terraform",
-    "vagas": 5,
-    "pct": 4,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "Data Governance",
     "vagas": 5,
     "pct": 4,
@@ -298,6 +290,14 @@
     "obrigatorio": 4,
     "desejavel": 1,
     "voce": "tem"
+   },
+   {
+    "nome": "Terraform",
+    "vagas": 5,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 1,
+    "voce": "nao"
    },
    {
     "nome": "fuzzy matching",
@@ -452,19 +452,19 @@
     "voce": "tem"
    },
    {
-    "nome": "Retrieval",
-    "vagas": 3,
-    "pct": 3,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "Amazon Neptune",
     "vagas": 3,
     "pct": 3,
     "obrigatorio": 2,
     "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Retrieval",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -572,7 +572,7 @@
     "voce": "parcial"
    },
    {
-    "nome": "Golden Record",
+    "nome": "matching",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -580,7 +580,7 @@
     "voce": "tem"
    },
    {
-    "nome": "matching",
+    "nome": "Golden Record",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -790,9 +790,9 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
+     "PyTorch",
      "TensorFlow",
-     "Deep Learning",
-     "PyTorch"
+     "Deep Learning"
     ],
     "voce": "parcial"
    }
@@ -1074,14 +1074,6 @@
     "voce": "nao"
    },
    {
-    "nome": "Terraform",
-    "vagas": 5,
-    "pct": 4,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "Data Governance",
     "vagas": 5,
     "pct": 4,
@@ -1096,6 +1088,14 @@
     "obrigatorio": 4,
     "desejavel": 1,
     "voce": "tem"
+   },
+   {
+    "nome": "Terraform",
+    "vagas": 5,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 1,
+    "voce": "nao"
    },
    {
     "nome": "fuzzy matching",
@@ -1250,19 +1250,19 @@
     "voce": "tem"
    },
    {
-    "nome": "Retrieval",
-    "vagas": 3,
-    "pct": 3,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "Amazon Neptune",
     "vagas": 3,
     "pct": 3,
     "obrigatorio": 2,
     "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Retrieval",
+    "vagas": 3,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -1370,7 +1370,7 @@
     "voce": "parcial"
    },
    {
-    "nome": "Golden Record",
+    "nome": "matching",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -1378,7 +1378,7 @@
     "voce": "tem"
    },
    {
-    "nome": "matching",
+    "nome": "Golden Record",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -1588,9 +1588,9 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
+     "PyTorch",
      "TensorFlow",
-     "Deep Learning",
-     "PyTorch"
+     "Deep Learning"
     ],
     "voce": "parcial"
    }
@@ -2208,6 +2208,14 @@
     "voce": "parcial"
    },
    {
+    "nome": "Fivetran",
+    "vagas": 8,
+    "pct": 2,
+    "obrigatorio": 5,
+    "desejavel": 3,
+    "voce": "nao"
+   },
+   {
     "nome": "Claude",
     "vagas": 8,
     "pct": 2,
@@ -2224,20 +2232,12 @@
     "voce": "pendente"
    },
    {
-    "nome": "Fivetran",
+    "nome": "Dataproc",
     "vagas": 8,
     "pct": 2,
-    "obrigatorio": 5,
-    "desejavel": 3,
-    "voce": "nao"
-   },
-   {
-    "nome": "Vertex AI",
-    "vagas": 8,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 5,
-    "voce": "nao"
+    "obrigatorio": 8,
+    "desejavel": 0,
+    "voce": "parcial"
    }
   ],
   "familias": [
@@ -2383,8 +2383,8 @@
     "pct": 2,
     "exemplos": [
      "graph databases",
-     "Amazon Neptune",
      "Neo4j",
+     "Amazon Neptune",
      "TigerGraph"
     ],
     "voce": "parcial"

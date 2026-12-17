@@ -368,6 +368,11 @@
   "nivel": "nao",
   "nome": "Azure Event Hubs"
  },
+ "azure ml": {
+  "motivo": "sem evidência de uso de plataformas Azure",
+  "nivel": "nao",
+  "nome": "Azure ML"
+ },
  "azure openai": {
   "motivo": "sem evidência de uso de LLMs/Azure",
   "nivel": "nao",
@@ -1798,6 +1803,11 @@
   "nivel": "nao",
   "nome": "Grafana"
  },
+ "grant data": {
+  "motivo": "sem menção a dados de concessões/grants",
+  "nivel": "nao",
+  "nome": "Grant data"
+ },
  "graph": {
   "motivo": "currículo foca em record linkage linear, sem grafos explícitos",
   "nivel": "nao",
@@ -2938,6 +2948,11 @@
   "nivel": "parcial",
   "nome": "Parquet"
  },
+ "patent data": {
+  "motivo": "sem menção a dados de patentes",
+  "nivel": "nao",
+  "nome": "Patent data"
+ },
  "patient matching": {
   "motivo": "integra registros de saúde pública com matching",
   "nivel": "tem",
@@ -3152,6 +3167,11 @@
   "motivo": "Sem evidência de mensageria/streaming",
   "nivel": "nao",
   "nome": "Pub/Sub"
+ },
+ "publication data": {
+  "motivo": "sem menção a dados de publicações científicas",
+  "nivel": "nao",
+  "nome": "Publication data"
  },
  "publish/subscribe": {
   "motivo": "sem evidência de mensageria pub/sub no currículo",
