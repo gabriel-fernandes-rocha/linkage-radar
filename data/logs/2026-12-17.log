@@ -88,3 +88,89 @@ INFO mensagem 2 parte 2/3 enviada
 INFO mensagem 2 parte 3/3 enviada
 INFO envio concluído
 
+===== coleta 2026-12-17 23:34 =====
+INFO serpapi: 62 restantes no mês; orçamento de hoje = 7 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 180
+INFO jobs/greenhouse: 1208
+INFO jobs/lever: 314
+INFO jobs/ashby: 64
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'data matching': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 6
+INFO jobs/gupy: 151
+INFO jobs/himalayas: 95
+INFO jobs/jobicy: 150
+WARNING jobs/workable falhou: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=data+linkage+analyst
+INFO jobs/weworkremotely: 873
+INFO jobs/social_linkedin/ddg: 5 aceitos de 5
+INFO jobs/social_posts: 5
+INFO linkedin_guest: 39 vagas, 25 descrições abertas, 42 consultas no total
+INFO jobs/linkedin_guest: 39
+INFO judge: tokens in=2394 out=837
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO requisitos: tokens in=2929 out=1144
+INFO vagas: {'brutos': 3187, 'pos_palavras_chave': 7, 'aprovados': 4}
+INFO events: 1 candidatos
+INFO eventos: {'brutos': 1, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 11
+INFO papers/openalex: 175
+INFO judge: tokens in=1428 out=185
+INFO papers: {'brutos': 186, 'pos_palavras_chave': 1, 'aprovados': 1}
+INFO linkedin/ddg: 11 aceitos de 11
+INFO linkedin: 11 candidatos
+INFO judge: tokens in=1347 out=385
+INFO requisitos: tokens in=2397 out=524
+INFO linkedin: {'brutos': 11, 'pos_palavras_chave': 3, 'aprovados': 0}
+INFO open_jobs: fechou Senior Identity Resolution Engineer Remote, Real-Time & Scalable
+INFO open_jobs: fechou Azure Data Fabric and ML Engineer (MPI Program)
+INFO open_jobs: fechou Blood Cancer United hiring Senior Technical Lead Master Data Management ...
+INFO open_jobs: 123 abertas (7 novas)
+INFO open_jobs: 6 vagas do LinkedIn completadas pela página pública, 0 encerradas
+INFO requisitos: tokens in=9402 out=1826
+INFO requisitos: tokens in=6009 out=431
+INFO mercado: 315 vagas no nicho, 360 no mercado amplo
+INFO network/ddg: 11 aceitos de 11
+INFO network: 11 perfis após a consulta
+INFO judge: tokens in=2236 out=901
+INFO judge: tokens in=1511 out=426
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 6/7)
+INFO network: 108 pessoas (2 novas), 72 empresas (1 novas)
+INFO carreira: tokens in=1446 out=1764
+INFO brasil/inhire: 235
+INFO brasil/gupy: 281
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 7/7)
+INFO brasil/google_jobs_br: 5
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 7/7)
+INFO brasil/linkedin/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 7/7)
+INFO brasil/linkedin/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 22 vagas, 22 descrições abertas, 95 consultas no total
+INFO brasil/linkedin_guest_br: 22
+INFO brasil/linkedin_local: 0
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 833
+INFO brasil/lever: 95
+INFO brasil/ashby: 100
+INFO brasil: 4758 brutas, 2 candidatas para o juiz
+INFO judge: tokens in=1802 out=370
+INFO requisitos: tokens in=4090 out=213
+INFO open_jobs: expirou (61d) SENIOR DATA INTEGRATION ANALYST (DATABRICKS/PYTHON) (36005)
+INFO open_jobs: fechou Data Integration Engineer (Microsoft Fabric)
+INFO open_jobs: 47 abertas (1 novas)
+INFO mercado: 118 vagas no nicho, 360 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 7/7)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 7/7)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 7/7)
+WARNING etapa brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 238, in _safe     return fn()            ^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 341, in <lambda>     rede = _safe("pessoas e empresas", lambda: network.update(net_cfg, day, [], approved, judge_net,                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/sources/network.py", line 144, in update     c = _merge(companies_path or COMPANIES, companies, day, net.get("max_companies", 3))         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) 
+INFO brasil: {'novas': 1, 'abertas': 47, 'arquivadas': 118, 'rede': {}}
+INFO saúde: problema (4 alertas)
+INFO OK → data/2026-12-18.json
+

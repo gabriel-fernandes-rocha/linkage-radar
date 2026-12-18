@@ -1,7 +1,12 @@
 {
- "data": "2026-12-17",
+ "data": "2026-12-18",
  "status": "problema",
  "checks": [
+  {
+   "status": "problema",
+   "nome": "Vagas Workable",
+   "detalhe": "a fonte deu erro nesta coleta"
+  },
   {
    "status": "problema",
    "nome": "Etapa com erro (a coleta continuou)",
@@ -15,31 +20,32 @@
   {
    "status": "atencao",
    "nome": "LinkedIn logado",
-   "detalhe": "sem varredura com sucesso há 7 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
+   "detalhe": "sem varredura com sucesso há 8 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
   }
  ],
  "fontes": {
   "jobs/adzuna": 0,
   "jobs/remoteok": 100,
   "jobs/remotive": 180,
-  "jobs/greenhouse": 1230,
-  "jobs/lever": 312,
-  "jobs/ashby": 63,
+  "jobs/greenhouse": 1208,
+  "jobs/lever": 314,
+  "jobs/ashby": 64,
   "jobs/hn_who_is_hiring": 2,
-  "jobs/serpapi_google_jobs": 14,
-  "jobs/gupy": 149,
-  "jobs/himalayas": 97,
+  "jobs/serpapi_google_jobs": 6,
+  "jobs/gupy": 151,
+  "jobs/himalayas": 95,
   "jobs/jobicy": 150,
-  "jobs/workable": 280,
-  "jobs/weworkremotely": 887,
-  "jobs/social_posts": 9,
-  "jobs/linkedin_guest": 30,
-  "papers/arxiv": 10,
+  "jobs/workable": -1,
+  "jobs/weworkremotely": 873,
+  "jobs/social_posts": 5,
+  "jobs/linkedin_guest": 39,
+  "papers/arxiv": 11,
   "papers/openalex": 175,
-  "linkedin/posts": 10,
-  "network/perfis": 10
+  "linkedin/posts": 11,
+  "network/perfis": 11
  },
  "falhas": [
+  "jobs/workable falhou: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=data+linkage+analyst",
   "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)",
   "etapa brasil/pessoas e empresas: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File \"/home/runner/work/linkage-radar/linkage",
   "etapa brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File \"/home/runner/work/linkage-radar/linkage-radar/src/brasil.py"

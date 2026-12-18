@@ -13,6 +13,11 @@
   "nivel": "nao",
   "nome": "A/B testing"
  },
+ "abap": {
+  "motivo": "sem evidência no currículo",
+  "nivel": "nao",
+  "nome": "ABAP"
+ },
  "activate unified audiences": {
   "motivo": "Nenhuma experiência em ativação de audiências.",
   "nivel": "nao",
@@ -107,6 +112,11 @@
   "motivo": "nenhuma experiência ou menção a arquiteturas de IA",
   "nivel": "nao",
   "nome": "AI architectures"
+ },
+ "ai-enabled workflows": {
+  "motivo": "usa ML/matching, não IA generativa explícita",
+  "nivel": "parcial",
+  "nome": "AI-enabled workflows"
  },
  "ai/ml": {
   "motivo": "Usa scikit-learn e técnicas de matching probabilístico",
@@ -598,6 +608,11 @@
   "nivel": "nao",
   "nome": "CDR"
  },
+ "celery": {
+  "motivo": "sem evidência de uso",
+  "nivel": "nao",
+  "nome": "Celery"
+ },
  "census": {
   "motivo": "Ferramenta específica nunca usada, sem relação próxima",
   "nivel": "nao",
@@ -933,6 +948,11 @@
   "nivel": "parcial",
   "nome": "Data Lake"
  },
+ "data lakehouse": {
+  "motivo": "experiência com Data Lake/DW próxima",
+  "nivel": "parcial",
+  "nome": "Data lakehouse"
+ },
  "data lineage": {
   "motivo": "Desenvolve pipelines, mas não menciona rastreamento explícito",
   "nivel": "parcial",
@@ -947,6 +967,11 @@
   "motivo": "faz normalização e integração de dados heterogêneos",
   "nivel": "tem",
   "nome": "Data Mapping"
+ },
+ "data mastering": {
+  "motivo": "golden record/survivorship próximos do que ele faz",
+  "nivel": "parcial",
+  "nome": "Data Mastering"
  },
  "data matching": {
   "motivo": "core da atuação profissional",
@@ -1277,6 +1302,11 @@
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
   "nome": "Django"
+ },
+ "django orm": {
+  "motivo": "sem evidência de uso",
+  "nivel": "nao",
+  "nome": "Django ORM"
  },
  "dlo/dmo models": {
   "motivo": "Nenhuma experiência ou estudo mencionado.",
@@ -1827,6 +1857,11 @@
   "motivo": "conexões de clusters de entidades próximas a modelagem em grafos",
   "nivel": "parcial",
   "nome": "Graph Data Modeling"
+ },
+ "graph data modelling": {
+  "motivo": "clustering de entidades próximo a grafos",
+  "nivel": "parcial",
+  "nome": "Graph data modelling"
  },
  "graph data structures": {
   "motivo": "Usa clustering de componentes conexos em pipelines",
@@ -3018,6 +3053,11 @@
   "nivel": "nao",
   "nome": "PMP"
  },
+ "polars": {
+  "motivo": "domina Python/Spark, fácil adaptação",
+  "nivel": "parcial",
+  "nome": "Polars"
+ },
  "postgis": {
   "motivo": "sem evidência de extensão espacial de SQL",
   "nivel": "nao",
@@ -3268,6 +3308,11 @@
   "nivel": "nao",
   "nome": "RDF/OWL"
  },
+ "rdf/sparql": {
+  "motivo": "sem evidência no currículo",
+  "nivel": "nao",
+  "nome": "RDF/SPARQL"
+ },
  "rds": {
   "motivo": "sem evidência de AWS",
   "nivel": "nao",
@@ -3277,6 +3322,11 @@
   "motivo": "sem evidência de desenvolvimento frontend",
   "nivel": "nao",
   "nome": "React"
+ },
+ "real-time data pipelines": {
+  "motivo": "pipelines em lote, não tempo real explícito",
+  "nivel": "parcial",
+  "nome": "Real-time data pipelines"
  },
  "recall": {
   "motivo": "Avaliação de modelo inclui métrica de recall",
@@ -3478,6 +3528,11 @@
   "nivel": "nao",
   "nome": "SAP FI/CO"
  },
+ "sap hana": {
+  "motivo": "sem evidência no currículo",
+  "nivel": "nao",
+  "nome": "SAP HANA"
+ },
  "sap hcm": {
   "motivo": "Nenhuma experiência ou menção ao SAP HCM",
   "nivel": "nao",
@@ -3607,6 +3662,11 @@
   "motivo": "Cria grupos de registros semelhantes.",
   "nivel": "parcial",
   "nome": "segments"
+ },
+ "semantic layers": {
+  "motivo": "sem evidência direta",
+  "nivel": "nao",
+  "nome": "Semantic layers"
  },
  "semantic search": {
   "motivo": "usa Elasticsearch, próximo de busca semântica",
@@ -4092,6 +4152,11 @@
   "motivo": "ferramenta específica nunca usada",
   "nivel": "nao",
   "nome": "Veeva CRM"
+ },
+ "vendor data normalization": {
+  "motivo": "normaliza dados heterogêneos de múltiplas fontes",
+  "nivel": "tem",
+  "nome": "Vendor data normalization"
  },
  "vertex ai": {
   "motivo": "sem evidência, só scikit-learn/Jupyter local",

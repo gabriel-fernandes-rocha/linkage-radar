@@ -1,5 +1,54 @@
 [
  {
+  "data": "2026-12-18",
+  "habilidade": "data lineage",
+  "pct_vagas": 1,
+  "nivel_atual": "parcial",
+  "o_que_e": "Data lineage é o rastreamento do caminho que os dados percorrem desde a origem até o consumo final, mostrando transformações, dependências entre tabelas/jobs e impacto de mudanças. Envolve metadados técnicos (de onde veio, o que mudou) e, em geral, ferramentas que capturam isso automaticamente ou via documentação manual. No contexto de entity resolution, é crucial para auditar como um registro golden record foi formado a partir de fontes diversas.",
+  "por_que_pedem": "Em projetos de MDM e entity resolution, auditores e áreas regulatórias (saúde, dados pessoais) exigem explicar de onde veio cada decisão de matching e quais fontes alimentaram um registro final. Lineage também ajuda engenheiros a debugar pipelines complexos e avaliar impacto de mudanças em schemas ou regras de blocking/scoring.",
+  "ponte_com_o_que_voce_sabe": "Você já pensa em lineage implicitamente: seu pipeline de ingestão, normalização, blocking, scoring e QA é, na prática, uma cadeia de transformações rastreável. Com Spark e SQL você já gera logs e metadados de execução; falta formalizar isso com ferramentas/padrões de mercado (OpenLineage, dbt docs, Marquez) e saber explicar o conceito com vocabulário correto em entrevista.",
+  "minimo_para_ficar_apto": [
+   "Saber definir lineage técnico vs lineage de negócio",
+   "Entender a diferença entre column-level lineage e table-level lineage",
+   "Conhecer pelo menos uma ferramenta de referência (OpenLineage, Marquez, ou dbt) e como ela se integra com Spark/Airflow",
+   "Saber explicar como lineage ajuda em auditoria, debugging e compliance (LGPD/GDPR)",
+   "Ter um exemplo prático de como documentaria lineage no seu próprio pipeline de record linkage"
+  ],
+  "plano_rapido": [
+   "1h: ler overview do OpenLineage (conceito e arquitetura)",
+   "2h: estudar documentação do Marquez (UI, API, modelo de dados)",
+   "2h: ver como Airflow/dbt geram lineage automaticamente (dbt docs generate, OpenLineage integration com Spark)",
+   "2h: desenhar no papel o lineage do seu pipeline atual (fontes -> normalização -> blocking -> scoring -> golden record)",
+   "1h: praticar explicar o conceito em voz alta, com exemplo do seu projeto de saúde pública"
+  ],
+  "mini_projeto": "Documente o lineage do seu pipeline de entity resolution usando OpenLineage integrado ao Spark: instrumente os jobs de ingestão, normalização, blocking e scoring para emitir eventos de lineage, visualize no Marquez (rodando localmente via Docker) e gere um diagrama mostrando como um golden record foi formado a partir de múltiplas fontes, com versionamento de regras de matching.",
+  "como_colocar_no_curriculo": "Implementei rastreamento de linhagem de dados (data lineage) em pipeline de entity resolution com Spark e OpenLineage/Marquez, documentando origem e transformações de registros golden record para auditoria e compliance.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "O que é data lineage e por que é importante em entity resolution?",
+    "resposta": "É o rastreamento de como um registro final (golden record) foi formado, desde as fontes originais até as transformações de normalização, blocking, scoring e merge. É importante para auditoria, debugging e compliance, pois permite explicar por que dois registros foram considerados a mesma entidade."
+   },
+   {
+    "pergunta": "Qual a diferença entre lineage em nível de tabela e em nível de coluna?",
+    "resposta": "Lineage em nível de tabela mostra quais tabelas alimentam quais outras; lineage em nível de coluna (column-level) rastreia exatamente quais colunas de origem influenciaram cada coluna de destino, o que é mais granular e útil para debugar transformações complexas como as de matching."
+   },
+   {
+    "pergunta": "Como você integraria lineage num pipeline Spark existente?",
+    "resposta": "Usaria o OpenLineage, que tem um listener/integração nativa para Spark, emitindo eventos de lineage automaticamente a cada job, que podem ser enviados para um backend como Marquez para visualização e consulta via API."
+   },
+   {
+    "pergunta": "Como lineage ajuda em compliance com LGPD/GDPR?",
+    "resposta": "Permite mostrar exatamente quais fontes de dados pessoais contribuíram para um registro final, rastrear quando e como dados foram processados, e responder solicitações de titulares sobre origem e uso de seus dados, algo essencial em contextos de saúde pública e registro civil."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial do OpenLineage (openlineage.io)",
+   "Documentação do Marquez (projeto open source da LF AI & Data)",
+   "Documentação do dbt sobre lineage (docs.getdbt.com)",
+   "Documentação do Apache Atlas (para contexto de governança de dados em larga escala)"
+  ]
+ },
+ {
   "data": "2026-12-17",
   "habilidade": "MLOps",
   "pct_vagas": 1,
