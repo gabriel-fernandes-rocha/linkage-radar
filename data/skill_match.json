@@ -1638,6 +1638,11 @@
   "nivel": "nao",
   "nome": "FSLDM"
  },
+ "full-text search": {
+  "motivo": "Usa Elasticsearch em produção",
+  "nivel": "tem",
+  "nome": "Full-text search"
+ },
  "fuzzy": {
   "motivo": "aplica fuzzy matching com RapidFuzz e Splink",
   "nivel": "tem",
@@ -1847,6 +1852,11 @@
   "motivo": "clustering de entidades implica componentes conexos",
   "nivel": "parcial",
   "nome": "Graph algorithms"
+ },
+ "graph analytics": {
+  "motivo": "Clustering de entidades próximo de componentes conexos/grafos",
+  "nivel": "parcial",
+  "nome": "Graph analytics"
  },
  "graph clustering": {
   "motivo": "componentes conexos para clustering de entidades em produção",
@@ -2788,6 +2798,11 @@
   "nivel": "nao",
   "nome": "NetSuite"
  },
+ "network analysis": {
+  "motivo": "Resolução de entidades envolve conceitos de grafos/clusters",
+  "nivel": "parcial",
+  "nome": "Network analysis"
+ },
  "next.js": {
   "motivo": "Tecnologia front-end não citada.",
   "nivel": "nao",
@@ -2948,6 +2963,11 @@
   "nivel": "nao",
   "nome": "Oracle GoldenGate"
  },
+ "osdu": {
+  "motivo": "sem evidência, domínio petróleo não relacionado",
+  "nivel": "nao",
+  "nome": "OSDU"
+ },
  "owl": {
   "motivo": "sem evidência de ontologias formais",
   "nivel": "nao",
@@ -3102,6 +3122,11 @@
   "motivo": "sem evidência de scripting Windows",
   "nivel": "nao",
   "nome": "PowerShell"
+ },
+ "ppdm": {
+  "motivo": "sem evidência, modelo de dados específico não usado",
+  "nivel": "nao",
+  "nome": "PPDM"
  },
  "precision": {
   "motivo": "Avaliação de modelo inclui métrica de precisão",
@@ -3437,6 +3462,11 @@
   "motivo": "sem evidência de uso no currículo",
   "nivel": "nao",
   "nome": "Ruby"
+ },
+ "rust": {
+  "motivo": "sem evidência de uso, só Python/Spark",
+  "nivel": "nao",
+  "nome": "Rust"
  },
  "rxnorm": {
   "motivo": "sem evidência",
@@ -4048,6 +4078,11 @@
   "nivel": "nao",
   "nome": "TigerGraph"
  },
+ "time series forecasting": {
+  "motivo": "sem evidência de séries temporais no currículo",
+  "nivel": "nao",
+  "nome": "Time Series Forecasting"
+ },
  "tiss/tuss": {
   "motivo": "sem evidência de padrões de saúde suplementar",
   "nivel": "nao",
@@ -4168,6 +4203,11 @@
   "nivel": "nao",
   "nome": "Vision-language models"
  },
+ "vllm": {
+  "motivo": "sem evidência, não é foco em LLMs",
+  "nivel": "nao",
+  "nome": "vLLM"
+ },
  "warehouse-to-lakehouse migration": {
   "motivo": "Conhece Data Warehouse/Lake, sem migração explícita",
   "nivel": "parcial",
@@ -4252,6 +4292,11 @@
   "motivo": "sem evidência",
   "nivel": "nao",
   "nome": "Z3"
+ },
+ "zendesk": {
+  "motivo": "sem evidência de uso de ferramenta de atendimento",
+  "nivel": "nao",
+  "nome": "Zendesk"
  },
  "zephr": {
   "motivo": "sem evidência",

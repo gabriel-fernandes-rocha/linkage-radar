@@ -1,5 +1,56 @@
 [
  {
+  "data": "2026-12-19",
+  "habilidade": "Delta Lake",
+  "pct_vagas": 1,
+  "nivel_atual": "parcial",
+  "o_que_e": "Delta Lake é uma camada de armazenamento open source que adiciona transações ACID, versionamento (time travel), schema enforcement e evolução de esquema sobre arquivos Parquet em data lakes. Funciona integrado ao Spark, permitindo upserts (MERGE INTO), deletes e updates em dados que antes eram apenas append-only. É a base do Databricks Lakehouse, mas pode rodar em qualquer ambiente Spark.",
+  "por_que_pedem": "Em MDM e entity resolution, pipelines precisam atualizar registros golden (merge de entidades, correções de matching, reprocessamento incremental) sem reescrever datasets inteiros. Delta Lake resolve isso com MERGE INTO e garante consistência transacional, auditoria via time travel e qualidade de dados, requisitos comuns em vagas que mencionam Databricks e arquitetura MDM.",
+  "ponte_com_o_que_voce_sabe": "Você já domina Spark DataFrames, pipelines de ingestão/normalização e lida com atualização de entidades golden em record linkage, exatamente o caso de uso central do Delta Lake (upsert de clusters de entidades). A transição é mais sintática que conceitual: trocar write.parquet por format('delta'), aprender MERGE INTO e otimizações como Z-Ordering e OPTIMIZE.",
+  "minimo_para_ficar_apto": [
+   "Saber criar e ler tabelas Delta (format delta, saveAsTable)",
+   "Entender e escrever MERGE INTO para upsert/scd",
+   "Conhecer time travel (VERSION AS OF, TIMESTAMP AS OF) e por que serve para auditoria",
+   "Saber o que são transaction log (_delta_log), ACID e schema evolution",
+   "Conhecer comandos de manutenção: OPTIMIZE, VACUUM, Z-ORDER BY",
+   "Diferenciar Delta Lake de Parquet puro e justificar quando usar cada um"
+  ],
+  "plano_rapido": [
+   "2h: ler a documentação oficial do Delta Lake (delta.io) seção Quickstart e conceitos básicos",
+   "2h: hands-on no Databricks Community Edition ou Spark local criando tabela Delta, fazendo insert/update/delete",
+   "2h: praticar MERGE INTO simulando upsert de golden records (caso real de entity resolution)",
+   "1h: estudar time travel, OPTIMIZE, VACUUM e Z-Ordering",
+   "1h: ler sobre schema evolution e constraints (NOT NULL, CHECK)",
+   "1h: revisar diferenças Delta vs Parquet vs Iceberg para falar com segurança na entrevista"
+  ],
+  "mini_projeto": "Monte um pipeline pequeno em Spark+Delta Lake que recebe lotes incrementais de registros (simulando dados de saúde ou cadastro), aplica seu processo de normalização e blocking, gera matches com Splink, e usa MERGE INTO para atualizar uma tabela Delta de 'golden entities', mantendo histórico via time travel para auditoria de mudanças de cluster ao longo do tempo.",
+  "como_colocar_no_curriculo": "Pipelines de resolução de entidades com atualização incremental de golden records via Delta Lake (MERGE INTO, time travel e otimização de tabelas) integrados a Spark e Splink.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "O que é o transaction log do Delta Lake e para que serve?",
+    "resposta": "É o _delta_log, uma sequência ordenada de arquivos JSON que registra cada operação (insert, update, delete, schema change) feita na tabela. Ele garante ACID, permite time travel e reconstrução de qualquer versão anterior da tabela, e é a base para controle de concorrência otimista."
+   },
+   {
+    "pergunta": "Como você usaria Delta Lake para resolver o problema de atualizar clusters de entidades sem reprocessar tudo?",
+    "resposta": "Usaria MERGE INTO comparando a tabela golden existente com os novos registros/matches gerados pelo Splink, atualizando clusters existentes (UPDATE), inserindo novos (INSERT) e opcionalmente tratando merges de clusters como deleção lógica, mantendo histórico via time travel para auditoria."
+   },
+   {
+    "pergunta": "Qual a diferença entre Delta Lake e Parquet puro?",
+    "resposta": "Parquet é apenas um formato de arquivo colunar, sem controle transacional, schema enforcement nativo ou histórico de versões. Delta Lake adiciona uma camada de metadados (transaction log) sobre arquivos Parquet, trazendo ACID, time travel, updates/deletes eficientes e schema evolution, coisas que Parquet puro não oferece."
+   },
+   {
+    "pergunta": "O que é Z-Ordering e quando usar?",
+    "resposta": "É uma técnica de co-localização de dados em arquivos baseada em múltiplas colunas, otimizando filtros (data skipping) para queries que filtram por essas colunas frequentemente. Útil em tabelas grandes, por exemplo, otimizando por chave de blocking ou ID de entidade para acelerar lookups."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial Delta Lake (delta.io) seção Quickstart e Guides",
+   "Databricks Documentation, seção Delta Lake",
+   "Curso gratuito Databricks Academy: Delta Lake introdutório",
+   "Livro/Guia 'Delta Lake: The Definitive Guide' (O'Reilly, Databricks)"
+  ]
+ },
+ {
   "data": "2026-12-18",
   "habilidade": "data lineage",
   "pct_vagas": 1,

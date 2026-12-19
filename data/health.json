@@ -1,5 +1,5 @@
 {
- "data": "2026-12-18",
+ "data": "2026-12-19",
  "status": "problema",
  "checks": [
   {
@@ -20,29 +20,29 @@
   {
    "status": "atencao",
    "nome": "LinkedIn logado",
-   "detalhe": "sem varredura com sucesso há 8 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
+   "detalhe": "sem varredura com sucesso há 9 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
   }
  ],
  "fontes": {
   "jobs/adzuna": 0,
-  "jobs/remoteok": 100,
-  "jobs/remotive": 180,
-  "jobs/greenhouse": 1208,
-  "jobs/lever": 314,
+  "jobs/remoteok": 99,
+  "jobs/remotive": 195,
+  "jobs/greenhouse": 1186,
+  "jobs/lever": 315,
   "jobs/ashby": 64,
   "jobs/hn_who_is_hiring": 2,
   "jobs/serpapi_google_jobs": 6,
-  "jobs/gupy": 151,
-  "jobs/himalayas": 95,
+  "jobs/gupy": 143,
+  "jobs/himalayas": 90,
   "jobs/jobicy": 150,
   "jobs/workable": -1,
-  "jobs/weworkremotely": 873,
-  "jobs/social_posts": 5,
-  "jobs/linkedin_guest": 39,
-  "papers/arxiv": 11,
+  "jobs/weworkremotely": 856,
+  "jobs/social_posts": 0,
+  "jobs/linkedin_guest": 24,
+  "papers/arxiv": 12,
   "papers/openalex": 175,
-  "linkedin/posts": 11,
-  "network/perfis": 11
+  "linkedin/posts": 10,
+  "network/perfis": 6
  },
  "falhas": [
   "jobs/workable falhou: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=data+linkage+analyst",
