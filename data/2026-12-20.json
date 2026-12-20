@@ -1,0 +1,135 @@
+{
+  "data": "2026-12-20",
+  "gerado_em": "2026-12-19T22:54-03:00",
+  "llm": true,
+  "serpapi_orcamento": 8,
+  "vagas": [
+    {
+      "tipo": "vaga",
+      "titulo": "Customer Engagement Working Student - LinkedIn求人",
+      "url": "https://jp.linkedin.com/jobs/view/customer-engagement-working-student-at-moody-s-corporation-4502716730",
+      "empresa": "",
+      "local": "",
+      "fonte": "Post · linkedin.com",
+      "social": true,
+      "publicada_em": null,
+      "score": 4,
+      "juiz": "anthropic",
+      "motivo": "Vaga concreta de estágio com foco central em entity matching manual entre listas de empresas e base de dados global, alinhado com record linkage.",
+      "resumo": "Estágio na Moody's em Customer Engagement realizando manual entity matching para verificação e alinhamento de listas de empresas clientes com base de dados global. Responsabilidade central alinhada com matching de registros e resolução de entidades.",
+      "confianca": 0.95,
+      "requisitos": {
+        "obrigatorios": [],
+        "desejaveis": []
+      },
+      "senioridade": "nao_informado",
+      "modalidade": "nao_informado",
+      "local_contratacao": {
+        "escopo": "nao_informado",
+        "paises": [],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "nao_informado",
+      "anos_experiencia_min": null,
+      "ingles": "nao_informado",
+      "foco_er": 0.7,
+      "encaixe": 0.33,
+      "compat_detalhe": {
+        "habilidades": 50,
+        "senioridade": 85,
+        "local": 60,
+        "ingles": 100,
+        "foco": 96,
+        "senioridade_txt": "nível nao informado",
+        "local_txt": "local de contratação não informado",
+        "faltam": [],
+        "parciais": [],
+        "estimado": false
+      }
+    }
+  ],
+  "eventos": [],
+  "papers": [
+    {
+      "tipo": "paper",
+      "titulo": "Named Entity Disambiguation Search in Generative AI and Search Engine Orchestration: A GASEO-Integrated Architecture for Ambiguous Entity Resolution and Dual-Channel Resource Delivery",
+      "url": "https://doi.org/10.5281/zenodo.25377465",
+      "autores": "Jincheng Zhang",
+      "data": "2026-12-18",
+      "fonte": "OpenAlex",
+      "score": 3,
+      "juiz": "anthropic",
+      "motivo": "Paper sobre disambiguação de entidades nomeadas (entity disambiguation), que é um subproblema central de entity resolution e record linkage em contexto de recuperação de informação.",
+      "resumo": "Propõe capacidade de busca dedicada para disambiguar entidades com nomes idênticos ou similares em arquitetura de orquestração de IA generativa e motores de busca. Aborda identificação, distinção e verificação de entidades usando pistas contextuais, atributos e relacionamentos.",
+      "confianca": 0.92
+    }
+  ],
+  "linkedin": [],
+  "vagas_abertas_total": 127,
+  "vagas_arquivadas_total": 323,
+  "rede": {
+    "pessoas_novas": 0,
+    "empresas_novas": 0
+  },
+  "pilula_mercado": "Neptune",
+  "brasil": {
+    "novas": 0,
+    "abertas": 51,
+    "arquivadas": 122,
+    "rede": {}
+  },
+  "aula": {
+    "dia": 80,
+    "semana": 12,
+    "tema": "Blocking aprendido e blocking moderno",
+    "tipo": "conceito",
+    "titulo": "Meta-blocking: podando o grafo de blocos",
+    "modulo": "Semana 12: Blocking aprendido e blocking moderno",
+    "versao": 2,
+    "objetivo": "Entender como o meta-blocking constrói um grafo de blocos e poda arestas de baixa qualidade para reduzir pares candidatos sem perder recall, aproximando o ideal de blocagem descrito por Christen.",
+    "conceito": "Christen (2012, seç. 4.14, p. 97) define o bloco ideal como aquele em que todo par dentro do bloco tem similaridade acima de um limiar t e todo par entre blocos distintos fica abaixo de t. Na prática, blocking schemes como token blocking geram muitos blocos sobrepostos e pares redundantes, porque um mesmo par de registros pode cair em vários blocos ao mesmo tempo e blocos grandes geram excesso de comparações inúteis (Papadakis et al., 2020).\n\nMeta-blocking ataca esse problema transformando o conjunto de blocos num grafo: cada registro é um nó, e existe uma aresta entre dois registros se eles co-ocorrem em pelo menos um bloco. O peso da aresta estima o quão 'promissor' é aquele par, usando como proxy o número ou a proporção de blocos compartilhados, já que calcular a similaridade completa sim(ri,rj) para todo par seria caro demais (Papadakis et al., 2020).\n\nA ideia central, herdada do trabalho de Bilenko, Kamath e Mooney (2006) sobre adaptive blocking e de Michelson e Knoblock (2006) sobre blocking schemes aprendidos, é que a estrutura de co-ocorrência em blocos já carrega sinal estatístico sobre a chance de match, permitindo podar o grafo e manter só as arestas (pares) mais prováveis antes de rodar comparação cara campo a campo.",
+    "como_funciona": "1. Gere os blocos B1..Bn com qualquer esquema (token blocking, sorted neighbourhood, etc).\n2. Construa o grafo de blocos G: nós = registros; aresta (ri,rj) existe se ri e rj aparecem juntos em ao menos um bloco.\n3. Calcule o peso de cada aresta com um esquema de pesagem:\nCBS(ri,rj) = |Blocks(ri) ∩ Blocks(rj)| (contagem bruta)\nJS(ri,rj) = |Blocks(ri) ∩ Blocks(rj)| / |Blocks(ri) ∪ Blocks(rj)| (Jaccard, normaliza por blocos grandes)\nEJS adiciona um fator de raridade dos blocos para penalizar blocos gigantes.\n4. Aplique um critério de poda:\n- edge-centric: mantém arestas com peso ≥ threshold global (ex.: média dos pesos)\n- node-centric: mantém, para cada nó, apenas as k arestas de maior peso\n5. Reconstrua o conjunto final de pares candidatos a partir das arestas sobreviventes.",
+    "exemplo": "Registros r1..r5, blocos: B1={r1,r2,r3}, B2={r2,r3,r4}, B3={r3,r4,r5}.\n\nPares e peso CBS (blocos em comum):\n(r1,r2)=1, (r1,r3)=1, (r2,r3)=2 [B1,B2], (r2,r4)=1, (r3,r4)=2 [B2,B3], (r3,r5)=1, (r4,r5)=1.\n\nSoma dos pesos = 1+1+2+1+2+1+1 = 9. Média = 9/7 ≈ 1,29.\n\nAplicando edge-centric pruning com threshold = média (1,29), só sobrevivem (r2,r3) e (r3,r4), ambas com peso 2. O grafo cai de 7 para 2 arestas, mantendo os pares que aparecem em múltiplos blocos (mais prováveis de ser matches) e descartando os que aparecem em apenas um bloco isolado.",
+    "na_pratica": "Em pipelines Spark/Python você pode simular meta-blocking sem biblioteca dedicada: construa pares candidatos do blocking normal, agregue por par contando blocos comuns, e filtre por threshold antes de rodar comparação cara (RapidFuzz, Splink).\n\nfrom collections import Counter\nblocks = {'B1':['r1','r2','r3'],'B2':['r2','r3','r4'],'B3':['r3','r4','r5']}\npair_count = Counter()\nfor recs in blocks.values():\n    for i in range(len(recs)):\n        for j in range(i+1,len(recs)):\n            pair_count[tuple(sorted((recs[i],recs[j])))]+=1\nthreshold = sum(pair_count.values())/len(pair_count)\nkept = {p:w for p,w in pair_count.items() if w>=threshold}",
+    "armadilha": "Usar CBS bruto sem normalizar (JS ou EJS) faz blocos gigantes dominarem os pesos e pares raros mas verdadeiros, que aparecem em só um bloco pequeno e específico, serem podados; sempre valide o recall após a poda numa amostra rotulada antes de aplicar em produção.",
+    "desafio": "Você tem blocos B1={r1,r2}, B2={r2,r3,r4}, B3={r1,r4}, B4={r3,r4}. Calcule o peso CBS de cada par candidato gerado por esses blocos, a média dos pesos, e diga quais arestas sobrevivem a um pruning edge-centric com threshold igual à média.",
+    "gabarito": "Pares por bloco: B1: (r1,r2). B2: (r2,r3),(r2,r4),(r3,r4). B3: (r1,r4). B4: (r3,r4).\n\nContagem de blocos comuns (CBS): (r1,r2)=1 [B1]; (r2,r3)=1 [B2]; (r2,r4)=1 [B2]; (r3,r4)=2 [B2,B4]; (r1,r4)=1 [B3].\n\nSoma = 1+1+1+2+1 = 6. Número de arestas distintas = 5. Média = 6/5 = 1,2.\n\nSobrevivem ao pruning (peso ≥ 1,2) apenas as arestas com peso 2: (r3,r4). Todas as demais, com peso 1, são descartadas, reduzindo o grafo de 5 para 1 aresta.",
+    "fontes": [
+      "Christen (2012), seç. 4.14, p. 97 (definição de bloco ideal via limiar de similaridade)",
+      "Papadakis, Skoutas, Thanos & Palpanas (2020), survey sobre meta-blocking e esquemas de pesagem de arestas (CBS, JS, EJS)",
+      "Bilenko, Kamath & Mooney (2006), adaptive blocking e aprendizado de estrutura de blocos",
+      "Michelson & Knoblock (2006), learning blocking schemes for record linkage"
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        97,
+        100
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 3124,
+      "pos_palavras_chave": 4,
+      "aprovados": 1
+    },
+    "eventos": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 185,
+      "pos_palavras_chave": 3,
+      "aprovados": 1
+    },
+    "linkedin": {
+      "brutos": 8,
+      "pos_palavras_chave": 5,
+      "aprovados": 0
+    }
+  },
+  "saude": "problema"
+}

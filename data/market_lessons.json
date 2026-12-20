@@ -1,5 +1,55 @@
 [
  {
+  "data": "2026-12-20",
+  "habilidade": "Neptune",
+  "pct_vagas": 1,
+  "nivel_atual": "nao",
+  "o_que_e": "Amazon Neptune é um banco de dados de grafos totalmente gerenciado na AWS, que suporta modelos de propriedade (Gremlin, openCypher) e RDF (SPARQL). É usado para armazenar e consultar dados fortemente conectados, como redes de identidade, relações entre entidades legais e grafos de conhecimento.",
+  "por_que_pedem": "Em vagas de entity resolution e MDM avançado, depois que você resolve quais registros pertencem à mesma entidade, o próximo passo natural é modelar as relações entre entidades (pessoas, empresas, dispositivos, contas) como um grafo para detectar clusters, fraudes, hierarquias e propagação de identidade. Neptune aparece como a solução gerenciada da AWS para isso, especialmente em times que já usam o ecossistema AWS.",
+  "ponte_com_o_que_voce_sabe": "Você já pensa em termos de nós e arestas mesmo sem perceber: no Splink e no blocking, você conecta registros candidatos por similaridade, o que é literalmente a construção de um grafo de entidades. A modelagem de clusters de entidades resolvidas é quase idêntica ao conceito de componentes conexos em grafos, que o Neptune executa nativamente via algoritmos como Neptune Analytics (PageRank, community detection, connected components). Sua experiência com Elasticsearch para busca e scoring também ajuda a entender rapidamente a lógica de consultas por travessia em Gremlin/openCypher.",
+  "minimo_para_ficar_apto": [
+   "Entender os conceitos básicos de grafos de propriedade: vértices, arestas, propriedades",
+   "Saber escrever queries simples em Gremlin (traversal básico: g.V(), has(), out(), in(), path())",
+   "Entender a diferença entre Neptune (transacional/consulta) e Neptune Analytics (algoritmos de grafo em memória)",
+   "Saber como carregar dados em Neptune via bulk loader a partir de S3 (CSV/Gremlin ou RDF)",
+   "Conhecer os casos de uso típicos: detecção de fraude, grafos de identidade, hierarquias organizacionais"
+  ],
+  "plano_rapido": [
+   "2h: ler a documentação oficial da AWS sobre Amazon Neptune (visão geral e arquitetura)",
+   "3h: fazer o tutorial oficial 'Getting Started with Amazon Neptune' criando um cluster de teste (free tier ou sandbox)",
+   "4h: praticar queries Gremlin básicas usando o Gremlin Console ou o notebook Jupyter integrado do Neptune",
+   "3h: estudar Neptune Analytics e rodar um algoritmo de connected components ou PageRank num dataset pequeno",
+   "2h: ler sobre bulk loading de S3 para Neptune e formatos de arquivo aceitos",
+   "2h: montar um mini projeto de portfólio conectando seu conhecimento de entity resolution a um grafo"
+  ],
+  "mini_projeto": "Pegue um dataset de registros já resolvidos pelo Splink (clusters de entidades), exporte os pares de match como arestas e os registros como vértices, carregue isso em uma instância Neptune (ou Neptune Analytics via notebook gratuito), e rode um algoritmo de connected components para validar se os clusters do Splink batem com os componentes do grafo. Documente no GitHub com um notebook explicando a ponte entre record linkage e modelagem de grafos.",
+  "como_colocar_no_curriculo": "Exploração prática de Amazon Neptune para modelagem de grafos de identidade a partir de clusters de entidades resolvidos via Splink, incluindo queries Gremlin e análise de componentes conexos (nível familiarização).",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "O que é Amazon Neptune e quando você usaria um banco de grafos em vez de um relacional?",
+    "resposta": "Neptune é um banco de grafos gerenciado da AWS que suporta Gremlin e SPARQL. Usamos grafos quando o valor está nas relações entre entidades, como redes de identidade, fraude ou hierarquias, onde consultas de travessia em múltiplos saltos seriam muito custosas em SQL relacional."
+   },
+   {
+    "pergunta": "Como você relacionaria entity resolution com modelagem de grafos?",
+    "resposta": "Depois de resolver entidades com técnicas de matching, os clusters resultantes podem ser representados como componentes conexos de um grafo, onde vértices são registros e arestas são pares considerados match. Isso permite detectar inconsistências, sobreposições e hierarquias que o matching simples não revela."
+   },
+   {
+    "pergunta": "Qual a diferença entre Neptune e Neptune Analytics?",
+    "resposta": "Neptune é o banco transacional otimizado para consultas de leitura/escrita em grafos persistentes. Neptune Analytics é voltado para análises em memória de larga escala, como PageRank, detecção de comunidades e connected components, ideal para cargas analíticas pontuais."
+   },
+   {
+    "pergunta": "Você já usou Neptune em produção?",
+    "resposta": "Ainda não, mas tenho experiência prática equivalente construindo e validando clusters de entidades com Splink e Elasticsearch, e explorei Neptune em um projeto pessoal para validar esses clusters via connected components, entendendo a arquitetura e as queries básicas em Gremlin."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial da AWS: Amazon Neptune Developer Guide",
+   "Documentação oficial da AWS: Amazon Neptune Analytics",
+   "Tutorial oficial AWS: Getting Started with Amazon Neptune",
+   "Apache TinkerPop Gremlin documentation (linguagem de query usada pelo Neptune)"
+  ]
+ },
+ {
   "data": "2026-12-19",
   "habilidade": "Delta Lake",
   "pct_vagas": 1,
