@@ -153,6 +153,11 @@
   "nivel": "nao",
   "nome": "Amazon Neptune"
  },
+ "amdm": {
+  "motivo": "sem evidência de gestão de dados mestres formal",
+  "nivel": "nao",
+  "nome": "AMDM"
+ },
  "analytics interfaces": {
   "motivo": "Não desenvolve interfaces analíticas.",
   "nivel": "nao",
@@ -543,6 +548,11 @@
   "nivel": "tem",
   "nome": "candidate generation"
  },
+ "capec": {
+  "motivo": "sem relação com segurança/ameaças",
+  "nivel": "nao",
+  "nome": "CAPEC"
+ },
  "carin blue button": {
   "motivo": "sem evidência de FHIR/interoperabilidade saúde no currículo",
   "nivel": "nao",
@@ -758,6 +768,11 @@
   "nivel": "nao",
   "nome": "Copado"
  },
+ "cpe": {
+  "motivo": "sem evidência de segurança cibernética",
+  "nivel": "nao",
+  "nome": "CPE"
+ },
  "cpra": {
   "motivo": "sem menção a compliance de privacidade EUA",
   "nivel": "nao",
@@ -813,6 +828,11 @@
   "nivel": "nao",
   "nome": "CTV"
  },
+ "cursor": {
+  "motivo": "sem menção a ferramenta Cursor IDE",
+  "nivel": "nao",
+  "nome": "Cursor"
+ },
  "customer 360": {
   "motivo": "conceito próximo de golden record/MDM",
   "nivel": "parcial",
@@ -848,6 +868,11 @@
   "nivel": "nao",
   "nome": "cutover"
  },
+ "cve": {
+  "motivo": "sem evidência de segurança cibernética",
+  "nivel": "nao",
+  "nome": "CVE"
+ },
  "cvi": {
   "motivo": "conceito MDM próximo de entity resolution",
   "nivel": "parcial",
@@ -857,6 +882,11 @@
   "motivo": "Sem evidência de códigos de vacinação CVX no currículo",
   "nivel": "nao",
   "nome": "CVX"
+ },
+ "cwe": {
+  "motivo": "sem evidência de segurança cibernética",
+  "nivel": "nao",
+  "nome": "CWE"
  },
  "cypher": {
   "motivo": "sem evidência de uso de Neo4j/Cypher",
@@ -1122,6 +1152,11 @@
   "motivo": "usa Spark, próximo de Databricks",
   "nivel": "parcial",
   "nome": "Databricks certification"
+ },
+ "databricks certifications": {
+  "motivo": "usa Spark, falta certificação específica Databricks",
+  "nivel": "parcial",
+  "nome": "Databricks certifications"
  },
  "databricks genie": {
   "motivo": "usa Spark, próximo do ecossistema Databricks",
@@ -1727,6 +1762,11 @@
   "motivo": "sem evidência de features geoespaciais",
   "nivel": "nao",
   "nome": "Geospatial Features"
+ },
+ "gis": {
+  "motivo": "sem evidência de dados geoespaciais",
+  "nivel": "nao",
+  "nome": "GIS"
  },
  "git": {
   "motivo": "não há menção no currículo",
@@ -2693,6 +2733,11 @@
   "nivel": "parcial",
   "nome": "MinHash"
  },
+ "mitre att&ck": {
+  "motivo": "sem relação com segurança/ameaças",
+  "nivel": "nao",
+  "nome": "MITRE ATT&CK"
+ },
  "ml-assisted matching": {
   "motivo": "Usa Splink e scikit-learn para matching probabilístico",
   "nivel": "tem",
@@ -2862,6 +2907,11 @@
   "motivo": "sem evidência de processamento de imagens",
   "nivel": "nao",
   "nome": "OCR"
+ },
+ "ocsf": {
+  "motivo": "sem evidência de esquema de segurança cibernética",
+  "nivel": "nao",
+  "nome": "OCSF"
  },
  "ofsdf": {
   "motivo": "Modelo financeiro Oracle não mencionado",
@@ -3388,6 +3438,11 @@
   "nivel": "nao",
   "nome": "Redis"
  },
+ "redpanda": {
+  "motivo": "sem experiência com streaming/mensageria",
+  "nivel": "nao",
+  "nome": "Redpanda"
+ },
  "redshift": {
   "motivo": "SQL forte, mas sem Redshift específico",
   "nivel": "parcial",
@@ -3638,6 +3693,11 @@
   "nivel": "nao",
   "nome": "Scala"
  },
+ "schema evolution": {
+  "motivo": "sem evidência no currículo",
+  "nivel": "nao",
+  "nome": "schema evolution"
+ },
  "schema mapping": {
   "motivo": "integra fontes heterogêneas sem chave única, próximo",
   "nivel": "parcial",
@@ -3727,6 +3787,11 @@
   "motivo": "Salesforce Marketing Cloud não mencionado.",
   "nivel": "nao",
   "nome": "SFMC"
+ },
+ "sglang": {
+  "motivo": "sem evidência de LLM serving frameworks",
+  "nivel": "nao",
+  "nome": "SGLang"
  },
  "shacl": {
   "motivo": "sem evidência de uso de RDF/SHACL",
@@ -3953,6 +4018,11 @@
   "nivel": "parcial",
   "nome": "Stibo Systems"
  },
+ "stix 2.1": {
+  "motivo": "sem relação com inteligência de ameaças",
+  "nivel": "nao",
+  "nome": "STIX 2.1"
+ },
  "streaming": {
   "motivo": "Pipelines são em lote, não streaming",
   "nivel": "nao",
@@ -4057,6 +4127,11 @@
   "motivo": "sem evidência, usa scikit-learn",
   "nivel": "nao",
   "nome": "TensorFlow"
+ },
+ "tensorrt-llm": {
+  "motivo": "sem evidência de otimização de LLMs",
+  "nivel": "nao",
+  "nome": "TensorRT-LLM"
  },
  "terraform": {
   "motivo": "sem evidência de infraestrutura como código",

@@ -1,5 +1,5 @@
 {
- "data": "2026-12-20",
+ "data": "2026-12-21",
  "status": "problema",
  "checks": [
   {
@@ -19,30 +19,35 @@
   },
   {
    "status": "atencao",
+   "nome": "Cota SerpAPI",
+   "detalhe": "32 buscas restantes para 11 dias (~2/dia; LinkedIn e pessoas têm prioridade)"
+  },
+  {
+   "status": "atencao",
    "nome": "LinkedIn logado",
-   "detalhe": "sem varredura com sucesso há 10 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
+   "detalhe": "sem varredura com sucesso há 11 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
   }
  ],
  "fontes": {
   "jobs/adzuna": 0,
   "jobs/remoteok": 99,
-  "jobs/remotive": 195,
-  "jobs/greenhouse": 1185,
+  "jobs/remotive": 210,
+  "jobs/greenhouse": 1183,
   "jobs/lever": 315,
   "jobs/ashby": 64,
   "jobs/hn_who_is_hiring": 2,
-  "jobs/serpapi_google_jobs": 6,
-  "jobs/gupy": 144,
+  "jobs/serpapi_google_jobs": 0,
+  "jobs/gupy": 140,
   "jobs/himalayas": 90,
   "jobs/jobicy": 150,
   "jobs/workable": -1,
-  "jobs/weworkremotely": 824,
-  "jobs/social_posts": 11,
-  "jobs/linkedin_guest": 39,
+  "jobs/weworkremotely": 798,
+  "jobs/social_posts": 12,
+  "jobs/linkedin_guest": 27,
   "papers/arxiv": 10,
   "papers/openalex": 175,
-  "linkedin/posts": 8,
-  "network/perfis": 7
+  "linkedin/posts": 11,
+  "network/perfis": 11
  },
  "falhas": [
   "jobs/workable falhou: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=data+linkage+analyst",

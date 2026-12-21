@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20",
+ "atualizado_em": "2026-12-21",
  "geral": {
   "vagas_analisadas": 122,
   "ranking": [
@@ -204,19 +204,19 @@
     "voce": "tem"
    },
    {
-    "nome": "modelagem de dados",
-    "vagas": 7,
-    "pct": 6,
-    "obrigatorio": 5,
-    "desejavel": 2,
-    "voce": "parcial"
-   },
-   {
     "nome": "IA",
     "vagas": 7,
     "pct": 6,
     "obrigatorio": 7,
     "desejavel": 0,
+    "voce": "parcial"
+   },
+   {
+    "nome": "modelagem de dados",
+    "vagas": 7,
+    "pct": 6,
+    "obrigatorio": 5,
+    "desejavel": 2,
     "voce": "parcial"
    },
    {
@@ -276,20 +276,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Data Governance",
-    "vagas": 5,
-    "pct": 4,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "parcial"
-   },
-   {
     "nome": "PySpark",
     "vagas": 5,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 1,
     "voce": "tem"
+   },
+   {
+    "nome": "Data Governance",
+    "vagas": 5,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "Terraform",
@@ -396,19 +396,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Great Expectations",
-    "vagas": 4,
-    "pct": 3,
-    "obrigatorio": 3,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "Alation",
     "vagas": 4,
     "pct": 3,
     "obrigatorio": 1,
     "desejavel": 3,
+    "voce": "nao"
+   },
+   {
+    "nome": "Great Expectations",
+    "vagas": 4,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -452,19 +452,19 @@
     "voce": "tem"
    },
    {
-    "nome": "Retrieval",
-    "vagas": 3,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "Amazon Neptune",
     "vagas": 3,
     "pct": 2,
     "obrigatorio": 2,
     "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Retrieval",
+    "vagas": 3,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -588,7 +588,7 @@
     "voce": "nao"
    },
    {
-    "nome": "matching",
+    "nome": "Golden Record",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -596,7 +596,7 @@
     "voce": "tem"
    },
    {
-    "nome": "Golden Record",
+    "nome": "matching",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -612,14 +612,6 @@
     "voce": "nao"
    },
    {
-    "nome": "graph databases",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 0,
-    "desejavel": 2,
-    "voce": "parcial"
-   },
-   {
     "nome": "Entity Matching",
     "vagas": 2,
     "pct": 2,
@@ -628,7 +620,15 @@
     "voce": "tem"
    },
    {
-    "nome": "Braze",
+    "nome": "graph databases",
+    "vagas": 2,
+    "pct": 2,
+    "obrigatorio": 0,
+    "desejavel": 2,
+    "voce": "parcial"
+   },
+   {
+    "nome": "S3",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -636,7 +636,7 @@
     "voce": "nao"
    },
    {
-    "nome": "S3",
+    "nome": "Braze",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -790,9 +790,9 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
-     "Deep Learning",
+     "TensorFlow",
      "PyTorch",
-     "TensorFlow"
+     "Deep Learning"
     ],
     "voce": "parcial"
    }
@@ -1002,19 +1002,19 @@
     "voce": "tem"
    },
    {
-    "nome": "modelagem de dados",
-    "vagas": 7,
-    "pct": 6,
-    "obrigatorio": 5,
-    "desejavel": 2,
-    "voce": "parcial"
-   },
-   {
     "nome": "IA",
     "vagas": 7,
     "pct": 6,
     "obrigatorio": 7,
     "desejavel": 0,
+    "voce": "parcial"
+   },
+   {
+    "nome": "modelagem de dados",
+    "vagas": 7,
+    "pct": 6,
+    "obrigatorio": 5,
+    "desejavel": 2,
     "voce": "parcial"
    },
    {
@@ -1074,20 +1074,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Data Governance",
-    "vagas": 5,
-    "pct": 4,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "parcial"
-   },
-   {
     "nome": "PySpark",
     "vagas": 5,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 1,
     "voce": "tem"
+   },
+   {
+    "nome": "Data Governance",
+    "vagas": 5,
+    "pct": 4,
+    "obrigatorio": 4,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "Terraform",
@@ -1194,19 +1194,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Great Expectations",
-    "vagas": 4,
-    "pct": 3,
-    "obrigatorio": 3,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "Alation",
     "vagas": 4,
     "pct": 3,
     "obrigatorio": 1,
     "desejavel": 3,
+    "voce": "nao"
+   },
+   {
+    "nome": "Great Expectations",
+    "vagas": 4,
+    "pct": 3,
+    "obrigatorio": 3,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -1250,19 +1250,19 @@
     "voce": "tem"
    },
    {
-    "nome": "Retrieval",
-    "vagas": 3,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "Amazon Neptune",
     "vagas": 3,
     "pct": 2,
     "obrigatorio": 2,
     "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Retrieval",
+    "vagas": 3,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -1386,7 +1386,7 @@
     "voce": "nao"
    },
    {
-    "nome": "matching",
+    "nome": "Golden Record",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -1394,7 +1394,7 @@
     "voce": "tem"
    },
    {
-    "nome": "Golden Record",
+    "nome": "matching",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -1410,14 +1410,6 @@
     "voce": "nao"
    },
    {
-    "nome": "graph databases",
-    "vagas": 2,
-    "pct": 2,
-    "obrigatorio": 0,
-    "desejavel": 2,
-    "voce": "parcial"
-   },
-   {
     "nome": "Entity Matching",
     "vagas": 2,
     "pct": 2,
@@ -1426,7 +1418,15 @@
     "voce": "tem"
    },
    {
-    "nome": "Braze",
+    "nome": "graph databases",
+    "vagas": 2,
+    "pct": 2,
+    "obrigatorio": 0,
+    "desejavel": 2,
+    "voce": "parcial"
+   },
+   {
+    "nome": "S3",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -1434,7 +1434,7 @@
     "voce": "nao"
    },
    {
-    "nome": "S3",
+    "nome": "Braze",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 1,
@@ -1588,9 +1588,9 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
-     "Deep Learning",
+     "TensorFlow",
      "PyTorch",
-     "TensorFlow"
+     "Deep Learning"
     ],
     "voce": "parcial"
    }
@@ -2056,20 +2056,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Dataflow",
-    "vagas": 11,
-    "pct": 3,
-    "obrigatorio": 10,
-    "desejavel": 1,
-    "voce": "parcial"
-   },
-   {
     "nome": "Cloud Storage",
     "vagas": 11,
     "pct": 3,
     "obrigatorio": 11,
     "desejavel": 0,
     "voce": "pendente"
+   },
+   {
+    "nome": "Dataflow",
+    "vagas": 11,
+    "pct": 3,
+    "obrigatorio": 10,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "Probabilistic forecasting",
@@ -2088,20 +2088,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Azure Data Factory",
-    "vagas": 10,
-    "pct": 3,
-    "obrigatorio": 7,
-    "desejavel": 3,
-    "voce": "nao"
-   },
-   {
     "nome": "CDC",
     "vagas": 10,
     "pct": 3,
     "obrigatorio": 5,
     "desejavel": 5,
     "voce": "parcial"
+   },
+   {
+    "nome": "Azure Data Factory",
+    "vagas": 10,
+    "pct": 3,
+    "obrigatorio": 7,
+    "desejavel": 3,
+    "voce": "nao"
    },
    {
     "nome": "NumPy",
@@ -2160,20 +2160,20 @@
     "voce": "tem"
    },
    {
-    "nome": "Generative AI",
-    "vagas": 9,
-    "pct": 2,
-    "obrigatorio": 1,
-    "desejavel": 8,
-    "voce": "pendente"
-   },
-   {
     "nome": "Microsoft Fabric",
     "vagas": 9,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 6,
     "voce": "nao"
+   },
+   {
+    "nome": "Generative AI",
+    "vagas": 9,
+    "pct": 2,
+    "obrigatorio": 1,
+    "desejavel": 8,
+    "voce": "pendente"
    },
    {
     "nome": "Dataform",
@@ -2208,14 +2208,6 @@
     "voce": "parcial"
    },
    {
-    "nome": "Amazon Redshift",
-    "vagas": 8,
-    "pct": 2,
-    "obrigatorio": 5,
-    "desejavel": 3,
-    "voce": "pendente"
-   },
-   {
     "nome": "Fivetran",
     "vagas": 8,
     "pct": 2,
@@ -2230,6 +2222,14 @@
     "obrigatorio": 2,
     "desejavel": 6,
     "voce": "parcial"
+   },
+   {
+    "nome": "Amazon Redshift",
+    "vagas": 8,
+    "pct": 2,
+    "obrigatorio": 5,
+    "desejavel": 3,
+    "voce": "pendente"
    },
    {
     "nome": "Dataproc",

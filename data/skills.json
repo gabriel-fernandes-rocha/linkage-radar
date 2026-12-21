@@ -1,21 +1,21 @@
 {
- "atualizado_em": "2026-12-20",
+ "atualizado_em": "2026-12-21",
  "geral": {
-  "vagas_analisadas": 322,
+  "vagas_analisadas": 325,
   "ranking": [
    {
     "nome": "Entity Resolution",
-    "vagas": 139,
-    "pct": 43,
-    "obrigatorio": 113,
+    "vagas": 142,
+    "pct": 44,
+    "obrigatorio": 116,
     "desejavel": 26,
     "voce": "tem"
    },
    {
     "nome": "Record Linkage",
-    "vagas": 89,
+    "vagas": 90,
     "pct": 28,
-    "obrigatorio": 73,
+    "obrigatorio": 74,
     "desejavel": 16,
     "voce": "tem"
    },
@@ -37,9 +37,9 @@
    },
    {
     "nome": "Master Data Management",
-    "vagas": 46,
+    "vagas": 47,
     "pct": 14,
-    "obrigatorio": 43,
+    "obrigatorio": 44,
     "desejavel": 3,
     "voce": "nao"
    },
@@ -78,7 +78,7 @@
    {
     "nome": "Identity Resolution",
     "vagas": 21,
-    "pct": 7,
+    "pct": 6,
     "obrigatorio": 20,
     "desejavel": 1,
     "voce": "tem"
@@ -86,7 +86,7 @@
    {
     "nome": "Snowflake",
     "vagas": 21,
-    "pct": 7,
+    "pct": 6,
     "obrigatorio": 11,
     "desejavel": 10,
     "voce": "nao"
@@ -148,20 +148,20 @@
     "voce": "tem"
    },
    {
+    "nome": "embeddings",
+    "vagas": 12,
+    "pct": 4,
+    "obrigatorio": 7,
+    "desejavel": 5,
+    "voce": "parcial"
+   },
+   {
     "nome": "GCP",
     "vagas": 12,
     "pct": 4,
     "obrigatorio": 9,
     "desejavel": 3,
     "voce": "nao"
-   },
-   {
-    "nome": "embeddings",
-    "vagas": 11,
-    "pct": 3,
-    "obrigatorio": 6,
-    "desejavel": 5,
-    "voce": "parcial"
    },
    {
     "nome": "Knowledge Graphs",
@@ -188,6 +188,14 @@
     "voce": "tem"
    },
    {
+    "nome": "Probabilistic Matching",
+    "vagas": 9,
+    "pct": 3,
+    "obrigatorio": 8,
+    "desejavel": 1,
+    "voce": "tem"
+   },
+   {
     "nome": "Deterministic Matching",
     "vagas": 9,
     "pct": 3,
@@ -196,12 +204,12 @@
     "voce": "tem"
    },
    {
-    "nome": "Probabilistic Matching",
+    "nome": "data governance",
     "vagas": 8,
     "pct": 2,
     "obrigatorio": 7,
     "desejavel": 1,
-    "voce": "tem"
+    "voce": "parcial"
    },
    {
     "nome": "Airflow",
@@ -218,14 +226,6 @@
     "obrigatorio": 2,
     "desejavel": 5,
     "voce": "nao"
-   },
-   {
-    "nome": "Data Governance",
-    "vagas": 7,
-    "pct": 2,
-    "obrigatorio": 6,
-    "desejavel": 1,
-    "voce": "parcial"
    },
    {
     "nome": "NLP",
@@ -260,20 +260,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Elasticsearch",
-    "vagas": 7,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 4,
-    "voce": "tem"
-   },
-   {
     "nome": "Kubernetes",
     "vagas": 7,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 4,
     "voce": "nao"
+   },
+   {
+    "nome": "Elasticsearch",
+    "vagas": 7,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 4,
+    "voce": "tem"
    },
    {
     "nome": "Git",
@@ -290,6 +290,14 @@
     "obrigatorio": 5,
     "desejavel": 1,
     "voce": "nao"
+   },
+   {
+    "nome": "blocking",
+    "vagas": 6,
+    "pct": 2,
+    "obrigatorio": 5,
+    "desejavel": 1,
+    "voce": "tem"
    },
    {
     "nome": "RAG",
@@ -348,14 +356,6 @@
     "voce": "nao"
    },
    {
-    "nome": "blocking",
-    "vagas": 5,
-    "pct": 2,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "tem"
-   },
-   {
     "nome": "Kafka",
     "vagas": 5,
     "pct": 2,
@@ -388,20 +388,20 @@
     "voce": "tem"
    },
    {
-    "nome": "Delta Lake",
-    "vagas": 4,
-    "pct": 1,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "parcial"
-   },
-   {
     "nome": "Tableau",
     "vagas": 4,
     "pct": 1,
     "obrigatorio": 1,
     "desejavel": 3,
     "voce": "nao"
+   },
+   {
+    "nome": "Delta Lake",
+    "vagas": 4,
+    "pct": 1,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "parcial"
    },
    {
     "nome": "data quality",
@@ -420,20 +420,20 @@
     "voce": "parcial"
    },
    {
-    "nome": "Informatica",
-    "vagas": 4,
-    "pct": 1,
-    "obrigatorio": 3,
-    "desejavel": 1,
-    "voce": "parcial"
-   },
-   {
     "nome": "matching",
     "vagas": 4,
     "pct": 1,
     "obrigatorio": 4,
     "desejavel": 0,
     "voce": "tem"
+   },
+   {
+    "nome": "Informatica",
+    "vagas": 4,
+    "pct": 1,
+    "obrigatorio": 3,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "Neptune",
@@ -548,6 +548,14 @@
     "voce": "nao"
    },
    {
+    "nome": "RDF",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "nao"
+   },
+   {
     "nome": "TigerGraph",
     "vagas": 3,
     "pct": 1,
@@ -564,11 +572,11 @@
     "voce": "nao"
    },
    {
-    "nome": "RDF",
+    "nome": "S3",
     "vagas": 3,
     "pct": 1,
-    "obrigatorio": 3,
-    "desejavel": 0,
+    "obrigatorio": 2,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -577,14 +585,6 @@
     "pct": 1,
     "obrigatorio": 1,
     "desejavel": 2,
-    "voce": "nao"
-   },
-   {
-    "nome": "S3",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -721,7 +721,7 @@
    {
     "nome": "Bancos de grafos (Neo4j, GraphFrames)",
     "vagas": 21,
-    "pct": 7,
+    "pct": 6,
     "exemplos": [
      "graph databases",
      "Neo4j",
@@ -813,21 +813,21 @@
   ]
  },
  "ultimos_90_dias": {
-  "vagas_analisadas": 322,
+  "vagas_analisadas": 325,
   "ranking": [
    {
     "nome": "Entity Resolution",
-    "vagas": 139,
-    "pct": 43,
-    "obrigatorio": 113,
+    "vagas": 142,
+    "pct": 44,
+    "obrigatorio": 116,
     "desejavel": 26,
     "voce": "tem"
    },
    {
     "nome": "Record Linkage",
-    "vagas": 89,
+    "vagas": 90,
     "pct": 28,
-    "obrigatorio": 73,
+    "obrigatorio": 74,
     "desejavel": 16,
     "voce": "tem"
    },
@@ -849,9 +849,9 @@
    },
    {
     "nome": "Master Data Management",
-    "vagas": 46,
+    "vagas": 47,
     "pct": 14,
-    "obrigatorio": 43,
+    "obrigatorio": 44,
     "desejavel": 3,
     "voce": "nao"
    },
@@ -890,7 +890,7 @@
    {
     "nome": "Identity Resolution",
     "vagas": 21,
-    "pct": 7,
+    "pct": 6,
     "obrigatorio": 20,
     "desejavel": 1,
     "voce": "tem"
@@ -898,7 +898,7 @@
    {
     "nome": "Snowflake",
     "vagas": 21,
-    "pct": 7,
+    "pct": 6,
     "obrigatorio": 11,
     "desejavel": 10,
     "voce": "nao"
@@ -960,20 +960,20 @@
     "voce": "tem"
    },
    {
+    "nome": "embeddings",
+    "vagas": 12,
+    "pct": 4,
+    "obrigatorio": 7,
+    "desejavel": 5,
+    "voce": "parcial"
+   },
+   {
     "nome": "GCP",
     "vagas": 12,
     "pct": 4,
     "obrigatorio": 9,
     "desejavel": 3,
     "voce": "nao"
-   },
-   {
-    "nome": "embeddings",
-    "vagas": 11,
-    "pct": 3,
-    "obrigatorio": 6,
-    "desejavel": 5,
-    "voce": "parcial"
    },
    {
     "nome": "Knowledge Graphs",
@@ -1000,6 +1000,14 @@
     "voce": "tem"
    },
    {
+    "nome": "Probabilistic Matching",
+    "vagas": 9,
+    "pct": 3,
+    "obrigatorio": 8,
+    "desejavel": 1,
+    "voce": "tem"
+   },
+   {
     "nome": "Deterministic Matching",
     "vagas": 9,
     "pct": 3,
@@ -1008,12 +1016,12 @@
     "voce": "tem"
    },
    {
-    "nome": "Probabilistic Matching",
+    "nome": "data governance",
     "vagas": 8,
     "pct": 2,
     "obrigatorio": 7,
     "desejavel": 1,
-    "voce": "tem"
+    "voce": "parcial"
    },
    {
     "nome": "Airflow",
@@ -1030,14 +1038,6 @@
     "obrigatorio": 2,
     "desejavel": 5,
     "voce": "nao"
-   },
-   {
-    "nome": "Data Governance",
-    "vagas": 7,
-    "pct": 2,
-    "obrigatorio": 6,
-    "desejavel": 1,
-    "voce": "parcial"
    },
    {
     "nome": "NLP",
@@ -1072,20 +1072,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Elasticsearch",
-    "vagas": 7,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 4,
-    "voce": "tem"
-   },
-   {
     "nome": "Kubernetes",
     "vagas": 7,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 4,
     "voce": "nao"
+   },
+   {
+    "nome": "Elasticsearch",
+    "vagas": 7,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 4,
+    "voce": "tem"
    },
    {
     "nome": "Git",
@@ -1102,6 +1102,14 @@
     "obrigatorio": 5,
     "desejavel": 1,
     "voce": "nao"
+   },
+   {
+    "nome": "blocking",
+    "vagas": 6,
+    "pct": 2,
+    "obrigatorio": 5,
+    "desejavel": 1,
+    "voce": "tem"
    },
    {
     "nome": "RAG",
@@ -1160,14 +1168,6 @@
     "voce": "nao"
    },
    {
-    "nome": "blocking",
-    "vagas": 5,
-    "pct": 2,
-    "obrigatorio": 4,
-    "desejavel": 1,
-    "voce": "tem"
-   },
-   {
     "nome": "Kafka",
     "vagas": 5,
     "pct": 2,
@@ -1200,20 +1200,20 @@
     "voce": "tem"
    },
    {
-    "nome": "Delta Lake",
-    "vagas": 4,
-    "pct": 1,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "parcial"
-   },
-   {
     "nome": "Tableau",
     "vagas": 4,
     "pct": 1,
     "obrigatorio": 1,
     "desejavel": 3,
     "voce": "nao"
+   },
+   {
+    "nome": "Delta Lake",
+    "vagas": 4,
+    "pct": 1,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "parcial"
    },
    {
     "nome": "data quality",
@@ -1232,20 +1232,20 @@
     "voce": "parcial"
    },
    {
-    "nome": "Informatica",
-    "vagas": 4,
-    "pct": 1,
-    "obrigatorio": 3,
-    "desejavel": 1,
-    "voce": "parcial"
-   },
-   {
     "nome": "matching",
     "vagas": 4,
     "pct": 1,
     "obrigatorio": 4,
     "desejavel": 0,
     "voce": "tem"
+   },
+   {
+    "nome": "Informatica",
+    "vagas": 4,
+    "pct": 1,
+    "obrigatorio": 3,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "Neptune",
@@ -1360,6 +1360,14 @@
     "voce": "nao"
    },
    {
+    "nome": "RDF",
+    "vagas": 3,
+    "pct": 1,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "nao"
+   },
+   {
     "nome": "TigerGraph",
     "vagas": 3,
     "pct": 1,
@@ -1376,11 +1384,11 @@
     "voce": "nao"
    },
    {
-    "nome": "RDF",
+    "nome": "S3",
     "vagas": 3,
     "pct": 1,
-    "obrigatorio": 3,
-    "desejavel": 0,
+    "obrigatorio": 2,
+    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -1389,14 +1397,6 @@
     "pct": 1,
     "obrigatorio": 1,
     "desejavel": 2,
-    "voce": "nao"
-   },
-   {
-    "nome": "S3",
-    "vagas": 3,
-    "pct": 1,
-    "obrigatorio": 2,
-    "desejavel": 1,
     "voce": "nao"
    },
    {
@@ -1533,7 +1533,7 @@
    {
     "nome": "Bancos de grafos (Neo4j, GraphFrames)",
     "vagas": 21,
-    "pct": 7,
+    "pct": 6,
     "exemplos": [
      "graph databases",
      "Neo4j",
@@ -2084,20 +2084,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Dataflow",
-    "vagas": 11,
-    "pct": 3,
-    "obrigatorio": 10,
-    "desejavel": 1,
-    "voce": "parcial"
-   },
-   {
     "nome": "Cloud Storage",
     "vagas": 11,
     "pct": 3,
     "obrigatorio": 11,
     "desejavel": 0,
     "voce": "pendente"
+   },
+   {
+    "nome": "Dataflow",
+    "vagas": 11,
+    "pct": 3,
+    "obrigatorio": 10,
+    "desejavel": 1,
+    "voce": "parcial"
    },
    {
     "nome": "Probabilistic forecasting",
@@ -2116,20 +2116,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Azure Data Factory",
-    "vagas": 10,
-    "pct": 3,
-    "obrigatorio": 7,
-    "desejavel": 3,
-    "voce": "nao"
-   },
-   {
     "nome": "CDC",
     "vagas": 10,
     "pct": 3,
     "obrigatorio": 5,
     "desejavel": 5,
     "voce": "parcial"
+   },
+   {
+    "nome": "Azure Data Factory",
+    "vagas": 10,
+    "pct": 3,
+    "obrigatorio": 7,
+    "desejavel": 3,
+    "voce": "nao"
    },
    {
     "nome": "NumPy",
@@ -2188,20 +2188,20 @@
     "voce": "tem"
    },
    {
-    "nome": "Generative AI",
-    "vagas": 9,
-    "pct": 2,
-    "obrigatorio": 1,
-    "desejavel": 8,
-    "voce": "pendente"
-   },
-   {
     "nome": "Microsoft Fabric",
     "vagas": 9,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 6,
     "voce": "nao"
+   },
+   {
+    "nome": "Generative AI",
+    "vagas": 9,
+    "pct": 2,
+    "obrigatorio": 1,
+    "desejavel": 8,
+    "voce": "pendente"
    },
    {
     "nome": "Dataform",
@@ -2236,14 +2236,6 @@
     "voce": "parcial"
    },
    {
-    "nome": "Amazon Redshift",
-    "vagas": 8,
-    "pct": 2,
-    "obrigatorio": 5,
-    "desejavel": 3,
-    "voce": "pendente"
-   },
-   {
     "nome": "Fivetran",
     "vagas": 8,
     "pct": 2,
@@ -2258,6 +2250,14 @@
     "obrigatorio": 2,
     "desejavel": 6,
     "voce": "parcial"
+   },
+   {
+    "nome": "Amazon Redshift",
+    "vagas": 8,
+    "pct": 2,
+    "obrigatorio": 5,
+    "desejavel": 3,
+    "voce": "pendente"
    },
    {
     "nome": "Dataproc",
@@ -2441,20 +2441,20 @@
   ]
  },
  "ganhos": {
-  "cobertura_atual": 40.9,
+  "cobertura_atual": 41.1,
   "vagas_completas_hoje": 34,
-  "vagas_analisadas": 322,
+  "vagas_analisadas": 325,
   "habilidades": [
    {
     "nome": "Master Data Management",
-    "ganho_cobertura": 3.8,
+    "ganho_cobertura": 3.9,
     "vagas_completas_a_mais": 10,
     "voce": "nao",
     "pct_nicho": 14
    },
    {
     "nome": "Databricks",
-    "ganho_cobertura": 1.9,
+    "ganho_cobertura": 1.8,
     "vagas_completas_a_mais": 2,
     "voce": "nao",
     "pct_nicho": 10
@@ -2506,7 +2506,7 @@
     "ganho_cobertura": 0.7,
     "vagas_completas_a_mais": 0,
     "voce": "nao",
-    "pct_nicho": 7
+    "pct_nicho": 6
    },
    {
     "nome": "graph databases",
@@ -2530,13 +2530,6 @@
     "pct_nicho": 3
    },
    {
-    "nome": "Reltio",
-    "ganho_cobertura": 0.5,
-    "vagas_completas_a_mais": 1,
-    "voce": "nao",
-    "pct_nicho": 3
-   },
-   {
     "nome": "PostgreSQL",
     "ganho_cobertura": 0.4,
     "vagas_completas_a_mais": 2,
@@ -2551,18 +2544,25 @@
     "pct_nicho": 1
    },
    {
+    "nome": "embeddings",
+    "ganho_cobertura": 0.4,
+    "vagas_completas_a_mais": 1,
+    "voce": "parcial",
+    "pct_nicho": 4
+   },
+   {
+    "nome": "Reltio",
+    "ganho_cobertura": 0.4,
+    "vagas_completas_a_mais": 1,
+    "voce": "nao",
+    "pct_nicho": 3
+   },
+   {
     "nome": "CI/CD",
     "ganho_cobertura": 0.4,
     "vagas_completas_a_mais": 1,
     "voce": "nao",
     "pct_nicho": 2
-   },
-   {
-    "nome": "GCP",
-    "ganho_cobertura": 0.4,
-    "vagas_completas_a_mais": 0,
-    "voce": "nao",
-    "pct_nicho": 4
    },
    {
     "nome": "Power BI",
@@ -2572,11 +2572,11 @@
     "pct_nicho": 2
    },
    {
-    "nome": "embeddings",
+    "nome": "GCP",
     "ganho_cobertura": 0.3,
     "vagas_completas_a_mais": 0,
-    "voce": "parcial",
-    "pct_nicho": 3
+    "voce": "nao",
+    "pct_nicho": 4
    },
    {
     "nome": "RAG",
@@ -2584,20 +2584,6 @@
     "vagas_completas_a_mais": 0,
     "voce": "nao",
     "pct_nicho": 2
-   },
-   {
-    "nome": "SPARQL",
-    "ganho_cobertura": 0.3,
-    "vagas_completas_a_mais": 0,
-    "voce": "nao",
-    "pct_nicho": 1
-   },
-   {
-    "nome": "RDF",
-    "ganho_cobertura": 0.3,
-    "vagas_completas_a_mais": 0,
-    "voce": "nao",
-    "pct_nicho": 1
    },
    {
     "nome": "Ontology",
@@ -2614,10 +2600,24 @@
     "pct_nicho": 2
    },
    {
+    "nome": "data governance",
+    "ganho_cobertura": 0.2,
+    "vagas_completas_a_mais": 0,
+    "voce": "parcial",
+    "pct_nicho": 2
+   },
+   {
     "nome": "Airflow",
     "ganho_cobertura": 0.2,
     "vagas_completas_a_mais": 0,
     "voce": "parcial",
+    "pct_nicho": 2
+   },
+   {
+    "nome": "Informatica MDM",
+    "ganho_cobertura": 0.2,
+    "vagas_completas_a_mais": 0,
+    "voce": "nao",
     "pct_nicho": 2
    }
   ],
@@ -2631,7 +2631,7 @@
    },
    {
     "nome": "Lakehouse (Databricks, Delta, Iceberg)",
-    "ganho_cobertura": 2.0,
+    "ganho_cobertura": 1.9,
     "vagas_completas_a_mais": 2,
     "voce": "parcial",
     "pct_nicho": 11
@@ -2648,7 +2648,7 @@
     "ganho_cobertura": 1.1,
     "vagas_completas_a_mais": 5,
     "voce": "parcial",
-    "pct_nicho": 7
+    "pct_nicho": 6
    },
    {
     "nome": "LLMs e IA generativa",
@@ -2718,7 +2718,7 @@
  "senioridade": [
   [
    "nao_informado",
-   140
+   141
   ],
   [
    "senior",
@@ -2726,7 +2726,7 @@
   ],
   [
    "staff/principal",
-   26
+   27
   ],
   [
    "gerencia",
@@ -2734,7 +2734,7 @@
   ],
   [
    "pleno",
-   7
+   8
   ],
   [
    "junior",
@@ -2744,7 +2744,7 @@
  "modalidade": [
   [
    "nao_informado",
-   228
+   231
   ],
   [
    "remoto",

@@ -7,3 +7,86 @@ INFO mensagem 2 parte 1/2 enviada
 INFO mensagem 2 parte 2/2 enviada
 INFO envio concluído
 
+===== coleta 2026-12-20 23:18 =====
+INFO serpapi: 40 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 99
+INFO jobs/remotive: 210
+INFO jobs/greenhouse: 1183
+INFO jobs/lever: 315
+INFO jobs/ashby: 64
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'address matching': 0 vagas (Google hasn't returned any results for this query.)
+INFO google_jobs 'deduplication data engineer': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 0
+INFO jobs/gupy: 140
+INFO jobs/himalayas: 90
+INFO jobs/jobicy: 150
+WARNING jobs/workable falhou: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=data+linkage+analyst
+INFO jobs/weworkremotely: 798
+INFO jobs/social_linkedin/ddg: 2 aceitos de 3
+INFO jobs/social_linkedin/google: 10 aceitos de 10
+INFO jobs/social_posts: 12
+INFO linkedin_guest: 27 vagas, 25 descrições abertas, 43 consultas no total
+INFO jobs/linkedin_guest: 27
+INFO judge: tokens in=1380 out=410
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO vagas: {'brutos': 3090, 'pos_palavras_chave': 3, 'aprovados': 0}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 10
+INFO papers/openalex: 175
+INFO judge: tokens in=1112 out=139
+INFO papers: {'brutos': 185, 'pos_palavras_chave': 1, 'aprovados': 1}
+INFO linkedin/ddg: 11 aceitos de 11
+INFO linkedin: 11 candidatos
+INFO judge: tokens in=1577 out=738
+INFO requisitos: tokens in=2429 out=710
+INFO linkedin: {'brutos': 11, 'pos_palavras_chave': 5, 'aprovados': 0}
+INFO open_jobs: expirou (61d) Director Product Manager, Identity & Activation - LinkedIn
+INFO open_jobs: fechou Senior Data Engineer (Analytics & Applied AI) - LinkedIn
+INFO open_jobs: expirou (61d) Principal Software Architect (Graph Architect)
+INFO open_jobs: 127 abertas (3 novas)
+INFO open_jobs: 3 vagas do LinkedIn completadas pela página pública, 0 encerradas
+INFO requisitos: tokens in=8841 out=717
+INFO mercado: 325 vagas no nicho, 360 no mercado amplo
+INFO network/ddg: 11 aceitos de 11
+INFO network: 11 perfis após a consulta
+INFO judge: tokens in=2274 out=938
+INFO judge: tokens in=1472 out=449
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 6/8)
+INFO network: 110 pessoas (1 novas), 74 empresas (0 novas)
+INFO carreira: tokens in=1428 out=1755
+INFO brasil/inhire: 225
+INFO brasil/gupy: 268
+INFO google_jobs 'engenheiro de dados': 0 vagas (Google hasn't returned any results for this query.)
+INFO brasil/google_jobs_br: 10
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin_posts/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin_posts/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 30 vagas, 30 descrições abertas, 91 consultas no total
+INFO brasil/linkedin_guest_br: 30
+INFO brasil/linkedin_local: 0
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 833
+INFO brasil/lever: 94
+INFO brasil/ashby: 98
+INFO brasil/inhire: novas empresas descobertas: elogroup
+INFO brasil: 4648 brutas, 0 candidatas para o juiz
+INFO open_jobs: 51 abertas (0 novas)
+INFO mercado: 122 vagas no nicho, 360 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+WARNING etapa brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 238, in _safe     return fn()            ^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/brasil.py", line 341, in <lambda>     rede = _safe("pessoas e empresas", lambda: network.update(net_cfg, day, [], approved, judge_net,                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File "/home/runner/work/linkage-radar/linkage-radar/src/sources/network.py", line 144, in update     c = _merge(companies_path or COMPANIES, companies, day, net.get("max_companies", 3))         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) 
+INFO brasil: {'novas': 0, 'abertas': 51, 'arquivadas': 122, 'rede': {}}
+INFO saúde: problema (5 alertas)
+INFO OK → data/2026-12-21.json
+
