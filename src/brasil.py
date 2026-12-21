@@ -176,7 +176,8 @@ visão única do cliente, identity graph, fuzzy matching de nomes/endereços. TA
 Agentforce, martech), desenvolvimento full-stack/frontend genérico, vagas que só \
 citam o termo de passagem na descrição da empresa, BI/relatórios financeiros (FP&A) em que integração é só detalhe, e "dados mestres" que é só cadastro manual de materiais/\
 fornecedores no ERP (sem matching, deduplicação, regras ou qualidade de dados). Não reprove por senioridade.
-- vaga vinda de POST em rede social: aprove só se anunciar uma vaga concreta e aberta com esse tema.
+- vaga vinda de POST em rede social: aprove só se anunciar uma vaga concreta e aberta com esse tema. Relato técnico, \
+estudo de caso, artigo ou divulgação de projeto NÃO é vaga: reprove, mesmo que o tema seja perfeito.
 - pessoa (perfil do LinkedIn): aprove se a pessoa for do Brasil (ou trabalhar em empresa brasileira) e trabalhar, \
 pesquisar ou liderar algo com esse tema. No "resumo_pt" diga em 1 frase quem é (cargo e empresa SOMENTE se \
 estiverem escritos no texto).

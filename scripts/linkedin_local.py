@@ -43,6 +43,10 @@ GEO_BR = "106057199"
 # "dados mestres"/"master data management" saíram: trazem analistas de cadastro SAP, não linkage
 PESSOAS = ["record linkage", "entity resolution", "identity resolution", "data matching", "deduplicação de dados",
            "resolução de entidades", "golden record", "linkage de dados", "fuzzy matching", "MDM matching"]
+# A conta gratuita tem limite MENSAL de pesquisas de pessoas; ao estourar, o LinkedIn esconde os nomes
+# ("Usuário do LinkedIn") até o dia 1º. Por isso: só 2 dias por semana e poucos termos por vez, em rodízio.
+DIAS_REDE = (0, 3)  # segunda e quinta
+TERMOS_POR_VEZ = 3
 EMPRESAS = ["master data management", "entity resolution", "qualidade de dados", "dados cadastrais",
             "enriquecimento de dados"]
 VAGAS = ["entity resolution", "record linkage", "deduplicação", "dados mestres", "golden record",
@@ -77,6 +81,13 @@ JS_JOBS = r"""() => {
 }"""
 JS_POSTS = r"""() => (document.querySelector('main') || document.body).innerText
   .split(/Publicação no feed|Feed post/).slice(1).map(b => b.trim())"""
+
+
+RUIDO_POST = re.compile(r"^(há \d|• ?\d|\d+º|Seguir|Conectar|Editado|com outras? )|( • |\|).*(há \d|Seguir)", re.I)
+
+
+def ja_rodou(hoje: str) -> bool:
+    return STAMP.exists() and STAMP.read_text().strip() == hoje
 
 
 def log(msg: str) -> None:
@@ -126,12 +137,22 @@ def tema(texto: str) -> list[str]:
     return [k for k in dict.fromkeys(brasil.TEMA + extra) if _has(k, t)]
 
 
+def rodizio(termos: list[str]) -> list[str]:
+    k = (date.today().toordinal() // 3) * TERMOS_POR_VEZ
+    return [termos[(k + i) % len(termos)] for i in range(min(TERMOS_POR_VEZ, len(termos)))]
+
+
 def buscar_pessoas(page) -> list[dict]:
     achados = []
-    for termo in PESSOAS:
+    for termo in rodizio(PESSOAS):
         abrir(page, f"https://www.linkedin.com/search/results/people/?keywords={quote(termo)}"
                     f"&geoUrn=%5B%22{GEO_BR}%22%5D")
-        for r in page.evaluate(JS_PEOPLE, "/in/"):
+        cartoes = page.evaluate(JS_PEOPLE, "/in/")
+        texto = page.evaluate("(document.querySelector('main') || document.body).innerText")
+        if not cartoes and "Usuário do LinkedIn" in texto:
+            log("pessoas: limite mensal de pesquisas da conta gratuita atingido (nomes ocultos); volta no dia 1º")
+            break
+        for r in cartoes:
             nome, resto = (r["lines"] or [""])[0], " | ".join(r["lines"][1:])
             if EXCLUIR.search(r["url"] + resto) or not forte(resto):
                 continue
@@ -143,7 +164,7 @@ def buscar_pessoas(page) -> list[dict]:
 
 def buscar_empresas(page) -> list[dict]:
     achados = []
-    for termo in EMPRESAS:
+    for termo in rodizio(EMPRESAS):
         abrir(page, f"https://www.linkedin.com/search/results/companies/?keywords={quote(termo)}"
                     f"&companyHqGeo=%5B%22{GEO_BR}%22%5D")
         for r in page.evaluate(JS_PEOPLE, "/company/"):
@@ -202,7 +223,8 @@ def buscar_posts(page) -> list[dict]:
             links = re.findall(r"https?://\S+", bloco)
             url = links[0] if links else (f"https://www.linkedin.com/search/results/content/?keywords="
                                           f"{quote(' '.join(linhas[:1] + tema(bloco)[:2]))}")
-            it = _job(f"{linhas[0]} on LinkedIn: {' '.join(linhas[3:6])[:120]}", url, "", "Brasil", bloco[:4000],
+            corpo = " ".join(l for l in linhas[1:] if not RUIDO_POST.search(l) and len(l) > 25)
+            it = _job(f"{linhas[0]} on LinkedIn: {corpo[:120]}", url, "", "Brasil", bloco[:4000],
                       "Post · LinkedIn (Brasil)")
             it["social"] = True
             posts.append(it)
@@ -227,25 +249,41 @@ def salvar(pessoas: list[dict], empresas: list[dict], vagas: list[dict]) -> None
         f"empresas novas, {len(vagas)} vagas/posts candidatos")
 
 
-def publicar() -> None:
-    files = ["data/brasil/people.json", "data/brasil/companies.json", "data/brasil/linkedin_local.json",
-             "data/logs/linkedin_local.log"]
-    run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)
-    run("stash", "push", "--include-untracked", "--", *files)
-    run("pull", "--rebase", "-X", "theirs")
-    run("stash", "pop")
-    run("add", *files)
-    if run("diff", "--cached", "--quiet").returncode == 0:
-        log("nada novo para publicar")
-        return
-    run("commit", "-m", "radar: varredura do LinkedIn logado (computador local)")
-    for _ in range(3):
-        if run("push").returncode == 0:
-            log("publicado no GitHub")
+JSONS = ["data/brasil/people.json", "data/brasil/companies.json", "data/brasil/linkedin_local.json"]
+
+
+def git(*a: str) -> subprocess.CompletedProcess:
+    return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                          creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+
+
+def publicar(pessoas: list[dict], empresas: list[dict], vagas: list[dict]) -> None:
+    """Baixa a versão do GitHub, soma o que achou por cima e envia. Se a coleta da nuvem publicar no meio, desfaz
+    só o próprio commit e repete. (O jeito antigo juntava texto e já deixou marcas de conflito num JSON.)"""
+    log_rel = str(LOG.relative_to(ROOT)).replace("\\", "/")
+    for tentativa in range(4):
+        git("add", log_rel)
+        git("commit", "-m", "radar: log da varredura local", "--", log_rel)
+        r = git("pull", "--rebase", "--autostash")
+        if r.returncode:
+            git("rebase", "--abort")
+            log(f"git pull falhou ({(r.stderr or r.stdout).strip()[-160:]})")
+        salvar(pessoas, empresas, vagas)
+        for f in JSONS:
+            if (ROOT / f).exists():
+                json.loads((ROOT / f).read_text("utf-8"))  # nunca publica JSON quebrado
+        git("add", *[f for f in JSONS if (ROOT / f).exists()], log_rel)
+        novo = git("commit", "-m", "radar: varredura do LinkedIn logado (computador local)", "--",
+                   *[f for f in JSONS if (ROOT / f).exists()], log_rel).returncode == 0
+        if git("push").returncode == 0:
+            print("publicado no GitHub", flush=True)
             return
-        run("pull", "--rebase", "-X", "theirs")
+        if novo:
+            git("reset", "--soft", "HEAD~1")
+            git("restore", "--staged", "--worktree", "--", *JSONS)
         time.sleep(5)
-    log("não consegui publicar (sem internet?); tento de novo na próxima vez")
+    salvar(pessoas, empresas, vagas)  # fica guardado aqui e vai junto na próxima varredura
+    log("não consegui publicar (sem internet?); vai junto na próxima varredura")
 
 
 def navegador(p, visivel: bool):
@@ -289,13 +327,18 @@ def main() -> int:
         return 0
 
     hoje = date.today().isoformat()
-    if not args.forcar and STAMP.exists() and STAMP.read_text().strip() == hoje:
+    if not args.forcar and ja_rodou(hoje):
         print("A varredura de hoje já rodou.")
         return 0
     # logo após ligar o PC o Chrome ainda está subindo (às vezes se atualizando) e não lê o login salvo:
     # espera 2 a 4 min e, se cair na tela de login, fecha, espera 3 min e tenta de novo (até 3 vezes)
     if not args.forcar:
         time.sleep(random.uniform(120, 240))
+        if ja_rodou(hoje):
+            return 0
+    # a trava é gravada ANTES de abrir o LinkedIn: 1 vez por dia, mesmo que dê erro ou o PC seja desligado no meio
+    STAMP.parent.mkdir(parents=True, exist_ok=True)
+    STAMP.write_text(hoje)
     log("===== varredura do LinkedIn logado =====")
     pessoas, empresas, vagas = [], [], []
     for tentativa in range(1, 4):
@@ -320,11 +363,12 @@ def main() -> int:
                     continue
                 break
             try:
-                pessoas = buscar_pessoas(page)
-                log(f"pessoas: {len(pessoas)} do tema")
-                empresas = buscar_empresas(page)
-                log(f"empresas: {len(empresas)}")
-                vagas = buscar_vagas(page) + buscar_posts(page)
+                vagas = buscar_vagas(page) + buscar_posts(page)  # o mais importante primeiro
+                if date.today().weekday() in DIAS_REDE:
+                    pessoas = buscar_pessoas(page)
+                    log(f"pessoas: {len(pessoas)} do tema")
+                    empresas = buscar_empresas(page)
+                    log(f"empresas: {len(empresas)}")
             except Bloqueado as e:
                 log(f"PAROU no meio: {e}")
             except Exception as e:  # nunca trava o computador do usuário
@@ -332,11 +376,7 @@ def main() -> int:
             finally:
                 ctx.close()
         break
-    if pessoas or empresas or vagas:
-        salvar(pessoas, empresas, vagas)
-        STAMP.parent.mkdir(parents=True, exist_ok=True)
-        STAMP.write_text(hoje)
-    publicar()
+    publicar(pessoas, empresas, vagas)
     return 0
 
 

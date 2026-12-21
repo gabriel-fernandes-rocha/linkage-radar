@@ -23,7 +23,32 @@ COMPANIES = DATA / "companies.json"
 
 
 def load(path) -> list[dict]:
-    return json.loads(path.read_text("utf-8")) if path.exists() else []
+    if not path.exists():
+        return []
+    text = path.read_text("utf-8")
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        if "<<<<<<<" not in text:
+            raise
+    # o git deixou marcas de conflito: lê os dois lados e junta, sem perder ninguém
+    lados, lado = {"a": [], "b": []}, None
+    for line in text.splitlines():
+        if line.startswith("<<<<<<<"):
+            lado = "a"
+        elif line.startswith("=======") and lado == "a":
+            lado = "b"
+        elif line.startswith(">>>>>>>"):
+            lado = None
+        else:
+            for k in ("a", "b") if lado is None else (lado,):
+                lados[k].append(line)
+    out = {}
+    for k in ("a", "b"):
+        for x in json.loads("\n".join(lados[k])):
+            out.setdefault((x.get("nome") or x["url"]).lower(), x)
+    log.info("network: %s tinha marcas de conflito do git; recuperei %d itens", path.name, len(out))
+    return list(out.values())
 
 
 def _term_of_day(terms: list[str], offset: int = 0) -> str:

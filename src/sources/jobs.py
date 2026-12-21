@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import os
 import re
+import time
 from datetime import date
 
 from common import clean, get, item, log
@@ -236,7 +237,15 @@ def jobicy(cfg):
 def workable(cfg):
     out = []
     for q in cfg["queries"]["jobs"]:
-        for j in get("https://jobs.workable.com/api/v1/jobs", params={"query": q.replace('"', "")}).json().get("jobs", []):
+        try:
+            data = get("https://jobs.workable.com/api/v1/jobs", params={"query": q.replace('"', "")}, retries=1).json()
+        except Exception as e:  # limite de consultas: fica com o que já veio
+            if not out:
+                raise
+            log.info("jobs/workable: parou em '%s' (%s); %d vagas aproveitadas", q, str(e)[:60], len(out))
+            break
+        time.sleep(1.5)
+        for j in data.get("jobs", []):
             loc = j.get("location") or {}
             local = ", ".join(x for x in (loc.get("city"), loc.get("countryName")) if x)
             if j.get("workplace") == "remote":
