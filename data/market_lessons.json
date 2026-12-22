@@ -1,5 +1,55 @@
 [
  {
+  "data": "2026-12-22",
+  "habilidade": "Data Modeling",
+  "pct_vagas": 1,
+  "nivel_atual": "parcial",
+  "o_que_e": "Data Modeling é o processo de estruturar formalmente como os dados são organizados, armazenados e relacionados em um sistema, envolvendo modelos conceitual, lógico e físico, definição de entidades, atributos, chaves, cardinalidades e normalização/desnormalização conforme o caso de uso. Em contextos de MDM e entity resolution, inclui também modelar o 'golden record', hierarquias de entidades, histórico de versões e relacionamentos entre entidades mestras e seus sistemas de origem.",
+  "por_que_pedem": "Vagas de MDM e linkage exigem que o profissional não apenas resolva entidades, mas também projete como essas entidades resolvidas serão representadas e persistidas de forma consistente e escalável, servindo múltiplos sistemas downstream. Sem um modelo de dados bem desenhado, o pipeline de resolução de entidades gera dados inconsistentes, difíceis de governar e de auditar, o que é crítico em governança corporativa e arquiteturas de MDM.",
+  "ponte_com_o_que_voce_sabe": "Você já modela implicitamente dados ao definir schemas para blocking, scoring e o golden record em Splink e Spark, além de lidar com normalização de atributos e deduplicação. Isso é 80% do raciocínio de data modeling aplicado a MDM; falta formalizar esse conhecimento em termos de modelagem conceitual/lógica/física, nomenclatura de mercado (star schema, normalização 3NF, SCD) e saber desenhar diagramas ER e justificar trade-offs de design.",
+  "minimo_para_ficar_apto": [
+   "Saber explicar os três níveis de modelagem: conceitual, lógico e físico",
+   "Entender normalização (1NF a 3NF) e quando desnormalizar (data warehouse, star/snowflake schema)",
+   "Conhecer Slowly Changing Dimensions (SCD tipo 1, 2, 3) e como aplicá-las ao golden record em MDM",
+   "Saber desenhar um diagrama ER simples (entidades, atributos, chaves primárias/estrangeiras, cardinalidade)",
+   "Entender modelagem para MDM especificamente: hub-and-spoke, registry style vs transactional style"
+  ],
+  "plano_rapido": [
+   "2h: revisar conceitos de modelagem conceitual/lógica/física e normalização (vídeo ou artigo introdutório)",
+   "2h: estudar Slowly Changing Dimensions e golden record patterns em MDM",
+   "3h: praticar desenho de diagramas ER (ex: draw.io) para um caso de MDM com entidades Customer, Address, Source System",
+   "2h: ler sobre padrões de arquitetura MDM (registry, consolidation, coexistence, transaction hub)",
+   "1h: preparar explicação verbal conectando seu pipeline de entity resolution a esses conceitos de modelagem"
+  ],
+  "mini_projeto": "Desenhe e documente o modelo de dados completo (conceitual, lógico e físico) para um sistema de MDM de 'pessoa' usado em um contexto de saúde pública, incluindo entidade golden record, histórico de versões (SCD tipo 2), relacionamento com sistemas de origem (source systems) e tabela de auditoria de matches/decisões de linkage. Implemente o esquema físico em SQL (Postgres ou Spark SQL) e gere o diagrama ER.",
+  "como_colocar_no_curriculo": "Modelagem de dados conceitual, lógica e física para pipelines de MDM e entity resolution, incluindo golden record, SCD e arquitetura hub-and-spoke, aplicada a sistemas com bilhões de registros em produção.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre modelo conceitual, lógico e físico de dados?",
+    "resposta": "O conceitual descreve as entidades do negócio e seus relacionamentos sem detalhes técnicos; o lógico detalha atributos, tipos e chaves de forma independente de tecnologia; o físico implementa isso em um SGBD específico, com índices, particionamento e otimizações de performance."
+   },
+   {
+    "pergunta": "Como você modelaria o 'golden record' em um sistema de MDM que usa entity resolution?",
+    "resposta": "Criaria uma tabela mestra com um ID único de entidade resolvida, atributos consolidados (ex: via regras de sobrevivência), referências aos registros de origem via tabela de linkage/crosswalk, e histórico de mudanças usando SCD tipo 2 para rastrear alterações ao longo do tempo, além de metadados de confiança do match."
+   },
+   {
+    "pergunta": "O que são Slowly Changing Dimensions e qual tipo você usaria para rastrear mudanças de endereço em um golden record?",
+    "resposta": "SCDs são técnicas para lidar com mudanças de atributos ao longo do tempo em dimensões de um data warehouse. Para endereço, usaria SCD tipo 2, mantendo múltiplas linhas com datas de validade (start_date, end_date, flag is_current) para preservar o histórico completo das mudanças."
+   },
+   {
+    "pergunta": "Qual a diferença entre arquitetura MDM registry style e consolidation style?",
+    "resposta": "No registry style, os dados permanecem nos sistemas de origem e o MDM mantém apenas um índice/crosswalk com os links entre registros equivalentes; no consolidation style, os dados são fisicamente copiados e consolidados em um repositório central (golden record), que pode ou não ser propagado de volta aos sistemas de origem."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial do PostgreSQL sobre modelagem e normalização",
+   "Livro 'The Data Warehouse Toolkit' de Ralph Kimball (referência para star schema e SCD)",
+   "Curso 'Data Modeling' no Coursera ou edX (buscar por universidades reconhecidas)",
+   "Documentação da Informatica MDM ou Profisee sobre padrões de arquitetura MDM (registry, consolidation, coexistence)",
+   "Artigos do site TDAN.com (The Data Administration Newsletter) sobre modelagem de dados e MDM"
+  ]
+ },
+ {
   "data": "2026-12-21",
   "habilidade": "pandas",
   "pct_vagas": 1,

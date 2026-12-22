@@ -1,0 +1,84 @@
+===== coleta 2026-12-22 01:08 =====
+INFO serpapi: 32 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 99
+INFO jobs/remotive: 195
+INFO jobs/greenhouse: 1168
+INFO jobs/lever: 315
+INFO jobs/ashby: 67
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'deduplication data engineer': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 10
+INFO jobs/gupy: 143
+INFO jobs/himalayas: 90
+INFO jobs/jobicy: 150
+INFO jobs/workable: parou em 'data linkage analyst' (429 Client Error: Too Many Requests for url: https://jobs.wo); 180 vagas aproveitadas
+INFO jobs/workable: 180
+INFO jobs/weworkremotely: 771
+INFO jobs/social_linkedin/ddg: 2 aceitos de 2
+INFO jobs/social_linkedin/google: 10 aceitos de 10
+INFO jobs/social_posts: 12
+INFO linkedin_guest: 38 vagas, 25 descrições abertas, 35 consultas no total
+INFO jobs/linkedin_guest: 38
+INFO judge: tokens in=2872 out=1197
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO requisitos: tokens in=6566 out=947
+INFO vagas: {'brutos': 3240, 'pos_palavras_chave': 8, 'aprovados': 4}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 9
+INFO papers/openalex: 175
+INFO papers: {'brutos': 184, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO linkedin/ddg: 6 aceitos de 6
+INFO linkedin: 6 candidatos
+INFO judge: tokens in=1237 out=284
+INFO requisitos: tokens in=2077 out=177
+INFO linkedin: {'brutos': 6, 'pos_palavras_chave': 2, 'aprovados': 0}
+INFO open_jobs: expirou (61d) Analytics Engineer 5 - Ads Identity & Signals
+INFO open_jobs: fechou Sr. Software Engineer
+INFO open_jobs: 130 abertas (5 novas)
+INFO open_jobs: 1 vagas do LinkedIn completadas pela página pública, 0 encerradas
+INFO requisitos: tokens in=4099 out=240
+INFO mercado: 330 vagas no nicho, 360 no mercado amplo
+INFO network/ddg: 6 aceitos de 6
+INFO network: 6 perfis após a consulta
+INFO judge: tokens in=1876 out=889
+INFO network: 111 pessoas (1 novas), 77 empresas (3 novas)
+INFO carreira: tokens in=1466 out=2112
+INFO brasil/inhire: 221
+INFO brasil/gupy: 263
+INFO brasil/google_jobs_br: 14
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 22 vagas, 22 descrições abertas, 74 consultas no total
+INFO brasil/linkedin_guest_br: 22
+INFO brasil/linkedin_local: 4
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 836
+INFO brasil/lever: 93
+INFO brasil/ashby: 100
+INFO brasil/inhire: novas empresas descobertas: play9contentgroup
+INFO brasil: 4793 brutas, 2 candidatas para o juiz
+INFO judge: tokens in=1494 out=349
+INFO requisitos: tokens in=3669 out=190
+INFO open_jobs: fechou Analista de Dados e Automação Jr
+INFO open_jobs: fechou Engenheiro de Integração de Dados
+INFO open_jobs: 50 abertas (2 novas)
+INFO open_jobs: 1 vagas do LinkedIn completadas pela página pública, 0 encerradas
+INFO requisitos: tokens in=3673 out=181
+INFO mercado: 123 vagas no nicho, 360 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO network: 53 pessoas (0 novas), 85 empresas (2 novas)
+INFO brasil: {'novas': 2, 'abertas': 50, 'arquivadas': 123, 'rede': {'pessoas_novas': 0, 'empresas_novas': 2}}
+INFO saúde: atencao (1 alertas)
+INFO OK → data/2026-12-22.json
+

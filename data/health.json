@@ -1,58 +1,35 @@
 {
- "data": "2026-12-21",
- "status": "problema",
+ "data": "2026-12-22",
+ "status": "atencao",
  "checks": [
-  {
-   "status": "problema",
-   "nome": "Vagas Workable",
-   "detalhe": "a fonte deu erro nesta coleta"
-  },
-  {
-   "status": "problema",
-   "nome": "Etapa com erro (a coleta continuou)",
-   "detalhe": "brasil/pessoas e empresas: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File \"/home/runner/work/linkage-radar/linkage"
-  },
-  {
-   "status": "problema",
-   "nome": "Etapa com erro (a coleta continuou)",
-   "detalhe": "brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File \"/home/runner/work/linkage-radar/linkage"
-  },
   {
    "status": "atencao",
    "nome": "Cota SerpAPI",
-   "detalhe": "32 buscas restantes para 11 dias (~2/dia; LinkedIn e pessoas têm prioridade)"
-  },
-  {
-   "status": "atencao",
-   "nome": "LinkedIn logado",
-   "detalhe": "sem varredura com sucesso há 11 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
+   "detalhe": "24 buscas restantes para 10 dias (~2/dia; LinkedIn e pessoas têm prioridade)"
   }
  ],
  "fontes": {
   "jobs/adzuna": 0,
   "jobs/remoteok": 99,
-  "jobs/remotive": 210,
-  "jobs/greenhouse": 1183,
+  "jobs/remotive": 195,
+  "jobs/greenhouse": 1168,
   "jobs/lever": 315,
-  "jobs/ashby": 64,
+  "jobs/ashby": 67,
   "jobs/hn_who_is_hiring": 2,
-  "jobs/serpapi_google_jobs": 0,
-  "jobs/gupy": 140,
+  "jobs/serpapi_google_jobs": 10,
+  "jobs/gupy": 143,
   "jobs/himalayas": 90,
   "jobs/jobicy": 150,
-  "jobs/workable": -1,
-  "jobs/weworkremotely": 798,
+  "jobs/workable": 180,
+  "jobs/weworkremotely": 771,
   "jobs/social_posts": 12,
-  "jobs/linkedin_guest": 27,
-  "papers/arxiv": 10,
+  "jobs/linkedin_guest": 38,
+  "papers/arxiv": 9,
   "papers/openalex": 175,
-  "linkedin/posts": 11,
-  "network/perfis": 11
+  "linkedin/posts": 6,
+  "network/perfis": 6
  },
  "falhas": [
-  "jobs/workable falhou: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=data+linkage+analyst",
-  "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)",
-  "etapa brasil/pessoas e empresas: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File \"/home/runner/work/linkage-radar/linkage",
-  "etapa brasil/pessoas e empresas falhou: Expecting property name enclosed in double quotes: line 3 column 1 (char 5) | Traceback (most recent call last):   File \"/home/runner/work/linkage-radar/linkage-radar/src/brasil.py"
+  "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)"
  ]
 }

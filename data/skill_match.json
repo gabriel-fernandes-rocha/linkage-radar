@@ -493,6 +493,11 @@
   "nivel": "nao",
   "nome": "Bitrix24"
  },
+ "blob storage": {
+  "motivo": "sem evidência de uso de armazenamento em nuvem",
+  "nivel": "nao",
+  "nome": "Blob Storage"
+ },
  "blocking": {
   "motivo": "parte central do pipeline de matching",
   "nivel": "tem",
@@ -3087,6 +3092,11 @@
   "motivo": "sem evidência",
   "nivel": "nao",
   "nome": "Piano"
+ },
+ "pii": {
+  "motivo": "Trabalha com dados sensíveis de saúde e registro civil",
+  "nivel": "tem",
+  "nome": "PII"
  },
  "pii detection": {
   "motivo": "lida com dados sensíveis de saúde/identidade, próximo",
