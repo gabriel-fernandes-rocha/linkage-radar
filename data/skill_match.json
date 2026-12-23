@@ -383,6 +383,11 @@
   "nivel": "nao",
   "nome": "Azure Event Hubs"
  },
+ "azure key vault": {
+  "motivo": "Sem evidência de Azure ou gestão de segredos",
+  "nivel": "nao",
+  "nome": "Azure Key Vault"
+ },
  "azure ml": {
   "motivo": "sem evidência de uso de plataformas Azure",
   "nivel": "nao",
@@ -1217,6 +1222,11 @@
   "motivo": "sem evidência de documentação formal de datasets",
   "nivel": "nao",
   "nome": "Dataset Documentation"
+ },
+ "dax": {
+  "motivo": "Sem evidência de Power BI/DAX no currículo",
+  "nivel": "nao",
+  "nome": "DAX"
  },
  "dayforce": {
   "motivo": "HRIS não relacionado ao perfil",
@@ -2373,6 +2383,11 @@
   "nivel": "nao",
   "nome": "Keycloak"
  },
+ "kimball dimensional modeling": {
+  "motivo": "Experiência com Data Warehouse sugere base próxima a modelagem dimensional",
+  "nivel": "parcial",
+  "nome": "Kimball dimensional modeling"
+ },
  "kinesis": {
   "motivo": "sem evidência de streaming AWS",
   "nivel": "nao",
@@ -2452,6 +2467,11 @@
   "motivo": "provável uso em ambiente de dados/Spark",
   "nivel": "parcial",
   "nome": "Linux"
+ },
+ "litmos": {
+  "motivo": "Nenhuma menção a plataformas de treinamento/LMS",
+  "nivel": "nao",
+  "nome": "Litmos"
  },
  "liveramp": {
   "motivo": "plataforma específica não mencionada",
@@ -3358,6 +3378,11 @@
   "nivel": "nao",
   "nome": "Quantexa"
  },
+ "quickbooks": {
+  "motivo": "Sem evidência de software contábil/financeiro",
+  "nivel": "nao",
+  "nome": "QuickBooks"
+ },
  "r": {
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
@@ -3643,6 +3668,11 @@
   "nivel": "nao",
   "nome": "SAP IDocs"
  },
+ "sap infoporter": {
+  "motivo": "sem evidência de SAP no currículo",
+  "nivel": "nao",
+  "nome": "SAP Infoporter"
+ },
  "sap master data governance": {
   "motivo": "conceitos MDM próximos, não SAP",
   "nivel": "parcial",
@@ -3667,6 +3697,11 @@
   "motivo": "sem evidência de módulo SAP MM",
   "nivel": "nao",
   "nome": "SAP MM"
+ },
+ "sap payroll": {
+  "motivo": "sem evidência de SAP/folha de pagamento",
+  "nivel": "nao",
+  "nome": "SAP Payroll"
  },
  "sap s/4hana": {
   "motivo": "não citado",

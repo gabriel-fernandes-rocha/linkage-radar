@@ -1,5 +1,50 @@
 [
  {
+  "data": "2026-12-23",
+  "habilidade": "IBM MDM",
+  "pct_vagas": 1,
+  "nivel_atual": "nao",
+  "o_que_e": "IBM MDM (InfoSphere Master Data Management) é uma plataforma comercial para gestão centralizada de dados mestres: cadastro único de clientes, produtos ou entidades, com módulos de matching, hierarquias, governança e workflows de steward de dados. Existe em versões como MDM Advanced Edition e MDM on Cloud. Internamente usa algoritmos de matching probabilístico parecidos conceitualmente com o que você já faz no Splink, mas configurados via interface própria e arquivos de regras XML/JSON proprietários.",
+  "por_que_pedem": "Empresas que já investiram em licenças IBM (bancos, seguradoras, telecoms, governo) precisam de gente que saiba configurar e manter essa ferramenta específica, pois ela tem curva de aprendizado própria e não é trivial substituir. Pedem isso para reduzir tempo de onboarding, não porque o conceito seja mais difícil que o que você já domina.",
+  "ponte_com_o_que_voce_sabe": "Você já entende profundamente os conceitos centrais que o IBM MDM encapsula: normalização, blocking, scoring probabilístico, deduplicação, QA de matches. A diferença é sintática e operacional, não conceitual. Aprender IBM MDM para você é essencialmente aprender onde cada conceito que você já domina fica escondido na interface e na configuração da ferramenta.",
+  "minimo_para_ficar_apto": [
+   "Saber explicar a arquitetura do IBM MDM: Virtual MDM vs Physical/Hybrid MDM",
+   "Entender os conceitos de Standardization, Matching Engine, Composite Keys e Algorithm Keys no contexto IBM",
+   "Conhecer o fluxo de Data Steward: suspeitos de duplicidade, tasks de revisão manual, merge/unmerge",
+   "Saber que existe integração via APIs REST/SOAP e batch loads",
+   "Ser capaz de mapear seu vocabulário Splink/Elasticsearch para o vocabulário IBM MDM em uma entrevista"
+  ],
+  "plano_rapido": [
+   "2h: assistir overview oficial da IBM sobre InfoSphere MDM no IBM Training/YouTube IBM Technology",
+   "3h: ler a documentação IBM Cloud Pak for Data / Master Data Management na IBM Documentation (conceitos de Workbench, Collaborative Server)",
+   "2h: estudar o glossário de termos (Standardization, Bucket, Candidate Selection, Algorithm) comparando com blocking/matching que você já faz",
+   "2h: montar um documento pessoal 'de/para' traduzindo cada etapa do seu pipeline Splink para o equivalente conceitual no IBM MDM",
+   "1h: revisar casos de uso típicos (banco, saúde, governo) para falar com propriedade na entrevista"
+  ],
+  "mini_projeto": "Não compensa simular o IBM MDM real (é licenciado e pesado para instalar). Em vez disso, crie um documento técnico curto, tipo 'de/para conceitual', mostrando como seu pipeline atual em Splink/Elasticsearch mapeia para os módulos do IBM MDM (Standardization, Matching Engine, Data Steward UI, Hierarchy Manager). Isso vira material de portfólio e resposta pronta de entrevista.",
+  "como_colocar_no_curriculo": "Não coloque IBM MDM como skill técnica dominada; se quiser citar, use algo como 'Conhecimento conceitual de plataformas MDM comerciais (IBM MDM) com base em experiência prática equivalente em record linkage e matching probabilístico (Splink, Elasticsearch)'.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Você já trabalhou com IBM MDM?",
+    "resposta": "Não diretamente com a ferramenta comercial, mas tenho experiência profunda nos conceitos que ela implementa: normalização, blocking, matching probabilístico e QA de duplicidades, usando Splink e Elasticsearch em produção com bilhões de registros. Estudei a arquitetura do IBM MDM e consigo me adaptar rapidamente à interface e workflows específicos."
+   },
+   {
+    "pergunta": "Qual a diferença entre Virtual MDM e Physical MDM?",
+    "resposta": "Virtual MDM mantém os dados nos sistemas de origem e cria um índice/hub de referência cruzada, consultando os dados originais quando necessário. Physical MDM centraliza fisicamente os dados mestres em um repositório único, que se torna a fonte de verdade. Hybrid combina as duas abordagens conforme o domínio de dado."
+   },
+   {
+    "pergunta": "Como você garantiria qualidade no matching dentro de uma ferramenta MDM comercial, dado sua experiência?",
+    "resposta": "Aplicaria os mesmos princípios que uso hoje: normalização consistente de atributos, escolha de chaves de blocking eficientes para reduzir comparações, calibração do scoring com base em amostras rotuladas, e um processo de QA com revisão humana para casos ambíguos, adaptando isso aos componentes de Standardization e Matching Engine do IBM MDM."
+   }
+  ],
+  "fontes_para_estudar": [
+   "IBM Documentation - Master Data Management (site oficial ibm.com/docs)",
+   "IBM Technology no YouTube (canal oficial)",
+   "IBM Cloud Pak for Data documentation",
+   "Cursos introdutórios na IBM SkillsBuild sobre MDM"
+  ]
+ },
+ {
   "data": "2026-12-22",
   "habilidade": "Data Modeling",
   "pct_vagas": 1,

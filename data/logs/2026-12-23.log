@@ -1,0 +1,92 @@
+===== coleta 2026-12-23 00:32 =====
+INFO serpapi: 24 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 195
+INFO jobs/greenhouse: 1164
+INFO jobs/lever: 315
+INFO jobs/ashby: 67
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'identity resolution engineer': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 10
+INFO jobs/gupy: 148
+INFO jobs/himalayas: 90
+INFO jobs/jobicy: 150
+INFO jobs/workable: parou em 'data linkage analyst' (429 Client Error: Too Many Requests for url: https://jobs.wo); 180 vagas aproveitadas
+INFO jobs/workable: 180
+INFO jobs/weworkremotely: 740
+INFO jobs/social_linkedin/ddg: 8 aceitos de 8
+INFO jobs/social_posts: 8
+INFO linkedin_guest: 31 vagas, 25 descrições abertas, 36 consultas no total
+INFO jobs/linkedin_guest: 31
+INFO judge: tokens in=1928 out=996
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO requisitos: tokens in=2341 out=188
+INFO vagas: {'brutos': 3200, 'pos_palavras_chave': 7, 'aprovados': 1}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 10
+INFO papers/openalex: 175
+INFO judge: tokens in=1310 out=194
+INFO papers: {'brutos': 185, 'pos_palavras_chave': 1, 'aprovados': 1}
+INFO linkedin/ddg: 6 aceitos de 7
+INFO linkedin: 6 candidatos
+INFO judge: tokens in=1563 out=754
+INFO requisitos: tokens in=2269 out=308
+INFO linkedin: {'brutos': 6, 'pos_palavras_chave': 5, 'aprovados': 0}
+INFO open_jobs: fechou Data Engineer (NLP & Entity Matching) – Contract, Remote
+INFO open_jobs: fechou Senior Product Manager, Identity Resolution - Global Monetization Product and Technology
+INFO open_jobs: 131 abertas (3 novas)
+INFO open_jobs: 1 vagas do LinkedIn completadas pela página pública, 1 encerradas
+INFO requisitos: tokens in=3664 out=251
+INFO requisitos: tokens in=7644 out=686
+INFO requisitos: tokens in=4878 out=869
+INFO requisitos: tokens in=7084 out=766
+INFO requisitos: tokens in=7463 out=949
+INFO requisitos: tokens in=7293 out=830
+INFO requisitos: tokens in=7453 out=830
+INFO requisitos: tokens in=8444 out=744
+INFO requisitos: tokens in=6570 out=702
+INFO mercado amplo: +40 vagas na amostra (total 400)
+INFO mercado: 333 vagas no nicho, 400 no mercado amplo
+INFO network/ddg: 8 aceitos de 8
+INFO network: 8 perfis após a consulta
+INFO judge: tokens in=2197 out=821
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 5/8)
+INFO network: 112 pessoas (1 novas), 77 empresas (0 novas)
+INFO carreira: tokens in=1422 out=1883
+INFO brasil/inhire 'play9contentgroup' indisponível (404 Client Error: Not Found for url: https://api.inhire.app/)
+INFO brasil/inhire: 218
+INFO brasil/gupy: 274
+INFO brasil/google_jobs_br: 20
+INFO brasil/linkedin_posts/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin_posts/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 33 vagas, 33 descrições abertas, 83 consultas no total
+INFO brasil/linkedin_guest_br: 33
+INFO brasil/linkedin_local: 6
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 842
+INFO brasil/lever: 95
+INFO brasil/ashby: 94
+INFO brasil/inhire: novas empresas descobertas: cliconsultoria
+INFO brasil: 4782 brutas, 3 candidatas para o juiz
+INFO judge: tokens in=2251 out=524
+INFO requisitos: tokens in=5516 out=568
+INFO open_jobs: fechou Analista de Migração de Dados SAP Sênior
+INFO open_jobs: 52 abertas (3 novas)
+INFO mercado: 126 vagas no nicho, 400 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network: 53 pessoas (0 novas), 86 empresas (1 novas)
+INFO brasil: {'novas': 3, 'abertas': 52, 'arquivadas': 126, 'rede': {'pessoas_novas': 0, 'empresas_novas': 1}}
+INFO saúde: atencao (1 alertas)
+INFO OK → data/2026-12-23.json
+
