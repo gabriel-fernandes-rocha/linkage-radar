@@ -1,5 +1,57 @@
 [
  {
+  "data": "2026-12-24",
+  "habilidade": "SPARQL",
+  "pct_vagas": 1,
+  "nivel_atual": "nao",
+  "o_que_e": "SPARQL é a linguagem padrão do W3C para consultar e manipular dados em grafos RDF, usada em triple stores e knowledge graphs. Permite fazer buscas por padrões de tripla (sujeito, predicado, objeto), agregações, filtros e federação de consultas entre diferentes bases RDF. É o 'SQL dos grafos semânticos', com sintaxe parecida mas semântica diferente (dados como grafo, não tabelas). Base para trabalhar com ontologias (RDFS/OWL) e dados ligados (Linked Data).",
+  "por_que_pedem": "Vagas de Knowledge Graph Engineer e Semantic AI exigem SPARQL porque entity resolution nesse contexto não usa apenas tabelas relacionais, mas grafos RDF onde entidades são nós conectados semanticamente. Empresas como FactSet usam grafos de conhecimento para ligar entidades (empresas, pessoas, produtos) via ontologias, e SPARQL é a forma de consultar essas relações, fazer deduplicação de nós e validar inferências lógicas sobre os dados.",
+  "ponte_com_o_que_voce_sabe": "Você já pensa em entity resolution como grafos (nós = entidades, arestas = matches), só que implementados em Spark/Elasticsearch. SPARQL formaliza essa visão com uma linguagem declarativa parecida com SQL: SELECT, WHERE, FILTER, GROUP BY existem quase igual. Sua experiência com joins complexos, blocking e scoring se traduz direto para padrões de tripla e caminhos em grafos (graph patterns), e seu domínio de normalização de dados ajuda a entender mapeamento para RDF (R2RML).",
+  "minimo_para_ficar_apto": [
+   "Entender o modelo RDF: tripla sujeito-predicado-objeto, URIs, literais, blank nodes",
+   "Escrever SELECT básico com WHERE, FILTER, OPTIONAL, UNION",
+   "Saber usar PREFIX para namespaces e consultar com padrões de caminho (property paths)",
+   "Entender diferença entre SPARQL e SQL (grafo vs tabela, open world assumption)",
+   "Saber rodar uma consulta num triple store (ex: Apache Jena Fuseni, GraphDB, ou endpoint público como Wikidata)",
+   "Noção básica de RDFS/OWL para entender ontologias simples (classes, subclassOf, propriedades)"
+  ],
+  "plano_rapido": [
+   "2h: ler conceitos básicos de RDF e triple stores (W3C RDF Primer)",
+   "3h: tutorial interativo de SPARQL no endpoint do Wikidata Query Service, testando SELECT, FILTER, OPTIONAL",
+   "2h: instalar Apache Jena Fuseki localmente e carregar um dataset RDF pequeno (ex: FOAF ou dados de exemplo)",
+   "3h: praticar queries de entity resolution: encontrar entidades duplicadas via owl:sameAs, path queries, agregações com COUNT/GROUP BY",
+   "2h: ler sobre RDFS/OWL básico e mapeamento de dados tabulares para RDF (R2RML ou SPARQL-Generate)",
+   "2h: construir 3-5 queries de portfólio ligadas ao seu domínio (ex: achar pessoas com mesmo CPF normalizado representado como triplas)"
+  ],
+  "mini_projeto": "Pegue um subconjunto de dados fictícios de pessoas (nome, CPF, endereço) que você já usa em projetos de record linkage, converta para RDF usando um script Python (rdflib) mapeando cada registro como entidade com propriedades, carregue no Apache Jena Fuseki, e escreva queries SPARQL para: 1) encontrar candidatos a duplicata via similaridade de propriedades, 2) usar owl:sameAs para representar entidades resolvidas, 3) gerar métricas de qualidade da resolução (contagem de clusters, tamanho médio). Documente no GitHub comparando a abordagem RDF/SPARQL com seu pipeline Spark/Splink.",
+  "como_colocar_no_curriculo": "Conhecimento básico de RDF e SPARQL para modelagem e consulta de knowledge graphs, aplicado a um projeto pessoal de entity resolution com owl:sameAs (nível fundamentos, não produção).",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "O que é uma tripla RDF e como ela se diferencia de uma linha de tabela SQL?",
+    "resposta": "Uma tripla é sujeito-predicado-objeto, representando um fato atômico sobre um recurso (identificado por URI). Diferente de uma linha SQL presa a um schema fixo de tabela, triplas são flexíveis e podem ser combinadas livremente formando um grafo, permitindo schema evolutivo e consultas sobre relações implícitas sem joins rígidos predefinidos."
+   },
+   {
+    "pergunta": "Como você representaria que duas entidades são a mesma pessoa em RDF?",
+    "resposta": "Usando a propriedade owl:sameAs entre as duas URIs que representam a mesma entidade. Isso permite que reasoners e queries SPARQL tratem as duas representações como equivalentes, similar ao conceito de cluster de matches no record linkage tradicional."
+   },
+   {
+    "pergunta": "Qual a diferença entre SPARQL e SQL em termos de filosofia de dados?",
+    "resposta": "SQL assume closed world e schema fixo (tabelas, colunas definidas). SPARQL trabalha sobre RDF com open world assumption, onde a ausência de uma informação não significa que ela é falsa, apenas desconhecida, e o schema é flexível, definido por ontologias que podem evoluir sem quebrar queries existentes."
+   },
+   {
+    "pergunta": "Como você buscaria todos os amigos de amigos de uma pessoa em SPARQL?",
+    "resposta": "Usando property paths, por exemplo ?pessoa foaf:knows/foaf:knows ?amigoDeAmigo, que encadeia a propriedade foaf:knows duas vezes para navegar dois saltos no grafo, algo que exigiria um self-join em SQL."
+   }
+  ],
+  "fontes_para_estudar": [
+   "W3C SPARQL 1.1 Query Language (documentação oficial)",
+   "W3C RDF 1.1 Primer",
+   "Apache Jena documentation (Fuseki e TDB)",
+   "Wikidata Query Service (tutoriais e exemplos práticos)",
+   "rdflib documentation (Python)"
+  ]
+ },
+ {
   "data": "2026-12-23",
   "habilidade": "IBM MDM",
   "pct_vagas": 1,

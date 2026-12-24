@@ -49,7 +49,7 @@
       "estimado": false
     },
     "desde": "2026-11-30",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -113,7 +113,7 @@
       "estimado": false
     },
     "desde": "2026-11-22",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-19",
@@ -179,7 +179,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -241,7 +241,7 @@
       "estimado": false
     },
     "desde": "2026-12-22",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -317,7 +317,7 @@
       "estimado": false
     },
     "desde": "2026-12-22",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -376,7 +376,7 @@
       "estimado": false
     },
     "desde": "2026-12-10",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -439,7 +439,7 @@
       "estimado": false
     },
     "desde": "2026-11-21",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-19",
@@ -512,8 +512,8 @@
       "estimado": false
     },
     "desde": "2026-12-23",
-    "verificada_em": "2026-12-23",
-    "nova": true,
+    "verificada_em": "2026-12-24",
+    "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-18",
     "local": "Puerto San José, Escuintla, Guatemala",
@@ -580,7 +580,7 @@
       "estimado": false
     },
     "desde": "2026-12-10",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-04",
@@ -660,7 +660,7 @@
       "estimado": false
     },
     "desde": "2026-10-26",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -720,7 +720,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -762,7 +762,7 @@
       "estimado": false
     },
     "desde": "2026-10-30",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -804,7 +804,7 @@
       "estimado": false
     },
     "desde": "2026-10-29",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -875,8 +875,81 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Senior Data Engineer (Remote, Full-Time) [AS359] at Smart Working ...",
+    "url": "https://in.linkedin.com/jobs/view/senior-data-engineer-remote-full-time-as359-at-smart-working-4501150568",
+    "data": "",
+    "fonte": "LinkedIn Jobs",
+    "score": 3,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Senior Data Engineer com experiência intermediária explícita em entity resolution como requisito, além de graph data modelling que é técnica comum nesse domínio.",
+    "resumo": "Smart Working oferece posição remota de Senior Data Engineer exigindo experiência intermediária em entity resolution ou graph data modelling, com histórico de propriedade técnica de projetos.",
+    "confianca": 0.88,
+    "requisitos": {
+      "obrigatorios": [
+        "Python",
+        "SQL",
+        "PostgreSQL",
+        "Django",
+        "Software Architecture",
+        "Data Modeling",
+        "ETL"
+      ],
+      "desejaveis": [
+        "Celery",
+        "Polars",
+        "Parquet",
+        "Pandas",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Entity Resolution",
+        "Graph Data Modeling"
+      ]
+    },
+    "senioridade": "senior",
+    "modalidade": "remoto",
+    "local_contratacao": {
+      "escopo": "nao_informado",
+      "paises": [],
+      "cidades": []
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 4,
+    "ingles": "fluente",
+    "foco_er": 0.1,
+    "encaixe": 0.27,
+    "compat_detalhe": {
+      "habilidades": 40,
+      "senioridade": 100,
+      "local": 60,
+      "ingles": 85,
+      "foco": 86,
+      "senioridade_txt": "pede 4+ anos (você tem 3)",
+      "local_txt": "local de contratação não informado",
+      "faltam": [
+        "PostgreSQL",
+        "Django",
+        "Data Modeling"
+      ],
+      "parciais": [
+        "SQL",
+        "Software Architecture"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-24",
+    "verificada_em": "2026-12-24",
+    "nova": true,
+    "enriquecida": true,
+    "publicada_em": "2026-12-17",
+    "local": "Deli, Índia",
+    "empresa": "Smart Working"
   },
   {
     "tipo": "vaga",
@@ -935,7 +1008,7 @@
       "estimado": false
     },
     "desde": "2026-11-21",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-20",
@@ -1008,7 +1081,7 @@
       "estimado": false
     },
     "desde": "2026-10-29",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -1079,7 +1152,7 @@
       "estimado": false
     },
     "desde": "2026-12-18",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -1133,7 +1206,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -1195,7 +1268,7 @@
       "estimado": false
     },
     "desde": "2026-12-08",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -1263,7 +1336,7 @@
       "estimado": false
     },
     "desde": "2026-12-08",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -1320,7 +1393,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -1387,7 +1460,7 @@
       "estimado": false
     },
     "desde": "2026-10-31",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -1451,7 +1524,7 @@
       "estimado": false
     },
     "desde": "2026-11-06",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -1521,7 +1594,7 @@
       "estimado": false
     },
     "desde": "2026-11-18",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -1594,7 +1667,7 @@
       "estimado": false
     },
     "desde": "2026-12-15",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-09",
@@ -1667,7 +1740,7 @@
       "estimado": false
     },
     "desde": "2026-11-18",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-18",
@@ -1744,7 +1817,7 @@
       "estimado": false
     },
     "desde": "2026-11-15",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-16",
@@ -1790,77 +1863,7 @@
       "estimado": false
     },
     "desde": "2026-10-31",
-    "verificada_em": "2026-12-23",
-    "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "GTM Data Governance Manager (MDM)",
-    "url": "https://himalayas.app/companies/launchdarkly/jobs/gtm-data-governance-manager-mdm",
-    "empresa": "LaunchDarkly",
-    "local": "Remoto · United States",
-    "fonte": "Himalayas",
-    "publicada_em": "2026-10-23",
-    "score": 10,
-    "juiz": "groq",
-    "motivo": "Vaga foca em MDM com definição de regras de matching e golden record.",
-    "resumo": "O cargo de GTM Data Governance Manager na LaunchDarkly será responsável por definir regras de correspondência, mesclagem e sobrevivência de registros, garantindo dados mestres consistentes.",
-    "confianca": 0.98,
-    "requisitos": {
-      "obrigatorios": [
-        "Salesforce",
-        "Master Data Management",
-        "Data governance",
-        "Matching",
-        "Merging",
-        "Survivorship",
-        "Golden record",
-        "Hierarchy modeling",
-        "Data quality",
-        "GDPR",
-        "CCPA"
-      ],
-      "desejaveis": [
-        "Enrichment",
-        "Firmographic data",
-        "ML-assisted matching",
-        "LLM-assisted matching",
-        "SOC 2"
-      ]
-    },
-    "senioridade": null,
-    "modalidade": null,
-    "local_contratacao": null,
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 8,
-    "ingles": "fluente",
-    "foco_er": 0.8,
-    "encaixe": 0.11,
-    "compat_detalhe": {
-      "habilidades": 35,
-      "senioridade": 40,
-      "local": 60,
-      "ingles": 85,
-      "foco": 97,
-      "senioridade_txt": "pede 8+ anos (você tem 3)",
-      "local_txt": "local de contratação não informado",
-      "faltam": [
-        "Salesforce",
-        "Master Data Management",
-        "Merging",
-        "Hierarchy modeling",
-        "GDPR",
-        "CCPA"
-      ],
-      "parciais": [
-        "Data governance",
-        "Survivorship"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-10-24",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -1916,7 +1919,7 @@
       "estimado": false
     },
     "desde": "2026-12-14",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -1979,7 +1982,7 @@
       "estimado": false
     },
     "desde": "2026-10-30",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -2039,7 +2042,7 @@
       "estimado": false
     },
     "desde": "2026-12-18",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-18",
@@ -2098,7 +2101,7 @@
       "estimado": false
     },
     "desde": "2026-12-05",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -2151,7 +2154,7 @@
       "estimado": false
     },
     "desde": "2026-12-03",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-03",
@@ -2213,7 +2216,7 @@
       "estimado": false
     },
     "desde": "2026-11-30",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -2269,7 +2272,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -2341,7 +2344,7 @@
       "estimado": false
     },
     "desde": "2026-12-18",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -2397,7 +2400,7 @@
       "estimado": false
     },
     "desde": "2026-12-02",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -2465,7 +2468,7 @@
       "estimado": false
     },
     "desde": "2026-11-28",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -2520,7 +2523,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -2577,7 +2580,7 @@
       "estimado": false
     },
     "desde": "2026-11-22",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -2632,7 +2635,7 @@
       "estimado": false
     },
     "desde": "2026-11-18",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -2690,7 +2693,7 @@
       "estimado": false
     },
     "desde": "2026-11-16",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-11",
@@ -2754,7 +2757,7 @@
       "estimado": false
     },
     "desde": "2026-11-11",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -2814,7 +2817,7 @@
       "estimado": false
     },
     "desde": "2026-11-10",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -2868,7 +2871,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -2944,12 +2947,92 @@
       "estimado": false
     },
     "desde": "2026-10-28",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-28",
     "local": "Estados Unidos",
     "empresa": "People Data Labs"
+  },
+  {
+    "tipo": "vaga",
+    "titulo": "Data Scientist - Credit Risk & AI Innovation - LinkedIn",
+    "url": "https://uk.linkedin.com/jobs/view/data-scientist-%E2%80%93-credit-risk-ai-innovation-at-infact-4499871925",
+    "data": "",
+    "fonte": "LinkedIn Jobs",
+    "score": 3,
+    "juiz": "anthropic",
+    "motivo": "Vaga de Data Scientist com foco explícito em Entity Resolution para consolidar dados heterogêneos de consumidores, combinando análise de risco de crédito e fraude com matching de registros.",
+    "resumo": "Data Scientist em foco de crédito e inovação com ênfase em Entity Resolution para agregar dados dispersos de consumidores numa visão holística, incluindo análise de renda e fraude.",
+    "confianca": 0.92,
+    "requisitos": {
+      "obrigatorios": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-Learn",
+        "SQL",
+        "Linear Regression",
+        "Logistic Regression",
+        "XGBoost",
+        "SHAP",
+        "Entity Resolution",
+        "Fuzzy Matching",
+        "Named Entity Recognition",
+        "Record Linkage",
+        "LLMs",
+        "AWS"
+      ],
+      "desejaveis": []
+    },
+    "senioridade": "pleno",
+    "modalidade": "hibrido",
+    "local_contratacao": {
+      "escopo": "cidade",
+      "paises": [
+        "United Kingdom"
+      ],
+      "cidades": [
+        "London"
+      ]
+    },
+    "patrocina_visto": null,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 2,
+    "ingles": "nao_informado",
+    "foco_er": 0.5,
+    "encaixe": 0.05,
+    "compat_detalhe": {
+      "habilidades": 57,
+      "senioridade": 100,
+      "local": 8,
+      "ingles": 100,
+      "foco": 92,
+      "senioridade_txt": "pede 2+ anos (você tem 3)",
+      "local_txt": "hibrido em United Kingdom, sem patrocínio de visto",
+      "faltam": [
+        "SHAP",
+        "Named Entity Recognition",
+        "AWS"
+      ],
+      "parciais": [
+        "Pandas",
+        "NumPy",
+        "SQL",
+        "Linear Regression",
+        "Logistic Regression",
+        "XGBoost",
+        "LLMs"
+      ],
+      "estimado": false
+    },
+    "desde": "2026-12-24",
+    "verificada_em": "2026-12-24",
+    "nova": true,
+    "enriquecida": true,
+    "publicada_em": "2026-12-17",
+    "local": "Grande Londres, Inglaterra, Reino Unido",
+    "empresa": "Infact"
   },
   {
     "tipo": "vaga",
@@ -3015,8 +3098,8 @@
       "estimado": false
     },
     "desde": "2026-12-23",
-    "verificada_em": "2026-12-23",
-    "nova": true
+    "verificada_em": "2026-12-24",
+    "nova": false
   },
   {
     "tipo": "vaga",
@@ -3067,7 +3150,7 @@
       "estimado": false
     },
     "desde": "2026-12-22",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -3130,7 +3213,7 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-23",
@@ -3193,7 +3276,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -3272,70 +3355,8 @@
       "estimado": false
     },
     "desde": "2026-11-19",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Software Engineer, Identity at StackAdapt — Vancouver ... - LinkedIn",
-    "url": "https://ca.linkedin.com/jobs/view/software-engineer-identity-at-stackadapt-4490932136",
-    "data": "Nov 16, 2026",
-    "fonte": "LinkedIn Jobs",
-    "score": 3,
-    "juiz": "anthropic",
-    "motivo": "Design e construção de sistemas de identity resolution que conectam usuários, dispositivos e famílias com processamento e integração de dados de identidade.",
-    "resumo": "Engenheiro de Software na StackAdapt especializado em sistemas de identity resolution escaláveis que ingerem, processam e integram dados de identidade first-party e third-party.",
-    "confianca": 0.92,
-    "requisitos": {
-      "obrigatorios": [
-        "Go",
-        "Java",
-        "Python",
-        "C++"
-      ],
-      "desejaveis": [
-        "AdTech",
-        "MarTech"
-      ]
-    },
-    "senioridade": "pleno",
-    "modalidade": "remoto",
-    "local_contratacao": {
-      "escopo": "pais",
-      "paises": [
-        "Canada"
-      ],
-      "cidades": []
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": null,
-    "ingles": "nao_informado",
-    "foco_er": 0.7,
-    "encaixe": 0.05,
-    "compat_detalhe": {
-      "habilidades": 19,
-      "senioridade": 100,
-      "local": 12,
-      "ingles": 100,
-      "foco": 96,
-      "senioridade_txt": "nível pleno",
-      "local_txt": "remoto só para Canada: exige autorização de trabalho lá",
-      "faltam": [
-        "Go",
-        "Java",
-        "C++"
-      ],
-      "parciais": [],
-      "estimado": false
-    },
-    "desde": "2026-11-17",
-    "verificada_em": "2026-12-23",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-17",
-    "local": "Vancouver, Colúmbia Britânica, Canadá",
-    "empresa": "StackAdapt"
   },
   {
     "tipo": "vaga",
@@ -3389,7 +3410,7 @@
       "estimado": false
     },
     "desde": "2026-11-15",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-11",
@@ -3466,7 +3487,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -3540,7 +3561,7 @@
       "estimado": false
     },
     "desde": "2026-10-29",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-10-28",
@@ -3613,7 +3634,7 @@
       "estimado": false
     },
     "desde": "2026-12-21",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-14",
@@ -3679,7 +3700,7 @@
       "estimado": false
     },
     "desde": "2026-12-21",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-20",
@@ -3744,7 +3765,7 @@
       "estimado": false
     },
     "desde": "2026-12-19",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-17",
@@ -3811,78 +3832,12 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-08",
     "local": "Tbilisi, Geórgia",
     "empresa": "Lineate"
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Software Development Engineer at LiveRamp — Serilingampalli, Telangana ...",
-    "url": "https://in.linkedin.com/jobs/view/software-development-engineer-at-liveramp-4493716943",
-    "empresa": "LiveRamp",
-    "local": "Serilingampalle, Telanganá, Índia",
-    "fonte": "Post · linkedin.com",
-    "social": true,
-    "publicada_em": "2026-11-25",
-    "score": 4,
-    "juiz": "anthropic",
-    "motivo": "Vaga concreta em Identity Resolution com foco em ML workflows, data pipelines e qualidade de dados em produção, alinhada ao perfil.",
-    "resumo": "LiveRamp busca Software Development Engineer para evoluir workflows de ML e pipelines de dados em produto de resolução de identidades, com ênfase em confiabilidade, qualidade e operacionalização. Requer 3+ anos em sistemas backend ou data pipelines.",
-    "confianca": 0.95,
-    "requisitos": {
-      "obrigatorios": [
-        "Python",
-        "SQL",
-        "BigQuery",
-        "GCS",
-        "LangGraph"
-      ],
-      "desejaveis": [
-        "CI/CD"
-      ]
-    },
-    "senioridade": "pleno",
-    "modalidade": "nao_informado",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "India"
-      ],
-      "cidades": [
-        "Serilingampalle"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": 3,
-    "ingles": "nao_informado",
-    "foco_er": 0.4,
-    "encaixe": 0.04,
-    "compat_detalhe": {
-      "habilidades": 22,
-      "senioridade": 100,
-      "local": 8,
-      "ingles": 100,
-      "foco": 91,
-      "senioridade_txt": "pede 3+ anos (você tem 3)",
-      "local_txt": "em India, sem patrocínio de visto",
-      "faltam": [
-        "BigQuery",
-        "GCS",
-        "LangGraph"
-      ],
-      "parciais": [
-        "SQL"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-12-09",
-    "verificada_em": "2026-12-23",
-    "nova": false,
-    "enriquecida": true
   },
   {
     "tipo": "vaga",
@@ -3943,7 +3898,7 @@
       "estimado": false
     },
     "desde": "2026-12-08",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -4006,7 +3961,7 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-02",
@@ -4078,7 +4033,7 @@
       "estimado": false
     },
     "desde": "2026-11-27",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-26",
@@ -4156,7 +4111,7 @@
       "estimado": false
     },
     "desde": "2026-11-26",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -4246,7 +4201,7 @@
       "estimado": false
     },
     "desde": "2026-11-18",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -4312,7 +4267,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-04",
@@ -4370,7 +4325,7 @@
       "estimado": false
     },
     "desde": "2026-11-05",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -4443,7 +4398,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-04",
@@ -4452,65 +4407,77 @@
   },
   {
     "tipo": "vaga",
-    "titulo": "Team Lead - Item Coding Management - LinkedIn",
-    "url": "https://za.linkedin.com/jobs/view/team-lead-item-coding-management-at-circana-4472938765",
-    "data": "Oct 1, 2026",
-    "fonte": "LinkedIn Jobs",
-    "score": 4,
-    "juiz": "groq",
-    "motivo": "Post descreve vaga de Team Lead com responsabilidade de Matching & Identity Resolution.",
-    "resumo": "Team Lead - Item Coding Management lidera equipe de aquisição, codificação, enriquecimento, matching e resolução de identidade.",
-    "confianca": 0.95,
+    "titulo": "Staff Software Engineer / Tech Lead - Semantic & Knowledge ...",
+    "url": "https://de.linkedin.com/jobs/view/staff-software-engineer-tech-lead-%E2%80%93-semantic-knowledge-engineering-f-m-d-at-siemens-4504911410",
+    "empresa": "Siemens",
+    "local": "Munique, Baviera, Alemanha",
+    "fonte": "Post · linkedin.com",
+    "social": true,
+    "publicada_em": "2026-12-24",
+    "score": 3,
+    "juiz": "anthropic",
+    "motivo": "Post anuncia vaga concreta de Staff Software Engineer com responsabilidade explícita em 'entity resolution, enrichment, and reasoning algorithms' em conhecimento e semântica.",
+    "resumo": "Vaga de Staff Software Engineer com liderança técnica em design e implementação de knowledge graphs, ontologias, entity resolution e algoritmos de reasoning.",
+    "confianca": 0.88,
     "requisitos": {
       "obrigatorios": [
-        "matching",
-        "identity resolution",
-        "master data management"
+        "Knowledge Graphs",
+        "Ontologies",
+        "Semantic Modeling",
+        "Entity Resolution",
+        "Graph Algorithms",
+        "RAG",
+        "LLMs"
       ],
       "desejaveis": [
-        "AI",
-        "automation"
+        "RDF",
+        "OWL",
+        "SPARQL",
+        "SHACL",
+        "Agentic AI frameworks"
       ]
     },
-    "senioridade": "gerencia",
-    "modalidade": null,
+    "senioridade": "staff/principal",
+    "modalidade": "hibrido",
     "local_contratacao": {
       "escopo": "cidade",
       "paises": [
-        "South Africa"
+        "Germany"
       ],
       "cidades": [
-        "Cape Town",
-        "Johannesburg"
+        "Munich"
       ]
     },
     "patrocina_visto": null,
     "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 5,
+    "anos_experiencia_min": 3,
     "ingles": "fluente",
     "foco_er": 0.5,
-    "encaixe": 0.04,
+    "encaixe": 0.03,
     "compat_detalhe": {
-      "habilidades": 69,
-      "senioridade": 80,
+      "habilidades": 27,
+      "senioridade": 100,
       "local": 8,
       "ingles": 85,
       "foco": 92,
-      "senioridade_txt": "pede 5+ anos (você tem 3)",
-      "local_txt": "em South Africa, sem patrocínio de visto",
+      "senioridade_txt": "pede 3+ anos (você tem 3)",
+      "local_txt": "hibrido em Germany, sem patrocínio de visto",
       "faltam": [
-        "master data management"
+        "Ontologies",
+        "Semantic Modeling",
+        "RAG"
       ],
-      "parciais": [],
+      "parciais": [
+        "Knowledge Graphs",
+        "Graph Algorithms",
+        "LLMs"
+      ],
       "estimado": false
     },
-    "desde": "2026-10-24",
-    "verificada_em": "2026-12-23",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-11-15",
-    "local": "Cidade do Cabo, Cabo Ocidental, África do Sul",
-    "empresa": "Circana"
+    "desde": "2026-12-24",
+    "verificada_em": "2026-12-24",
+    "nova": true,
+    "enriquecida": true
   },
   {
     "tipo": "vaga",
@@ -4574,7 +4541,7 @@
       "estimado": false
     },
     "desde": "2026-12-19",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-12",
@@ -4652,7 +4619,7 @@
       "estimado": false
     },
     "desde": "2026-12-19",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -4713,74 +4680,9 @@
       "estimado": false
     },
     "desde": "2026-12-18",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Lead Databricks Data Engineer - LinkedIn",
-    "url": "https://au.linkedin.com/jobs/view/lead-databricks-data-engineer-at-recruitment-sorted-pty-ltd-4496997768",
-    "data": "",
-    "fonte": "LinkedIn Jobs",
-    "score": 8,
-    "juiz": "anthropic",
-    "motivo": "Entity resolution e master data management são responsabilidades centrais explícitas, junto com data quality e governance.",
-    "resumo": "Vaga de Lead Databricks Data Engineer com foco em data quality, governance, entity resolution e master data management, incluindo frameworks automatizados de teste e integração cross-dataset.",
-    "confianca": 0.85,
-    "requisitos": {
-      "obrigatorios": [
-        "Azure Databricks",
-        "Azure Data Factory",
-        "Spark",
-        "Delta Lake"
-      ],
-      "desejaveis": [
-        "Entity resolution",
-        "Master Data Management"
-      ]
-    },
-    "senioridade": "senior",
-    "modalidade": "hibrido",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "Australia"
-      ],
-      "cidades": [
-        "Canberra"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": null,
-    "ingles": "fluente",
-    "foco_er": 0.2,
-    "encaixe": 0.03,
-    "compat_detalhe": {
-      "habilidades": 50,
-      "senioridade": 75,
-      "local": 8,
-      "ingles": 85,
-      "foco": 88,
-      "senioridade_txt": "nível senior",
-      "local_txt": "hibrido em Australia, sem patrocínio de visto",
-      "faltam": [
-        "Azure Data Factory"
-      ],
-      "parciais": [
-        "Azure Databricks",
-        "Delta Lake"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-12-18",
-    "verificada_em": "2026-12-23",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-12-04",
-    "local": "Camberra, Território da Capital Australiana, Austrália",
-    "empresa": "Recruitment Sorted Pty Ltd"
   },
   {
     "tipo": "vaga",
@@ -4840,7 +4742,7 @@
       "estimado": false
     },
     "desde": "2026-12-15",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -4902,7 +4804,7 @@
       "estimado": false
     },
     "desde": "2026-12-13",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -4968,7 +4870,7 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -5046,7 +4948,7 @@
       "estimado": false
     },
     "desde": "2026-12-11",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -5113,7 +5015,7 @@
       "estimado": false
     },
     "desde": "2026-12-11",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -5178,7 +5080,7 @@
       "estimado": false
     },
     "desde": "2026-12-10",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-26",
@@ -5247,7 +5149,7 @@
       "estimado": false
     },
     "desde": "2026-12-08",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -5314,7 +5216,7 @@
       "estimado": false
     },
     "desde": "2026-12-07",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-03",
@@ -5376,7 +5278,7 @@
       "estimado": false
     },
     "desde": "2026-12-02",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -5433,7 +5335,7 @@
       "estimado": false
     },
     "desde": "2026-12-02",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-02",
@@ -5497,7 +5399,7 @@
       "estimado": false
     },
     "desde": "2026-11-28",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-27",
@@ -5564,7 +5466,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -5648,7 +5550,7 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -5714,7 +5616,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -5771,7 +5673,7 @@
       "estimado": false
     },
     "desde": "2026-11-16",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -5831,7 +5733,7 @@
       "estimado": false
     },
     "desde": "2026-11-12",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -5898,7 +5800,7 @@
       "estimado": false
     },
     "desde": "2026-11-08",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -5968,7 +5870,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-11",
@@ -6050,7 +5952,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -6119,7 +6021,7 @@
       "estimado": false
     },
     "desde": "2026-11-03",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -6192,85 +6094,68 @@
       "estimado": false
     },
     "desde": "2026-11-01",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
   {
     "tipo": "vaga",
-    "titulo": "Software Engineer Junior - Master Data Management (MDM)",
-    "url": "https://mx.linkedin.com/jobs/view/software-engineer-junior-master-data-management-mdm-at-salesforce-4479744237",
-    "empresa": "Salesforce",
-    "local": "Cidade do México, México",
-    "fonte": "Post · linkedin.com",
-    "social": true,
-    "publicada_em": "2026-11-12",
-    "score": 5,
-    "juiz": "groq",
-    "motivo": "Vaga de Software Engineer Junior em MDM na Salesforce indica foco em gerenciamento e matching de dados mestres.",
-    "resumo": "O candidato atuará como engenheiro de software júnior desenvolvendo soluções de Master Data Management na Salesforce.",
-    "confianca": 0.96,
+    "titulo": "Senior Product Manager",
+    "url": "https://job-boards.greenhouse.io/reltio/jobs/6304197004",
+    "empresa": "reltio",
+    "local": "Bangalore",
+    "fonte": "Greenhouse/reltio",
+    "publicada_em": "2026-12-23",
+    "score": 7,
+    "juiz": "anthropic",
+    "motivo": "Reltio é empresa core em entity resolution e MDM; descrição explicita 'entity resolution, multi-domain master data management (MDM), and data products' e 'data unification' como negócio central.",
+    "resumo": "Reltio oferece data unification e MDM com foco em entity resolution e transformação de dados siloed em dados unificados e confiáveis para empresas globais.",
+    "confianca": 0.85,
     "requisitos": {
       "obrigatorios": [
-        "Java",
-        "Python",
-        "SQL",
-        "REST APIs",
-        "Git",
-        "CI/CD"
+        "Master Data Management",
+        "Matching",
+        "Data Quality"
       ],
       "desejaveis": [
-        "Informatica",
-        "Reltio",
-        "MuleSoft",
-        "Airflow",
-        "Kafka",
-        "AWS",
-        "GCP",
-        "Azure",
-        "LLMs"
+        "MDM Platform Experience",
+        "Agile"
       ]
     },
-    "senioridade": "junior",
-    "modalidade": null,
+    "senioridade": "senior",
+    "modalidade": "nao_informado",
     "local_contratacao": {
       "escopo": "cidade",
       "paises": [
-        "Mexico"
+        "India"
       ],
       "cidades": [
-        "Mexico City"
+        "Bangalore"
       ]
     },
     "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 4,
+    "contratacao": "nao_informado",
+    "anos_experiencia_min": 8,
     "ingles": "fluente",
     "foco_er": 0.3,
-    "encaixe": 0.03,
+    "encaixe": 0.02,
     "compat_detalhe": {
-      "habilidades": 29,
-      "senioridade": 100,
+      "habilidades": 56,
+      "senioridade": 40,
       "local": 8,
       "ingles": 85,
       "foco": 90,
-      "senioridade_txt": "pede 4+ anos (você tem 3)",
-      "local_txt": "em Mexico, sem patrocínio de visto",
+      "senioridade_txt": "pede 8+ anos (você tem 3)",
+      "local_txt": "em India, sem patrocínio de visto",
       "faltam": [
-        "Java",
-        "REST APIs",
-        "CI/CD"
+        "Master Data Management"
       ],
-      "parciais": [
-        "SQL",
-        "Git"
-      ],
+      "parciais": [],
       "estimado": false
     },
-    "desde": "2026-10-24",
-    "verificada_em": "2026-12-23",
-    "nova": false,
-    "enriquecida": true
+    "desde": "2026-12-24",
+    "verificada_em": "2026-12-24",
+    "nova": true
   },
   {
     "tipo": "vaga",
@@ -6328,7 +6213,7 @@
       "estimado": false
     },
     "desde": "2026-12-20",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -6385,7 +6270,7 @@
       "estimado": false
     },
     "desde": "2026-12-19",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-12",
@@ -6458,7 +6343,7 @@
       "estimado": false
     },
     "desde": "2026-12-19",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -6521,7 +6406,7 @@
       "estimado": false
     },
     "desde": "2026-12-18",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-11",
@@ -6594,7 +6479,7 @@
       "estimado": false
     },
     "desde": "2026-12-18",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -6653,7 +6538,7 @@
       "estimado": false
     },
     "desde": "2026-12-16",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -6709,7 +6594,7 @@
       "estimado": false
     },
     "desde": "2026-12-15",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -6784,7 +6669,7 @@
       "estimado": false
     },
     "desde": "2026-12-15",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-11",
@@ -6865,7 +6750,7 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-10",
@@ -6934,7 +6819,7 @@
       "estimado": false
     },
     "desde": "2026-12-12",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -7018,7 +6903,7 @@
       "estimado": false
     },
     "desde": "2026-12-01",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-30",
@@ -7075,7 +6960,7 @@
       "estimado": false
     },
     "desde": "2026-11-30",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-16",
@@ -7151,7 +7036,7 @@
       "estimado": false
     },
     "desde": "2026-11-27",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-25",
@@ -7226,7 +7111,7 @@
       "estimado": false
     },
     "desde": "2026-11-25",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -7282,7 +7167,7 @@
       "estimado": false
     },
     "desde": "2026-11-23",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -7336,7 +7221,7 @@
       "estimado": false
     },
     "desde": "2026-11-22",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -7395,7 +7280,7 @@
       "estimado": false
     },
     "desde": "2026-11-17",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-12",
@@ -7470,7 +7355,7 @@
       "estimado": false
     },
     "desde": "2026-11-16",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-14",
@@ -7539,7 +7424,7 @@
       "estimado": false
     },
     "desde": "2026-11-15",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-12",
@@ -7614,7 +7499,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -7677,7 +7562,7 @@
       "estimado": false
     },
     "desde": "2026-11-13",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -7752,7 +7637,7 @@
       "estimado": false
     },
     "desde": "2026-11-12",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-11-16",
@@ -7810,7 +7695,7 @@
       "estimado": false
     },
     "desde": "2026-11-07",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -7886,85 +7771,92 @@
       "estimado": false
     },
     "desde": "2026-11-03",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
     "tipo": "vaga",
-    "titulo": "AdOps Data & Audience Specialist at DataBeat.io Media — Hyderabad ...",
-    "url": "https://in.linkedin.com/jobs/view/adops-data-audience-specialist-at-databeat-io-media-4480397800",
-    "data": "Oct 16, 2026",
-    "fonte": "LinkedIn Jobs",
-    "score": 3,
-    "juiz": "groq",
-    "motivo": "Post apresenta vaga de especialista que projeta abordagens de identidade resolution para usuários anônimos e registrados.",
-    "resumo": "AdOps Data & Audience Specialist projeta soluções de identidade resolution usando hashes, IDs de dispositivos e outros identificadores.",
-    "confianca": 0.95,
+    "titulo": "Principal Data Architect, Data Modeling and MDM - LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/principal-data-architect-data-modeling-and-mdm-at-flywire-4496629865",
+    "empresa": "Flywire",
+    "local": "Boston, Massachusetts, Estados Unidos",
+    "fonte": "Post · linkedin.com",
+    "social": true,
+    "publicada_em": "2026-12-24",
+    "score": 4,
+    "juiz": "anthropic",
+    "motivo": "Post anuncia vaga concreta de Principal Data Architect com requisito explícito de '4+ years focused on high-scale custom entity resolution or profile-stitching platforms'.",
+    "resumo": "Vaga de Principal Data Architect com 10+ anos em arquitetura de dados e pelo menos 4 anos em plataformas de custom entity resolution ou profile-stitching em larga escala.",
+    "confianca": 0.9,
     "requisitos": {
       "obrigatorios": [
         "SQL",
-        "CDP",
-        "UID2",
-        "LiveRamp",
-        "Databricks",
+        "Data Modeling",
+        "Master Data Management",
+        "Entity Resolution",
+        "dbt",
+        "Kafka",
+        "Flink",
+        "Spark",
         "Snowflake",
-        "BigQuery",
-        "Redshift"
+        "Databricks",
+        "Neo4j",
+        "AWS Neptune",
+        "Git",
+        "CI/CD",
+        "Salesforce"
       ],
       "desejaveis": [
-        "Hightouch",
-        "FreeWheel",
-        "Experian",
-        "Piano",
-        "Zephr"
+        "dbt-Elementary",
+        "dbt-Osmosis",
+        "Great Expectations"
       ]
     },
-    "senioridade": "pleno",
-    "modalidade": null,
+    "senioridade": "staff/principal",
+    "modalidade": "nao_informado",
     "local_contratacao": {
       "escopo": "cidade",
       "paises": [
-        "India"
+        "United States"
       ],
       "cidades": [
-        "Hyderabad"
+        "Boston"
       ]
     },
     "patrocina_visto": null,
-    "contratacao": "nao_informado",
-    "anos_experiencia_min": 5,
-    "ingles": "nao_informado",
-    "foco_er": 0.7,
-    "encaixe": 0.02,
+    "contratacao": "clt_ou_fulltime",
+    "anos_experiencia_min": 10,
+    "ingles": "fluente",
+    "foco_er": 1,
+    "encaixe": 0.01,
     "compat_detalhe": {
-      "habilidades": 5,
-      "senioridade": 80,
+      "habilidades": 15,
+      "senioridade": 40,
       "local": 8,
-      "ingles": 100,
-      "foco": 96,
-      "senioridade_txt": "pede 5+ anos (você tem 3)",
-      "local_txt": "em India, sem patrocínio de visto",
+      "ingles": 85,
+      "foco": 100,
+      "senioridade_txt": "pede 10+ anos (você tem 3)",
+      "local_txt": "em United States, sem patrocínio de visto",
       "faltam": [
-        "CDP",
-        "UID2",
-        "LiveRamp",
-        "Databricks",
+        "Data Modeling",
+        "Master Data Management",
+        "dbt",
+        "Kafka",
+        "Flink",
         "Snowflake",
-        "BigQuery",
-        "Redshift"
+        "Databricks",
+        "Neo4j"
       ],
       "parciais": [
-        "SQL"
+        "SQL",
+        "Git"
       ],
       "estimado": false
     },
-    "desde": "2026-10-24",
-    "verificada_em": "2026-12-23",
-    "nova": false,
-    "enriquecida": true,
-    "publicada_em": "2026-10-19",
-    "local": "Hyderabad, Telanganá, Índia",
-    "empresa": "DataBeat.io Media"
+    "desde": "2026-12-24",
+    "verificada_em": "2026-12-24",
+    "nova": true,
+    "enriquecida": true
   },
   {
     "tipo": "vaga",
@@ -8038,7 +7930,7 @@
       "estimado": false
     },
     "desde": "2026-12-22",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-18",
@@ -8137,7 +8029,7 @@
       "estimado": false
     },
     "desde": "2026-12-21",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true,
     "publicada_em": "2026-12-15",
@@ -8215,7 +8107,7 @@
       "estimado": false
     },
     "desde": "2026-12-09",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -8285,7 +8177,7 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -8349,7 +8241,7 @@
       "estimado": false
     },
     "desde": "2026-11-24",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -8410,7 +8302,7 @@
       "estimado": false
     },
     "desde": "2026-11-09",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false,
     "enriquecida": true
   },
@@ -8485,7 +8377,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
   },
   {
@@ -8556,115 +8448,7 @@
       "estimado": false
     },
     "desde": "2026-11-04",
-    "verificada_em": "2026-12-23",
+    "verificada_em": "2026-12-24",
     "nova": false
-  },
-  {
-    "tipo": "vaga",
-    "titulo": "Slalom hiring Master Data Management (MDM) - LinkedIn",
-    "url": "https://www.linkedin.com/jobs/view/master-data-management-mdm-principal-us-at-slalom-4480710826",
-    "empresa": "Slalom",
-    "local": "Mineápolis, Minesota, Estados Unidos",
-    "fonte": "Post · linkedin.com",
-    "social": true,
-    "publicada_em": "2026-11-18",
-    "score": 5,
-    "juiz": "groq",
-    "motivo": "Vaga anuncia posição de MDM que inclui criação de fundações de dados confiáveis, implicando matching de registros.",
-    "resumo": "A vaga da Slalom busca liderar a estratégia e entrega de capacidades de Master Data Management, focando em dados mestres confiáveis para IA.",
-    "confianca": 0.97,
-    "requisitos": {
-      "obrigatorios": [
-        "Master Data Management",
-        "Informatica",
-        "Reltio",
-        "Databricks",
-        "Snowflake",
-        "Microsoft Fabric"
-      ],
-      "desejaveis": [
-        "Profisee",
-        "Semarchy",
-        "Stibo STEP",
-        "SAP MDG",
-        "BigQuery",
-        "Redshift",
-        "AWS",
-        "Azure",
-        "GCP",
-        "RAG",
-        "Knowledge graphs",
-        "LLMs"
-      ]
-    },
-    "senioridade": "staff/principal",
-    "modalidade": "hibrido",
-    "local_contratacao": {
-      "escopo": "cidade",
-      "paises": [
-        "United States"
-      ],
-      "cidades": [
-        "Boston",
-        "Los Angeles",
-        "New Jersey",
-        "New York City",
-        "Orange County",
-        "San Diego",
-        "Seattle",
-        "Washington DC",
-        "Atlanta",
-        "Austin",
-        "Charlotte",
-        "Chicago",
-        "Columbus",
-        "Fort Worth",
-        "Dallas",
-        "Denver",
-        "Detroit",
-        "Hartford",
-        "Kansas City",
-        "Miami",
-        "Minneapolis",
-        "Nashville",
-        "Philadelphia",
-        "Phoenix",
-        "Portland",
-        "Raleigh",
-        "Salt Lake City",
-        "St. Louis",
-        "Tampa Bay"
-      ]
-    },
-    "patrocina_visto": null,
-    "contratacao": "clt_ou_fulltime",
-    "anos_experiencia_min": 10,
-    "ingles": "fluente",
-    "foco_er": 0.5,
-    "encaixe": 0.01,
-    "compat_detalhe": {
-      "habilidades": 8,
-      "senioridade": 40,
-      "local": 8,
-      "ingles": 85,
-      "foco": 92,
-      "senioridade_txt": "pede 10+ anos (você tem 3)",
-      "local_txt": "hibrido em United States, sem patrocínio de visto",
-      "faltam": [
-        "Master Data Management",
-        "Reltio",
-        "Databricks",
-        "Snowflake",
-        "Microsoft Fabric"
-      ],
-      "parciais": [
-        "Informatica"
-      ],
-      "estimado": false
-    },
-    "desde": "2026-10-24",
-    "verificada_em": "2026-12-23",
-    "nova": false,
-    "enriquecida": true
   }
 ]

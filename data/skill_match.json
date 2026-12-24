@@ -88,10 +88,20 @@
   "nivel": "nao",
   "nome": "Agentic AI"
  },
+ "agentic ai frameworks": {
+  "motivo": "sem menção a frameworks de IA agentic",
+  "nivel": "nao",
+  "nome": "Agentic AI frameworks"
+ },
  "agentic workflows": {
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
   "nome": "agentic workflows"
+ },
+ "agile": {
+  "motivo": "sem menção a metodologias ágeis no currículo",
+  "nivel": "nao",
+  "nome": "Agile"
  },
  "agile/scrum": {
   "motivo": "não consta prática ou certificação Agile/Scrum",
@@ -332,6 +342,11 @@
   "motivo": "sem evidência de uso",
   "nivel": "nao",
   "nome": "AWS Machine Learning"
+ },
+ "aws neptune": {
+  "motivo": "sem evidência de grafo/AWS no currículo",
+  "nivel": "nao",
+  "nome": "AWS Neptune"
  },
  "aws s3": {
   "motivo": "Não há menção a S3 ou armazenamento AWS",
@@ -1252,6 +1267,16 @@
   "motivo": "não mencionado",
   "nivel": "nao",
   "nome": "dbt tests"
+ },
+ "dbt-elementary": {
+  "motivo": "sem menção a dbt ou monitoramento de dados",
+  "nivel": "nao",
+  "nome": "dbt-Elementary"
+ },
+ "dbt-osmosis": {
+  "motivo": "sem menção a dbt no currículo",
+  "nivel": "nao",
+  "nome": "dbt-Osmosis"
  },
  "debezium": {
   "motivo": "sem evidência de uso de Debezium",
@@ -2458,6 +2483,11 @@
   "nivel": "nao",
   "nome": "LGPD"
  },
+ "linear regression": {
+  "motivo": "scikit-learn implica base estatística/ML básica",
+  "nivel": "parcial",
+  "nome": "Linear Regression"
+ },
  "link prediction": {
   "motivo": "próximo de entity resolution/matching probabilístico",
   "nivel": "parcial",
@@ -2512,6 +2542,11 @@
   "motivo": "blocking probabilístico é conceito próximo",
   "nivel": "parcial",
   "nome": "locality-sensitive hashing"
+ },
+ "logistic regression": {
+  "motivo": "scikit-learn implica classificação básica próxima",
+  "nivel": "parcial",
+  "nome": "Logistic Regression"
  },
  "loinc": {
   "motivo": "sem evidência codificação laboratorial",
@@ -2668,6 +2703,11 @@
   "nivel": "parcial",
   "nome": "MDM Platform (Informatica MDM/Semarchy/Stibo STEP)"
  },
+ "mdm platform experience": {
+  "motivo": "conceitos próximos (golden record, matching), sem plataforma MDM",
+  "nivel": "parcial",
+  "nome": "MDM Platform Experience"
+ },
  "medallion architecture": {
   "motivo": "ETL em camadas implícito em pipelines, não explícito",
   "nivel": "parcial",
@@ -2722,6 +2762,11 @@
   "motivo": "sem evidência de uso",
   "nivel": "nao",
   "nome": "Microsoft Entra External ID"
+ },
+ "microsoft entra id": {
+  "motivo": "sem evidência de uso de identidade/Azure no currículo",
+  "nivel": "nao",
+  "nome": "Microsoft Entra ID"
  },
  "microsoft fabric": {
   "motivo": "Plataforma não mencionada no currículo",
@@ -2837,6 +2882,11 @@
   "motivo": "domina SQL, fácil adaptação",
   "nivel": "parcial",
   "nome": "MySQL"
+ },
+ "named entity recognition": {
+  "motivo": "sem evidência de NLP/NER no currículo",
+  "nivel": "nao",
+  "nome": "Named Entity Recognition"
  },
  "neo4j": {
   "motivo": "sem evidência de uso de grafos",
@@ -2957,6 +3007,11 @@
   "motivo": "plataforma específica não mencionada no currículo",
   "nivel": "nao",
   "nome": "OneLake"
+ },
+ "ontologies": {
+  "motivo": "sem evidência de trabalho com ontologias",
+  "nivel": "nao",
+  "nome": "Ontologies"
  },
  "ontology": {
   "motivo": "sem evidência de modelagem ontológica",
@@ -3808,6 +3863,11 @@
   "nivel": "nao",
   "nome": "Semantic layers"
  },
+ "semantic modeling": {
+  "motivo": "sem evidência de modelagem semântica",
+  "nivel": "nao",
+  "nome": "Semantic Modeling"
+ },
  "semantic search": {
   "motivo": "usa Elasticsearch, próximo de busca semântica",
   "nivel": "parcial",
@@ -3847,6 +3907,11 @@
   "motivo": "UI library não mencionada.",
   "nivel": "nao",
   "nome": "shadcn/ui"
+ },
+ "shap": {
+  "motivo": "sem menção a interpretabilidade de modelos",
+  "nivel": "nao",
+  "nome": "SHAP"
  },
  "sharepoint": {
   "motivo": "sem evidência de uso",
@@ -3942,6 +4007,11 @@
   "motivo": "Sem evidência de uso dessa ferramenta específica",
   "nivel": "nao",
   "nome": "Soda"
+ },
+ "software architecture": {
+  "motivo": "projeta pipelines escaláveis, arquitetura próxima implícita",
+  "nivel": "parcial",
+  "nome": "Software Architecture"
  },
  "solr": {
   "motivo": "experiência próxima com Elasticsearch/Lucene",
