@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24",
+ "atualizado_em": "2026-12-25",
  "geral": {
   "vagas_analisadas": 126,
   "ranking": [
@@ -284,12 +284,12 @@
     "voce": "parcial"
    },
    {
-    "nome": "Terraform",
+    "nome": "PySpark",
     "vagas": 5,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 1,
-    "voce": "nao"
+    "voce": "tem"
    },
    {
     "nome": "Data Governance",
@@ -300,12 +300,12 @@
     "voce": "parcial"
    },
    {
-    "nome": "PySpark",
+    "nome": "Terraform",
     "vagas": 5,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 1,
-    "voce": "tem"
+    "voce": "nao"
    },
    {
     "nome": "fuzzy matching",
@@ -492,20 +492,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Data Pipelines",
-    "vagas": 3,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "tem"
-   },
-   {
     "nome": "Neo4j",
     "vagas": 3,
     "pct": 2,
     "obrigatorio": 2,
     "desejavel": 1,
     "voce": "nao"
+   },
+   {
+    "nome": "Data Pipelines",
+    "vagas": 3,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "tem"
    },
    {
     "nome": "Redshift",
@@ -612,7 +612,7 @@
     "voce": "nao"
    },
    {
-    "nome": "Golden Record",
+    "nome": "matching",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -620,7 +620,7 @@
     "voce": "tem"
    },
    {
-    "nome": "matching",
+    "nome": "Golden Record",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -791,9 +791,9 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
+     "TensorFlow",
      "PyTorch",
-     "Deep Learning",
-     "TensorFlow"
+     "Deep Learning"
     ],
     "voce": "parcial"
    }
@@ -1083,12 +1083,12 @@
     "voce": "parcial"
    },
    {
-    "nome": "Terraform",
+    "nome": "PySpark",
     "vagas": 5,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 1,
-    "voce": "nao"
+    "voce": "tem"
    },
    {
     "nome": "Data Governance",
@@ -1099,12 +1099,12 @@
     "voce": "parcial"
    },
    {
-    "nome": "PySpark",
+    "nome": "Terraform",
     "vagas": 5,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 1,
-    "voce": "tem"
+    "voce": "nao"
    },
    {
     "nome": "fuzzy matching",
@@ -1291,20 +1291,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Data Pipelines",
-    "vagas": 3,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "tem"
-   },
-   {
     "nome": "Neo4j",
     "vagas": 3,
     "pct": 2,
     "obrigatorio": 2,
     "desejavel": 1,
     "voce": "nao"
+   },
+   {
+    "nome": "Data Pipelines",
+    "vagas": 3,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 0,
+    "voce": "tem"
    },
    {
     "nome": "Redshift",
@@ -1411,7 +1411,7 @@
     "voce": "nao"
    },
    {
-    "nome": "Golden Record",
+    "nome": "matching",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -1419,7 +1419,7 @@
     "voce": "tem"
    },
    {
-    "nome": "matching",
+    "nome": "Golden Record",
     "vagas": 2,
     "pct": 2,
     "obrigatorio": 2,
@@ -1590,9 +1590,9 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
+     "TensorFlow",
      "PyTorch",
-     "Deep Learning",
-     "TensorFlow"
+     "Deep Learning"
     ],
     "voce": "parcial"
    }
@@ -1762,20 +1762,20 @@
     "voce": "nao"
    },
    {
-    "nome": "data quality",
-    "vagas": 28,
-    "pct": 7,
-    "obrigatorio": 23,
-    "desejavel": 5,
-    "voce": "tem"
-   },
-   {
     "nome": "data governance",
     "vagas": 28,
     "pct": 7,
     "obrigatorio": 20,
     "desejavel": 8,
     "voce": "parcial"
+   },
+   {
+    "nome": "data quality",
+    "vagas": 28,
+    "pct": 7,
+    "obrigatorio": 23,
+    "desejavel": 5,
+    "voce": "tem"
    },
    {
     "nome": "Delta Lake",
@@ -1890,20 +1890,20 @@
     "voce": "parcial"
    },
    {
-    "nome": "feature engineering",
-    "vagas": 19,
-    "pct": 5,
-    "obrigatorio": 17,
-    "desejavel": 2,
-    "voce": "parcial"
-   },
-   {
     "nome": "MLflow",
     "vagas": 19,
     "pct": 5,
     "obrigatorio": 5,
     "desejavel": 14,
     "voce": "nao"
+   },
+   {
+    "nome": "feature engineering",
+    "vagas": 19,
+    "pct": 5,
+    "obrigatorio": 17,
+    "desejavel": 2,
+    "voce": "parcial"
    },
    {
     "nome": "Looker",
@@ -2034,19 +2034,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Hadoop",
-    "vagas": 13,
-    "pct": 3,
-    "obrigatorio": 8,
-    "desejavel": 5,
-    "voce": "parcial"
-   },
-   {
     "nome": "Hive",
     "vagas": 13,
     "pct": 3,
     "obrigatorio": 10,
     "desejavel": 3,
+    "voce": "parcial"
+   },
+   {
+    "nome": "Hadoop",
+    "vagas": 13,
+    "pct": 3,
+    "obrigatorio": 8,
+    "desejavel": 5,
     "voce": "parcial"
    },
    {
@@ -2090,20 +2090,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Azure Data Factory",
-    "vagas": 11,
-    "pct": 3,
-    "obrigatorio": 8,
-    "desejavel": 3,
-    "voce": "nao"
-   },
-   {
     "nome": "CDC",
     "vagas": 11,
     "pct": 3,
     "obrigatorio": 6,
     "desejavel": 5,
     "voce": "parcial"
+   },
+   {
+    "nome": "Azure Data Factory",
+    "vagas": 11,
+    "pct": 3,
+    "obrigatorio": 8,
+    "desejavel": 3,
+    "voce": "nao"
    },
    {
     "nome": "Apache Iceberg",
@@ -2386,8 +2386,8 @@
     "pct": 2,
     "exemplos": [
      "graph databases",
-     "Amazon Neptune",
      "Neo4j",
+     "Amazon Neptune",
      "TigerGraph"
     ],
     "voce": "parcial"
@@ -2410,8 +2410,8 @@
      "Reltio",
      "Informatica",
      "Informatica PowerCenter",
-     "Informatica MDM",
-     "IBM MDM"
+     "IBM MDM",
+     "Informatica MDM"
     ],
     "voce": "parcial"
    }

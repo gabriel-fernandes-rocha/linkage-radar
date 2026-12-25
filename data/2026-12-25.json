@@ -1,0 +1,124 @@
+{
+  "data": "2026-12-25",
+  "gerado_em": "2026-12-25T00:03-03:00",
+  "llm": true,
+  "serpapi_orcamento": 8,
+  "vagas": [
+    {
+      "tipo": "vaga",
+      "titulo": "Tester/QA Lead at TalentHop — United States | LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/view/tester-qa-lead-at-talenthop-4503543366",
+      "empresa": "",
+      "local": "",
+      "fonte": "Post · linkedin.com",
+      "social": true,
+      "publicada_em": null,
+      "score": 4,
+      "juiz": "anthropic",
+      "motivo": "Vaga de QA/Tester com foco explícito em record linkage entre múltiplos datasets (educação, emprego, assistência social), alinhada ao core do perfil do leitor.",
+      "resumo": "TalentHop busca Tester/QA Lead para garantir acurácia e confiabilidade em record linkage entre datasets de educação, força de trabalho, ajuda financeira, emprego e serviços sociais. Responsabilidade central é QA em um sistema de linkage de registros em produção.",
+      "confianca": 0.92,
+      "requisitos": {
+        "obrigatorios": [],
+        "desejaveis": []
+      },
+      "senioridade": "nao_informado",
+      "modalidade": "nao_informado",
+      "local_contratacao": {
+        "escopo": "pais",
+        "paises": [
+          "United States"
+        ],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "nao_informado",
+      "anos_experiencia_min": null,
+      "ingles": "nao_informado",
+      "foco_er": 0.5,
+      "encaixe": 0.04,
+      "compat_detalhe": {
+        "habilidades": 50,
+        "senioridade": 85,
+        "local": 8,
+        "ingles": 100,
+        "foco": 92,
+        "senioridade_txt": "nível nao informado",
+        "local_txt": "em United States, sem patrocínio de visto",
+        "faltam": [],
+        "parciais": [],
+        "estimado": false
+      }
+    }
+  ],
+  "eventos": [],
+  "papers": [],
+  "linkedin": [],
+  "vagas_abertas_total": 120,
+  "vagas_arquivadas_total": 341,
+  "rede": {
+    "pessoas_novas": 2,
+    "empresas_novas": 0
+  },
+  "pilula_mercado": "RDF",
+  "brasil": {
+    "novas": 0,
+    "abertas": 51,
+    "arquivadas": 126,
+    "rede": {
+      "pessoas_novas": 0,
+      "empresas_novas": 0
+    }
+  },
+  "aula": {
+    "dia": 85,
+    "semana": 13,
+    "tema": "Comparação exata e edit distance",
+    "tipo": "conceito",
+    "titulo": "Por que comparar campo a campo",
+    "modulo": "Semana 13: Comparação exata e edit distance",
+    "versao": 2,
+    "objetivo": "Entender por que o record linkage compara atributo por atributo (e não o registro como bloco único), e como essa decomposição alimenta o vetor de comparação usado nos modelos de decisão.",
+    "conceito": "Um registro é uma tupla de campos heterogêneos (nome, data de nascimento, endereço), cada um com sua própria distribuição de erros: nomes sofrem erros de digitação e variação fonética, datas sofrem troca de formato, endereços sofrem abreviação. Se tratássemos o registro inteiro como uma única string e aplicássemos uma distância genérica, perderíamos a informação sobre qual tipo de erro ocorreu e onde, e não poderíamos calibrar pesos diferentes para campos com poder discriminante diferente (Christen, 2012, cap. 5, introdução, p. 99-101 do contexto fornecido trata disso ao justificar por que existem múltiplas funções de comparação por campo). Cohen, Ravikumar & Fienberg (2003) mostram empiricamente que a métrica de string ótima varia conforme o tipo de campo (nomes próprios versus texto livre), reforçando que não existe uma única função de comparação universal.\n\nA solução estrutural é comparar cada campo i dos dois registros com uma função de comparação apropriada a ele, gerando um vetor de comparação γ = (γ1, γ2, ..., γn), onde cada γi é um valor booleano (match/não-match exato) ou um score de similaridade contínuo em [0,1]. Esse vetor é justamente a entrada do classificador de pares (Fellegi-Sunter ou modelo supervisionado) que você já estudou em blocking e vai aprofundar nas próximas aulas sobre pesos.\n\nComparar campo a campo também permite diagnosticar o tipo de erro predominante por atributo (por exemplo, CPF sofre erro de digitação, nome sofre erro fonético) e escolher a função certa: exata para campos categóricos de baixa tolerância a erro, edit distance para nomes, q-gramas para campos longos como endereço.",
+    "como_funciona": "1. Decomponha o registro em campos (nome, sobrenome, data de nascimento, CEP etc).\n2. Para cada campo, escolha uma função de comparação de acordo com o tipo de erro esperado: exata, truncada, codificação fonética, edit distance, q-gramas, Jaro-Winkler.\n3. Aplique a função ao par de valores e normalize o resultado em [0.0, 1.0] (1.0 = idêntico, 0.0 = totalmente diferente), ou mantenha binário 0/1 quando fizer sentido (ex: exato).\n4. Monte o vetor de comparação γ = (γ1,...,γn) para o par de registros.\n5. Esse vetor alimenta o classificador (pesos de Fellegi-Sunter, regressão logística, modelo supervisionado) que decide match, não-match ou revisão manual.",
+    "exemplo": "Par de registros: A = (nome='Jon Silva', dob='1990-05-10', cep='01000-000') e B = (nome='John Silva', dob='1990-05-10', cep='01000-001').\nCampo nome: comparação por edit distance (veremos a fórmula na próxima aula), resultado aproximado sim=0.89.\nCampo dob: comparação exata, resultado γ=1 (idêntico).\nCampo cep: comparação exata, resultado γ=0 (um dígito difere, falha total se a função for exata).\nVetor de comparação final: γ = (0.89, 1, 0). Note que usar comparação exata no CEP descarta toda a informação de que os valores são quase idênticos; se o campo tolerasse erro de digitação, uma função de edit distance daria sim≈0.90 em vez de 0, mudando a decisão do classificador.",
+    "na_pratica": "Em Splink isso é exatamente a lista de comparisons do SettingsCreator: cada entrada é uma função de comparação dedicada a um campo, com thresholds próprios. Em recordlinkage, o objeto Compare acumula chamadas .exact() e .string() por coluna, uma por campo, antes de compute() gerar o DataFrame de features (o vetor de comparação materializado linha a linha):\nimport splink.comparison_library as cl\nsettings = SettingsCreator(link_type='dedupe_only', comparisons=[cl.JaroWinklerAtThresholds('nome',[0.9,0.7]), cl.ExactMatch('dob'), cl.LevenshteinAtThresholds('cep',[2])], blocking_rules_to_generate_predictions=[block_on('dob')])",
+    "armadilha": "Usar a mesma função de comparação (geralmente edit distance genérico) para todos os campos só porque está disponível na biblioteca, sem avaliar o tipo de erro esperado em cada atributo; isso reduz o poder discriminante do modelo. Sempre justifique a escolha da função por campo com base no padrão de erro observado nos dados.",
+    "desafio": "Você tem três campos para comparar em um cadastro de clientes: (1) número de documento fiscal (14 dígitos, erro raro, quando ocorre é dígito trocado), (2) nome completo (erros de digitação e abreviação comuns), (3) campo 'observações' de texto livre longo (200+ caracteres, erros de digitação dispersos e reordenação de frases). Para cada campo, indique se você usaria comparação exata, edit distance (Levenshtein) ou q-gramas, e justifique com base na complexidade computacional O(|s1|×|s2|) do edit distance versus O(|s1|+|s2|) dos q-gramas.",
+    "gabarito": "(1) Documento fiscal: comparação exata (ou edit distance com filtro de diferença de comprimento), porque o campo tem tamanho fixo pequeno (14 dígitos) e qualquer dígito trocado já indica erro ou registro diferente; o custo da edit distance aqui é irrelevante dado o tamanho, mas exata já captura o caso raro de erro single-digit se combinada com limiar de distância 1. (2) Nome completo: edit distance (Levenshtein ou Jaro-Winkler), pois strings curtas (poucas dezenas de caracteres) toleram o custo O(|s1|×|s2|) e a técnica captura bem digitação e abreviação. (3) Observações, texto longo: q-gramas, porque o custo O(|s1|+|s2|) é essencial para strings de 200+ caracteres (edit distance ficaria quadrática e cara), e q-gramas lidam bem com reordenação parcial de frases, o que edit distance penaliza fortemente por ser sensível à posição.",
+    "fontes": [
+      "Christen (2012), cap. 5, seção introdutória sobre comparação de campos, p. 99-101",
+      "Cohen, Ravikumar & Fienberg (2003)"
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        101,
+        106
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 3105,
+      "pos_palavras_chave": 2,
+      "aprovados": 1
+    },
+    "eventos": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 88,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "linkedin": {
+      "brutos": 6,
+      "pos_palavras_chave": 1,
+      "aprovados": 0
+    }
+  },
+  "saude": "problema"
+}

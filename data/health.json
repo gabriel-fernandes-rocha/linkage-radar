@@ -1,35 +1,39 @@
 {
- "data": "2026-12-24",
- "status": "atencao",
+ "data": "2026-12-25",
+ "status": "problema",
  "checks": [
   {
-   "status": "atencao",
+   "status": "problema",
    "nome": "Cota SerpAPI",
-   "detalhe": "8 buscas restantes para 8 dias (~1/dia; LinkedIn e pessoas têm prioridade)"
+   "detalhe": "0 buscas restantes para 7 dias (~0/dia; LinkedIn e pessoas têm prioridade)"
   }
  ],
  "fontes": {
   "jobs/adzuna": 0,
   "jobs/remoteok": 100,
   "jobs/remotive": 180,
-  "jobs/greenhouse": 1161,
+  "jobs/greenhouse": 1155,
   "jobs/lever": 315,
-  "jobs/ashby": 66,
+  "jobs/ashby": 67,
   "jobs/hn_who_is_hiring": 2,
-  "jobs/serpapi_google_jobs": 4,
+  "jobs/serpapi_google_jobs": 3,
   "jobs/gupy": 146,
-  "jobs/himalayas": 90,
+  "jobs/himalayas": 89,
   "jobs/jobicy": 150,
   "jobs/workable": 180,
-  "jobs/weworkremotely": 711,
-  "jobs/social_posts": 8,
-  "jobs/linkedin_guest": 40,
-  "papers/arxiv": 12,
-  "papers/openalex": 175,
-  "linkedin/posts": 9,
-  "network/perfis": 10
+  "jobs/weworkremotely": 676,
+  "jobs/social_posts": 11,
+  "jobs/linkedin_guest": 31,
+  "papers/arxiv": 13,
+  "papers/openalex": 75,
+  "linkedin/posts": 6,
+  "network/perfis": 5
  },
  "falhas": [
+  "papers: busca 'entity matching' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=entity+matching&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=25",
+  "papers: busca 'address matching' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=address+matching&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=",
+  "papers: busca 'geocoding' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=geocoding&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=25&mailto=link",
+  "papers: busca 'deduplication' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=deduplication&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=25&mai",
   "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)"
  ]
 }

@@ -1,0 +1,89 @@
+===== coleta 2026-12-25 00:28 =====
+INFO serpapi: 8 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 180
+INFO jobs/greenhouse: 1155
+INFO jobs/lever: 315
+INFO jobs/ashby: 67
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'data linkage analyst': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 3
+INFO jobs/gupy: 146
+INFO jobs/himalayas: 89
+INFO jobs/jobicy: 150
+INFO jobs/workable: parou em 'data linkage analyst' (429 Client Error: Too Many Requests for url: https://jobs.wo); 180 vagas aproveitadas
+INFO jobs/workable: 180
+INFO jobs/weworkremotely: 676
+INFO jobs/social_linkedin/ddg: 1 aceitos de 1
+INFO jobs/social_linkedin/google: 10 aceitos de 10
+INFO jobs/social_posts: 11
+INFO linkedin_guest: 31 vagas, 25 descrições abertas, 36 consultas no total
+INFO jobs/linkedin_guest: 31
+INFO judge: tokens in=1252 out=325
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO requisitos: tokens in=2049 out=151
+INFO vagas: {'brutos': 3105, 'pos_palavras_chave': 2, 'aprovados': 1}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 13
+WARNING papers: busca 'entity matching' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=entity+matching&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=25&mailto=linkage.radar.bot%40gmail.com
+WARNING papers: busca 'address matching' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=address+matching&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=25&mailto=linkage.radar.bot%40gmail.com
+WARNING papers: busca 'geocoding' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=geocoding&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=25&mailto=linkage.radar.bot%40gmail.com
+WARNING papers: busca 'deduplication' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=deduplication&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=25&mailto=linkage.radar.bot%40gmail.com
+INFO papers/openalex: 75
+INFO papers: {'brutos': 88, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO linkedin/ddg: 6 aceitos de 6
+INFO linkedin: 6 candidatos
+INFO judge: tokens in=1126 out=160
+INFO linkedin: {'brutos': 6, 'pos_palavras_chave': 1, 'aprovados': 0}
+INFO open_jobs: fechou Senior Reltio MDM & Integration Hub Engineer
+INFO open_jobs: fechou Remote Data​/ML Engineer — Python, NLP & Entity Resolution
+INFO open_jobs: fechou Senior Data Engineer at Jobgether — India | LinkedIn Jobs
+INFO open_jobs: fechou Graph & Identity Engineer: Build Production Graphs
+INFO open_jobs: fechou Senior Identity Resolution Engineer Scalable
+INFO open_jobs: fechou Senior ML Scientist: Entity Resolution & LLM Labeling
+INFO open_jobs: fechou Sr. Advisor, Data Engineer MDM
+INFO open_jobs: 121 abertas (1 novas)
+INFO open_jobs: 0 vagas do LinkedIn completadas pela página pública, 1 encerradas
+INFO mercado: 340 vagas no nicho, 400 no mercado amplo
+INFO network/ddg: 5 aceitos de 5
+INFO network: 5 perfis após a consulta
+INFO judge: tokens in=1631 out=679
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 6/8)
+INFO network: 114 pessoas (2 novas), 77 empresas (0 novas)
+INFO carreira: tokens in=1462 out=1662
+INFO brasil/inhire 'play9contentgroup' indisponível (404 Client Error: Not Found for url: https://api.inhire.app/)
+INFO brasil/inhire: 220
+INFO brasil/gupy: 270
+INFO google_jobs 'entity resolution': 0 vagas (Google hasn't returned any results for this query.)
+INFO brasil/google_jobs_br: 10
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin_posts/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin_posts/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 36 vagas, 36 descrições abertas, 93 consultas no total
+INFO brasil/linkedin_guest_br: 36
+INFO brasil/linkedin_local: 8
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 832
+INFO brasil/lever: 96
+INFO brasil/ashby: 98
+INFO brasil: 4675 brutas, 3 candidatas para o juiz
+INFO judge: tokens in=2348 out=441
+INFO open_jobs: 51 abertas (0 novas)
+INFO mercado: 126 vagas no nicho, 400 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network: 53 pessoas (0 novas), 86 empresas (0 novas)
+INFO brasil: {'novas': 0, 'abertas': 51, 'arquivadas': 126, 'rede': {'pessoas_novas': 0, 'empresas_novas': 0}}
+INFO saúde: problema (1 alertas)
+INFO OK → data/2026-12-25.json
+
