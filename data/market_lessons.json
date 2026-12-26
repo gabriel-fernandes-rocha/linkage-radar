@@ -1,5 +1,49 @@
 [
  {
+  "data": "2026-12-26",
+  "habilidade": "Trino",
+  "pct_vagas": 1,
+  "nivel_atual": "parcial",
+  "o_que_e": "Trino (antigo PrestoSQL) é um motor de consulta SQL distribuído que permite rodar queries federadas sobre múltiplas fontes de dados (Hive, Iceberg, PostgreSQL, Elasticsearch, S3) sem mover os dados. Ele funciona como camada de consulta separada do armazenamento, usada em arquiteturas de data lakehouse para análises ad-hoc e integração de dados em escala.",
+  "por_que_pedem": "Em vagas de Data Platform & Entity Resolution de nível staff/principal, Trino costuma ser usado como camada de consulta sobre o data lake onde ficam os resultados de linkage, permitindo que times de analytics e produto consultem entidades resolvidas via SQL sem depender de jobs Spark. Pedem isso para garantir que o candidato consiga desenhar e operar essa camada de serviço de dados, não só o pipeline de matching em si.",
+  "ponte_com_o_que_voce_sabe": "Você já escreve SQL complexo e entende otimização de queries, particionamento e joins distribuídos pelo Spark, que é conceitualmente muito próximo do modelo de execução do Trino (coordenador/workers, planos de execução distribuídos). Sua experiência com Elasticsearch como fonte de dados federada também ajuda, já que Trino tem conector nativo para Elasticsearch, situação comum em pipelines de entity resolution.",
+  "minimo_para_ficar_apto": [
+   "Entender a arquitetura do Trino: coordinator, workers, catalogs e conectores",
+   "Saber configurar e usar conectores (Hive/Iceberg, PostgreSQL, Elasticsearch) via arquivos de catalog",
+   "Escrever queries federadas (joins entre catálogos diferentes) e explicar trade-offs de performance",
+   "Conhecer diferenças práticas entre Trino e Spark SQL (execução in-memory, sem shuffle para disco, uso para consultas interativas vs batch)",
+   "Saber conceitos básicos de tuning: memory per node, spill to disk, exchange, broadcast join"
+  ],
+  "plano_rapido": [
+   "2h: ler a documentação oficial do Trino sobre arquitetura e conceitos (Overview e Concepts)",
+   "3h: instalar Trino localmente via Docker, configurar catalog para Postgres e outro para arquivos Iceberg/Hive",
+   "2h: configurar conector Elasticsearch e rodar queries federadas juntando dados do ES com dados do Postgres",
+   "2h: estudar diferenças de planejamento de query e otimização (EXPLAIN, broadcast vs partitioned join)",
+   "1h: revisar cases de uso de Trino em entity resolution/data lakehouse (blogs técnicos de empresas como Netflix, Starburst)"
+  ],
+  "mini_projeto": "Monte um mini data lakehouse local: armazene resultados de um job de entity resolution (ex. saída do Splink) em formato Iceberg/Parquet, exponha dados brutos via catalog Postgres e índices via catalog Elasticsearch, e escreva queries Trino que federem as três fontes para auditar matches (ex. comparar score do Splink com dados originais e com busca textual no ES).",
+  "como_colocar_no_curriculo": "Experiência prática com Trino para consultas federadas SQL sobre data lake (Iceberg/Hive) e Elasticsearch, aplicada a auditoria e exploração de resultados de entity resolution.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre Trino e Spark para processamento de dados?",
+    "resposta": "Trino é otimizado para consultas SQL interativas e federadas, com execução in-memory e baixa latência, enquanto Spark é um motor de processamento geral (batch e streaming) mais adequado para transformações pesadas, ML e pipelines complexos como os de entity resolution. Em arquiteturas modernas eles coexistem: Spark para o pipeline de matching, Trino para expor os resultados via SQL."
+   },
+   {
+    "pergunta": "Como o Trino consegue fazer joins entre fontes de dados diferentes?",
+    "resposta": "Através de conectores (catalogs) que abstraem cada fonte como se fosse uma tabela SQL. O coordinator monta um plano de execução distribuído que busca os dados em paralelo nas fontes e executa o join na camada de computação do Trino, sem mover os dados fisicamente antes."
+   },
+   {
+    "pergunta": "Que cuidados de performance você tomaria ao usar Trino sobre um índice Elasticsearch com bilhões de registros de entidades?",
+    "resposta": "Evitar varreduras completas do índice, usar filtros pushdown suportados pelo conector, limitar campos retornados, preferir agregações pré-computadas e usar broadcast join apenas para tabelas pequenas, já que Elasticsearch não foi pensado para joins pesados em escala."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial do Trino (trino.io/docs)",
+   "Curso Starburst Academy sobre Trino",
+   "Documentação do conector Elasticsearch do Trino"
+  ]
+ },
+ {
   "data": "2026-12-25",
   "habilidade": "RDF",
   "pct_vagas": 1,

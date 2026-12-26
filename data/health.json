@@ -1,11 +1,26 @@
 {
- "data": "2026-12-25",
+ "data": "2026-12-26",
  "status": "problema",
  "checks": [
   {
+   "status": "atencao",
+   "nome": "Vagas em posts de redes sociais",
+   "detalhe": "0 itens, bem abaixo do normal (11/dia)"
+  },
+  {
+   "status": "problema",
+   "nome": "Posts do LinkedIn",
+   "detalhe": "0 itens (esperado pelo menos 3)"
+  },
+  {
+   "status": "problema",
+   "nome": "Perfis para seguir",
+   "detalhe": "0 itens (esperado pelo menos 1)"
+  },
+  {
    "status": "problema",
    "nome": "Cota SerpAPI",
-   "detalhe": "0 buscas restantes para 7 dias (~0/dia; LinkedIn e pessoas têm prioridade)"
+   "detalhe": "0 buscas restantes para 6 dias (~0/dia; LinkedIn e pessoas têm prioridade)"
   }
  ],
  "fontes": {
@@ -16,24 +31,20 @@
   "jobs/lever": 315,
   "jobs/ashby": 67,
   "jobs/hn_who_is_hiring": 2,
-  "jobs/serpapi_google_jobs": 3,
-  "jobs/gupy": 146,
-  "jobs/himalayas": 89,
+  "jobs/serpapi_google_jobs": 0,
+  "jobs/gupy": 145,
+  "jobs/himalayas": 90,
   "jobs/jobicy": 150,
   "jobs/workable": 180,
-  "jobs/weworkremotely": 676,
-  "jobs/social_posts": 11,
-  "jobs/linkedin_guest": 31,
-  "papers/arxiv": 13,
-  "papers/openalex": 75,
-  "linkedin/posts": 6,
-  "network/perfis": 5
+  "jobs/weworkremotely": 640,
+  "jobs/social_posts": 0,
+  "jobs/linkedin_guest": 34,
+  "papers/arxiv": 12,
+  "papers/openalex": 175,
+  "linkedin/posts": 0,
+  "network/perfis": 0
  },
  "falhas": [
-  "papers: busca 'entity matching' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=entity+matching&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=25",
-  "papers: busca 'address matching' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=address+matching&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=",
-  "papers: busca 'geocoding' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=geocoding&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=25&mailto=link",
-  "papers: busca 'deduplication' falhou: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=deduplication&filter=from_publication_date%3A2026-12-18%2Ctype%3Aarticle%7Cpreprint&per-page=25&mai",
   "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)"
  ]
 }

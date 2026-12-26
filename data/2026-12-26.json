@@ -1,0 +1,265 @@
+{
+  "data": "2026-12-26",
+  "gerado_em": "2026-12-25T23:58-03:00",
+  "llm": true,
+  "serpapi_orcamento": 0,
+  "vagas": [
+    {
+      "tipo": "vaga",
+      "titulo": "Senior Technical Product Manager, Patient Identity Management",
+      "url": "https://himalayas.app/companies/aledade/jobs/senior-technical-product-manager-patient-identity-management",
+      "empresa": "Aledade",
+      "local": "Remoto · United States",
+      "fonte": "Himalayas",
+      "publicada_em": "2026-12-25",
+      "score": 8,
+      "juiz": "anthropic",
+      "motivo": "Vaga de TPM dedicada a plataforma de patient identity matching que resolve registro de pacientes a partir de dados clínicos, administrativos e de claims de múltiplas fontes, com foco explícito em precisão, recall e abordagens probabilísticas/ML versus rules-based.",
+      "resumo": "Aledade busca Senior Technical Product Manager para liderar plataforma de identidade de pacientes que faz matching de registros clínicos, administrativos e de claims de várias fontes para identidade única. A função inclui governança de qualidade de match (precision/recall), decisões sobre abordagens probabilísticas versus baseadas em regras, e coordenação com múltiplos times.",
+      "confianca": 0.95,
+      "requisitos": {
+        "obrigatorios": [
+          "SQL",
+          "PostgreSQL",
+          "Databricks",
+          "Spark",
+          "Delta Lake"
+        ],
+        "desejaveis": [
+          "FHIR",
+          "Kafka"
+        ]
+      },
+      "senioridade": "senior",
+      "modalidade": "remoto",
+      "local_contratacao": {
+        "escopo": "pais",
+        "paises": [
+          "United States"
+        ],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "nao_informado",
+      "anos_experiencia_min": 8,
+      "ingles": "fluente",
+      "foco_er": 1,
+      "encaixe": 0.02,
+      "compat_detalhe": {
+        "habilidades": 30,
+        "senioridade": 40,
+        "local": 12,
+        "ingles": 85,
+        "foco": 100,
+        "senioridade_txt": "pede 8+ anos (você tem 3)",
+        "local_txt": "remoto só para United States: exige autorização de trabalho lá",
+        "faltam": [
+          "PostgreSQL",
+          "Databricks"
+        ],
+        "parciais": [
+          "SQL",
+          "Delta Lake"
+        ],
+        "estimado": false
+      }
+    },
+    {
+      "tipo": "vaga",
+      "titulo": "Principal Data Engineer",
+      "url": "https://himalayas.app/companies/trg-research-and-development/jobs/principal-data-engineer",
+      "empresa": "TRG Research and Development",
+      "local": "Remoto · Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "fonte": "Himalayas",
+      "publicada_em": "2026-12-25",
+      "score": 4,
+      "juiz": "anthropic",
+      "motivo": "Vaga de Principal Data Engineer em empresa (TRG) especializada em data fusion e inteligência que resolve conexões em dados fragmentados de múltiplos domínios: a descrição 'resolve, store, search and serve data' e 'connect information across multiple domains' alinha-se com record linkage e entity resolution em contexto de investigação.",
+      "resumo": "TRG, empresa de inteligência e data fusion para agências de segurança, procura Principal Data Engineer como autoridade técnica de dados que governa ingestão, modelagem, resolução, armazenamento e servimento de dados fragmentados de múltiplos domínios para investigadores e analistas.",
+      "confianca": 0.88,
+      "requisitos": {
+        "obrigatorios": [
+          "Elasticsearch",
+          "MongoDB",
+          "PostgreSQL",
+          "Neo4j"
+        ],
+        "desejaveis": [
+          "STIX",
+          "OWL",
+          "RDF",
+          "Trino",
+          "Spark",
+          "Flink"
+        ]
+      },
+      "senioridade": "staff/principal",
+      "modalidade": "remoto",
+      "local_contratacao": {
+        "escopo": "regiao",
+        "paises": [
+          "Albania",
+          "Andorra",
+          "Austria",
+          "Belarus",
+          "Belgium",
+          "Bosnia and Herzegovina",
+          "Bulgaria",
+          "Croatia",
+          "Cyprus",
+          "Czechia",
+          "Denmark",
+          "Estonia",
+          "Faroe Islands",
+          "Finland",
+          "France",
+          "Germany",
+          "Gibraltar",
+          "Greece",
+          "Guernsey",
+          "Holy See (Vatican City State)",
+          "Hungary",
+          "Iceland",
+          "Ireland",
+          "Isle of Man",
+          "Italy",
+          "Jersey",
+          "Kosovo",
+          "Latvia",
+          "Liechtenstein",
+          "Lithuania",
+          "Luxembourg",
+          "Malta",
+          "Moldova",
+          "Monaco",
+          "Montenegro",
+          "Netherlands",
+          "North Macedonia",
+          "Norway",
+          "Poland",
+          "Portugal",
+          "Romania",
+          "San Marino",
+          "Serbia",
+          "Slovakia",
+          "Slovenia",
+          "Spain",
+          "Svalbard and Jan Mayen",
+          "Sweden",
+          "Switzerland",
+          "Ukraine",
+          "United Kingdom",
+          "Åland Islands"
+        ],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "clt_ou_fulltime",
+      "anos_experiencia_min": null,
+      "ingles": "fluente",
+      "foco_er": 0.5,
+      "encaixe": 0.02,
+      "compat_detalhe": {
+        "habilidades": 25,
+        "senioridade": 45,
+        "local": 12,
+        "ingles": 85,
+        "foco": 92,
+        "senioridade_txt": "nível staff/principal",
+        "local_txt": "remoto só para Albania, Andorra, Austria, Belarus, Belg: exige autorização de trabalho lá",
+        "faltam": [
+          "MongoDB",
+          "PostgreSQL",
+          "Neo4j"
+        ],
+        "parciais": [],
+        "estimado": false
+      }
+    }
+  ],
+  "eventos": [],
+  "papers": [
+    {
+      "tipo": "paper",
+      "titulo": "Explaining Large Entities in Entity Matching",
+      "url": "http://arxiv.org/abs/2612.41038v1",
+      "autores": "Muhammed Abdul Majeed Ameen et al.",
+      "data": "2026-12-24",
+      "fonte": "arXiv",
+      "score": 4,
+      "juiz": "anthropic",
+      "motivo": "Paper central sobre entity matching, focando em explicabilidade de decisões de linkage e tratamento de over-merges em matching transitivo de registros.",
+      "resumo": "Propõe LEX-CF, um explainer para entity matching que identifica quais valores compartilhados causam over-merges incorretos em decisões transitivas de linkage de registros, comparando abordagens de contagem de campos, graph neural networks e LLMs em dados sintéticos e públicos.",
+      "confianca": 0.95
+    }
+  ],
+  "linkedin": [],
+  "vagas_abertas_total": 121,
+  "vagas_arquivadas_total": 343,
+  "rede": {
+    "pessoas_novas": 0,
+    "empresas_novas": 2
+  },
+  "pilula_mercado": "Trino",
+  "brasil": {
+    "novas": 0,
+    "abertas": 50,
+    "arquivadas": 126,
+    "rede": {
+      "pessoas_novas": 0,
+      "empresas_novas": 0
+    }
+  },
+  "aula": {
+    "dia": 86,
+    "semana": 13,
+    "tema": "Comparação exata e edit distance",
+    "tipo": "conceito",
+    "titulo": "Comparação exata, por truncamento e por codificação",
+    "modulo": "Semana 13: Comparação exata e edit distance",
+    "versao": 2,
+    "objetivo": "Entender e aplicar os três níveis mais simples de comparação de campos (exato, truncado e por código) antes de recorrer a distâncias de edição, sabendo quando cada um é suficiente e quando é ingênuo.",
+    "conceito": "Antes de qualquer função de distância sofisticada, Christen (2012, seç. 5.2, próx. p. 100-101) descreve três estratégias elementares de comparação de valores de atributo. A comparação exata retorna 1 se os dois valores são idênticos caractere a caractere e 0 caso contrário: é rápida, O(1) amortizado com hashing, mas frágil a qualquer erro de digitação, variação de grafia ou formatação. A comparação por truncamento compara apenas os primeiros k caracteres de cada string, uma simplificação útil quando se sabe, por domínio, que os erros tendem a se concentrar no final do campo (por exemplo, sufixos de CEP, complementos de endereço ou terminações de sobrenome compostas).\n\nA comparação por codificação aplica antes uma função fonética (Soundex, NYSIIS, Double Metaphone, vistas na semana anterior) e depois faz comparação exata sobre os códigos resultantes. Isso transforma uma comparação sensível a grafia numa comparação tolerante a variação sonora, mas herda todas as limitações da codificação fonética (sensível à língua, perde informação, produz falsos positivos quando nomes distintos colapsam no mesmo código).\n\nEsses três métodos formam a linha de base contra a qual toda técnica de edit distance (Levenshtein, Damerau-Levenshtein, Smith-Waterman, Jaro-Winkler) deve ser comparada em custo computacional e em qualidade de matching, como o próprio Christen situa na seç. 5.3, p. 101-103.",
+    "como_funciona": "1. Exata: sim_exact(s1,s2) = 1 se s1 = s2, senão 0.\n2. Truncada: defina k (ex.: k=4); compare s1[0:k] com s2[0:k] usando comparação exata.\n3. Codificada: aplique enc() (Soundex, NYSIIS etc.) em s1 e s2; compare enc(s1) com enc(s2) por igualdade exata.\n4. Escolha do método depende do campo: CPF/CNPJ e datas pedem exata; CEP e códigos postais truncados pedem truncamento; nomes próprios e sobrenomes pedem codificação fonética como pré-filtro de blocking ou como comparador de baixo custo.",
+    "exemplo": "Campo sobrenome, k=4 para truncamento, Soundex para codificação.\ns1 = 'Silveira', s2 = 'Silveiro'.\nExata: 'Silveira' != 'Silveiro' -> sim = 0.\nTruncada (k=4): 'Silv' == 'Silv' -> sim = 1.\nCodificada (Soundex simplificado): ambos mapeiam para o código S416 (mesma estrutura consoantica S-L-V-R) -> sim = 1.\nResultado: exata rejeita o par, truncada e codificação aceitam. Isso mostra que a escolha do comparador muda o resultado do matching para o mesmo par de registros.",
+    "na_pratica": "Em Splink, comparadores exatos e truncados aparecem como building blocks antes de comparadores de edit distance, geralmente usados em regras de blocking (block_on) e em comparisons simples:\n\nimport splink.comparison_library as cl\ncl.ExactMatch('cpf')\ncl.ExactMatch('cep').configure(term_frequency_adjustments=True)\n\nPara truncamento, normalmente se faz no ETL antes do linkage: df['cep4'] = df['cep'].str[:4], e depois aplica-se ExactMatch sobre a coluna truncada. Para codificação, gera-se a coluna soundex(nome) na ingestão e usa-se ExactMatch sobre ela como feature adicional ou como regra de bloqueio.",
+    "armadilha": "Usar comparação exata como único comparador para nomes e endereços sem medir a taxa de falsos negativos causada por erros triviais de digitação; sempre rode uma amostra de pares verdadeiros conhecidos para checar quantos seriam perdidos antes de assumir que exato basta.",
+    "desafio": "Você tem o campo 'código_produto' com valores como 'AB-1234-X' e 'AB-1234-Y', onde o sufixo final (X/Y) indica variante de cor e não deve impedir o match do produto base. Projete uma estratégia usando truncamento e explique por que comparação exata falharia e por que codificação fonética seria inadequada aqui.",
+    "gabarito": "Comparação exata falha porque os sufixos X/Y tornam as strings completas diferentes, gerando sim=0 para produtos que são, na prática, a mesma base. Codificação fonética é inadequada porque códigos de produto não são palavras com pronúncia, não há estrutura fonética a explorar e qualquer encoder fonético produziria resultados arbitrários. A solução correta é truncamento: defina k como o tamanho do código base antes do último segmento (aqui, k=8, cobrindo 'AB-1234-'), compare s1[0:8] com s2[0:8] por igualdade exata. Isso dá sim=1 para 'AB-1234-X' vs 'AB-1234-Y', preservando o agrupamento por produto base e ignorando a variante de cor.",
+    "fontes": [
+      "Christen (2012), seç. 5.2, p. 100-101",
+      "Christen (2012), seç. 5.3, p. 101-103",
+      "Cohen, Ravikumar & Fienberg (2003)"
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        101,
+        106
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 3058,
+      "pos_palavras_chave": 3,
+      "aprovados": 2
+    },
+    "eventos": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 187,
+      "pos_palavras_chave": 1,
+      "aprovados": 1
+    },
+    "linkedin": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    }
+  },
+  "saude": "problema"
+}

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25",
+ "atualizado_em": "2026-12-26",
  "geral": {
   "vagas_analisadas": 126,
   "ranking": [
@@ -212,19 +212,19 @@
     "voce": "tem"
    },
    {
-    "nome": "modelagem de dados",
-    "vagas": 7,
-    "pct": 6,
-    "obrigatorio": 5,
-    "desejavel": 2,
-    "voce": "parcial"
-   },
-   {
     "nome": "IA",
     "vagas": 7,
     "pct": 6,
     "obrigatorio": 7,
     "desejavel": 0,
+    "voce": "parcial"
+   },
+   {
+    "nome": "modelagem de dados",
+    "vagas": 7,
+    "pct": 6,
+    "obrigatorio": 5,
+    "desejavel": 2,
     "voce": "parcial"
    },
    {
@@ -284,12 +284,12 @@
     "voce": "parcial"
    },
    {
-    "nome": "PySpark",
+    "nome": "Terraform",
     "vagas": 5,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 1,
-    "voce": "tem"
+    "voce": "nao"
    },
    {
     "nome": "Data Governance",
@@ -300,12 +300,12 @@
     "voce": "parcial"
    },
    {
-    "nome": "Terraform",
+    "nome": "PySpark",
     "vagas": 5,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 1,
-    "voce": "nao"
+    "voce": "tem"
    },
    {
     "nome": "fuzzy matching",
@@ -388,20 +388,20 @@
     "voce": "nao"
    },
    {
-    "nome": "MarTech",
-    "vagas": 4,
-    "pct": 3,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "Deduplication",
     "vagas": 4,
     "pct": 3,
     "obrigatorio": 4,
     "desejavel": 0,
     "voce": "tem"
+   },
+   {
+    "nome": "MarTech",
+    "vagas": 4,
+    "pct": 3,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "nao"
    },
    {
     "nome": "ETL/ELT",
@@ -468,19 +468,19 @@
     "voce": "tem"
    },
    {
-    "nome": "Retrieval",
-    "vagas": 3,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "Amazon Neptune",
     "vagas": 3,
     "pct": 2,
     "obrigatorio": 2,
     "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Retrieval",
+    "vagas": 3,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -492,20 +492,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Neo4j",
-    "vagas": 3,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "Data Pipelines",
     "vagas": 3,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 0,
     "voce": "tem"
+   },
+   {
+    "nome": "Neo4j",
+    "vagas": 3,
+    "pct": 2,
+    "obrigatorio": 2,
+    "desejavel": 1,
+    "voce": "nao"
    },
    {
     "nome": "Redshift",
@@ -548,19 +548,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Microsoft Purview",
-    "vagas": 3,
-    "pct": 2,
-    "obrigatorio": 0,
-    "desejavel": 3,
-    "voce": "nao"
-   },
-   {
     "nome": "Java",
     "vagas": 3,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 0,
+    "voce": "nao"
+   },
+   {
+    "nome": "Microsoft Purview",
+    "vagas": 3,
+    "pct": 2,
+    "obrigatorio": 0,
+    "desejavel": 3,
     "voce": "nao"
    },
    {
@@ -636,12 +636,12 @@
     "voce": "nao"
    },
    {
-    "nome": "Entity Matching",
+    "nome": "graph databases",
     "vagas": 2,
     "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 0,
-    "voce": "tem"
+    "obrigatorio": 0,
+    "desejavel": 2,
+    "voce": "parcial"
    }
   ],
   "familias": [
@@ -750,7 +750,7 @@
      "RAG",
      "LangChain",
      "GenAI",
-     "Blob Storage"
+     "Azure Data Lake Storage"
     ],
     "voce": "parcial"
    },
@@ -791,9 +791,9 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
-     "TensorFlow",
+     "Deep Learning",
      "PyTorch",
-     "Deep Learning"
+     "TensorFlow"
     ],
     "voce": "parcial"
    }
@@ -1011,19 +1011,19 @@
     "voce": "tem"
    },
    {
-    "nome": "modelagem de dados",
-    "vagas": 7,
-    "pct": 6,
-    "obrigatorio": 5,
-    "desejavel": 2,
-    "voce": "parcial"
-   },
-   {
     "nome": "IA",
     "vagas": 7,
     "pct": 6,
     "obrigatorio": 7,
     "desejavel": 0,
+    "voce": "parcial"
+   },
+   {
+    "nome": "modelagem de dados",
+    "vagas": 7,
+    "pct": 6,
+    "obrigatorio": 5,
+    "desejavel": 2,
     "voce": "parcial"
    },
    {
@@ -1083,12 +1083,12 @@
     "voce": "parcial"
    },
    {
-    "nome": "PySpark",
+    "nome": "Terraform",
     "vagas": 5,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 1,
-    "voce": "tem"
+    "voce": "nao"
    },
    {
     "nome": "Data Governance",
@@ -1099,12 +1099,12 @@
     "voce": "parcial"
    },
    {
-    "nome": "Terraform",
+    "nome": "PySpark",
     "vagas": 5,
     "pct": 4,
     "obrigatorio": 4,
     "desejavel": 1,
-    "voce": "nao"
+    "voce": "tem"
    },
    {
     "nome": "fuzzy matching",
@@ -1187,20 +1187,20 @@
     "voce": "nao"
    },
    {
-    "nome": "MarTech",
-    "vagas": 4,
-    "pct": 3,
-    "obrigatorio": 4,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "Deduplication",
     "vagas": 4,
     "pct": 3,
     "obrigatorio": 4,
     "desejavel": 0,
     "voce": "tem"
+   },
+   {
+    "nome": "MarTech",
+    "vagas": 4,
+    "pct": 3,
+    "obrigatorio": 4,
+    "desejavel": 0,
+    "voce": "nao"
    },
    {
     "nome": "ETL/ELT",
@@ -1267,19 +1267,19 @@
     "voce": "tem"
    },
    {
-    "nome": "Retrieval",
-    "vagas": 3,
-    "pct": 2,
-    "obrigatorio": 3,
-    "desejavel": 0,
-    "voce": "nao"
-   },
-   {
     "nome": "Amazon Neptune",
     "vagas": 3,
     "pct": 2,
     "obrigatorio": 2,
     "desejavel": 1,
+    "voce": "nao"
+   },
+   {
+    "nome": "Retrieval",
+    "vagas": 3,
+    "pct": 2,
+    "obrigatorio": 3,
+    "desejavel": 0,
     "voce": "nao"
    },
    {
@@ -1291,20 +1291,20 @@
     "voce": "nao"
    },
    {
-    "nome": "Neo4j",
-    "vagas": 3,
-    "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 1,
-    "voce": "nao"
-   },
-   {
     "nome": "Data Pipelines",
     "vagas": 3,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 0,
     "voce": "tem"
+   },
+   {
+    "nome": "Neo4j",
+    "vagas": 3,
+    "pct": 2,
+    "obrigatorio": 2,
+    "desejavel": 1,
+    "voce": "nao"
    },
    {
     "nome": "Redshift",
@@ -1347,19 +1347,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Microsoft Purview",
-    "vagas": 3,
-    "pct": 2,
-    "obrigatorio": 0,
-    "desejavel": 3,
-    "voce": "nao"
-   },
-   {
     "nome": "Java",
     "vagas": 3,
     "pct": 2,
     "obrigatorio": 3,
     "desejavel": 0,
+    "voce": "nao"
+   },
+   {
+    "nome": "Microsoft Purview",
+    "vagas": 3,
+    "pct": 2,
+    "obrigatorio": 0,
+    "desejavel": 3,
     "voce": "nao"
    },
    {
@@ -1435,12 +1435,12 @@
     "voce": "nao"
    },
    {
-    "nome": "Entity Matching",
+    "nome": "graph databases",
     "vagas": 2,
     "pct": 2,
-    "obrigatorio": 2,
-    "desejavel": 0,
-    "voce": "tem"
+    "obrigatorio": 0,
+    "desejavel": 2,
+    "voce": "parcial"
    }
   ],
   "familias": [
@@ -1549,7 +1549,7 @@
      "RAG",
      "LangChain",
      "GenAI",
-     "Blob Storage"
+     "Azure Data Lake Storage"
     ],
     "voce": "parcial"
    },
@@ -1590,9 +1590,9 @@
     "vagas": 1,
     "pct": 1,
     "exemplos": [
-     "TensorFlow",
+     "Deep Learning",
      "PyTorch",
-     "Deep Learning"
+     "TensorFlow"
     ],
     "voce": "parcial"
    }
@@ -2034,19 +2034,19 @@
     "voce": "nao"
    },
    {
-    "nome": "Hive",
-    "vagas": 13,
-    "pct": 3,
-    "obrigatorio": 10,
-    "desejavel": 3,
-    "voce": "parcial"
-   },
-   {
     "nome": "Hadoop",
     "vagas": 13,
     "pct": 3,
     "obrigatorio": 8,
     "desejavel": 5,
+    "voce": "parcial"
+   },
+   {
+    "nome": "Hive",
+    "vagas": 13,
+    "pct": 3,
+    "obrigatorio": 10,
+    "desejavel": 3,
     "voce": "parcial"
    },
    {
@@ -2066,20 +2066,20 @@
     "voce": "parcial"
    },
    {
-    "nome": "Cloud Storage",
-    "vagas": 11,
-    "pct": 3,
-    "obrigatorio": 11,
-    "desejavel": 0,
-    "voce": "pendente"
-   },
-   {
     "nome": "Dataflow",
     "vagas": 11,
     "pct": 3,
     "obrigatorio": 10,
     "desejavel": 1,
     "voce": "parcial"
+   },
+   {
+    "nome": "Cloud Storage",
+    "vagas": 11,
+    "pct": 3,
+    "obrigatorio": 11,
+    "desejavel": 0,
+    "voce": "pendente"
    },
    {
     "nome": "Unity Catalog",
@@ -2090,20 +2090,20 @@
     "voce": "nao"
    },
    {
-    "nome": "CDC",
-    "vagas": 11,
-    "pct": 3,
-    "obrigatorio": 6,
-    "desejavel": 5,
-    "voce": "parcial"
-   },
-   {
     "nome": "Azure Data Factory",
     "vagas": 11,
     "pct": 3,
     "obrigatorio": 8,
     "desejavel": 3,
     "voce": "nao"
+   },
+   {
+    "nome": "CDC",
+    "vagas": 11,
+    "pct": 3,
+    "obrigatorio": 6,
+    "desejavel": 5,
+    "voce": "parcial"
    },
    {
     "nome": "Apache Iceberg",
@@ -2202,19 +2202,19 @@
     "voce": "parcial"
    },
    {
-    "nome": "Pub/Sub",
-    "vagas": 9,
-    "pct": 2,
-    "obrigatorio": 7,
-    "desejavel": 2,
-    "voce": "nao"
-   },
-   {
     "nome": "Dataform",
     "vagas": 9,
     "pct": 2,
     "obrigatorio": 6,
     "desejavel": 3,
+    "voce": "nao"
+   },
+   {
+    "nome": "Pub/Sub",
+    "vagas": 9,
+    "pct": 2,
+    "obrigatorio": 7,
+    "desejavel": 2,
     "voce": "nao"
    },
    {
@@ -2410,8 +2410,8 @@
      "Reltio",
      "Informatica",
      "Informatica PowerCenter",
-     "IBM MDM",
-     "Informatica MDM"
+     "Informatica MDM",
+     "IBM MDM"
     ],
     "voce": "parcial"
    }
