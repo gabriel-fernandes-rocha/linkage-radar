@@ -106,3 +106,85 @@ INFO mensagem 2 parte 1/2 enviada
 INFO mensagem 2 parte 2/2 enviada
 INFO envio concluído
 
+===== coleta 2026-12-26 23:44 =====
+INFO serpapi: 250 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 165
+INFO jobs/greenhouse: 1155
+INFO jobs/lever: 315
+INFO jobs/ashby: 67
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'record linkage remote LATAM': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 3
+INFO jobs/gupy: 143
+INFO jobs/himalayas: 90
+INFO jobs/jobicy: 150
+INFO jobs/workable: parou em 'data linkage analyst' (429 Client Error: Too Many Requests for url: https://jobs.wo); 180 vagas aproveitadas
+INFO jobs/workable: 180
+INFO jobs/weworkremotely: 647
+INFO jobs/social_linkedin/ddg: 1 aceitos de 4
+INFO jobs/social_linkedin/google: 10 aceitos de 10
+INFO jobs/social_posts: 11
+INFO linkedin_guest: 30 vagas, 25 descrições abertas, 30 consultas no total
+INFO jobs/linkedin_guest: 30
+INFO judge: tokens in=1571 out=415
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO vagas: {'brutos': 3058, 'pos_palavras_chave': 3, 'aprovados': 0}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 12
+INFO papers/openalex: 175
+INFO papers: {'brutos': 187, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO linkedin/ddg: 11 aceitos de 11
+INFO linkedin: 11 candidatos
+INFO judge: tokens in=1328 out=369
+INFO requisitos: tokens in=2092 out=150
+INFO linkedin: {'brutos': 11, 'pos_palavras_chave': 3, 'aprovados': 1}
+INFO open_jobs: fechou Remote Senior Engineer, Identity & Data Resolution
+INFO open_jobs: fechou Knowledge Graph Devloper / Associate Director, Service Management
+INFO open_jobs: fechou Ontology Architect and Knowledge Modeling Specialist - SME
+INFO open_jobs: 119 abertas (1 novas)
+INFO open_jobs: 1 vagas do LinkedIn completadas pela página pública, 0 encerradas
+INFO requisitos: tokens in=4064 out=161
+INFO mercado: 343 vagas no nicho, 400 no mercado amplo
+INFO network/ddg: 11 aceitos de 11
+INFO network: 11 perfis após a consulta
+INFO judge: tokens in=2262 out=1007
+INFO judge: tokens in=1518 out=421
+INFO network: 116 pessoas (2 novas), 79 empresas (0 novas)
+INFO carreira: tokens in=1427 out=1914
+INFO carreira: tokens in=10453 out=4886
+INFO brasil/inhire 'play9contentgroup' indisponível (404 Client Error: Not Found for url: https://api.inhire.app/)
+INFO brasil/inhire: 220
+INFO brasil/gupy: 264
+INFO brasil/google_jobs_br: 13
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin_posts/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin_posts/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 39 vagas, 39 descrições abertas, 78 consultas no total
+INFO brasil/linkedin_guest_br: 39
+INFO brasil/linkedin_local: 8
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 832
+INFO brasil/lever: 96
+INFO brasil/ashby: 97
+INFO brasil: 4627 brutas, 1 candidatas para o juiz
+INFO judge: tokens in=1304 out=141
+INFO open_jobs: fechou Especialista em Governança de Dados e Data Quality
+INFO open_jobs: 49 abertas (0 novas)
+INFO mercado: 126 vagas no nicho, 400 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO network: 53 pessoas (0 novas), 86 empresas (0 novas)
+INFO brasil: {'novas': 0, 'abertas': 49, 'arquivadas': 126, 'rede': {'pessoas_novas': 0, 'empresas_novas': 0}}
+INFO saúde: atencao (1 alertas)
+INFO OK → data/2026-12-27.json
+

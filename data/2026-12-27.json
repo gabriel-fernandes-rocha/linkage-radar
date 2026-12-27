@@ -1,0 +1,133 @@
+{
+  "data": "2026-12-27",
+  "gerado_em": "2026-12-26T23:32-03:00",
+  "llm": true,
+  "serpapi_orcamento": 8,
+  "vagas": [
+    {
+      "tipo": "vaga",
+      "titulo": "Head of Data and AI Governance - LinkedIn",
+      "url": "https://ca.linkedin.com/jobs/view/head-of-data-and-ai-governance-at-ontario-securities-commission-4504496977",
+      "texto": "Guide governance practices relating to master and reference data, entity resolution, and other capabilities required to support consistent data use across systems and jurisdictions. Collaborate with architecture and engineering teams to ensure enterprise data models support governance, data quality, interoperability, and data-sharing requirements.",
+      "data": "",
+      "fonte": "LinkedIn Jobs",
+      "score": 4,
+      "juiz": "anthropic",
+      "motivo": "Post discute entity resolution e master data governance como práticas centrais, alinhado com o perfil de MDM e governança de dados.",
+      "resumo": "Post do LinkedIn sobre governança de dados mestres e resolução de entidades para garantir consistência e qualidade de dados entre sistemas e jurisdições.",
+      "confianca": 0.85,
+      "requisitos": {
+        "obrigatorios": [],
+        "desejaveis": []
+      },
+      "senioridade": "gerencia",
+      "modalidade": "nao_informado",
+      "local_contratacao": {
+        "escopo": "nao_informado",
+        "paises": [],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "nao_informado",
+      "anos_experiencia_min": null,
+      "ingles": "nao_informado",
+      "foco_er": 0.3,
+      "encaixe": 0.13,
+      "compat_detalhe": {
+        "habilidades": 50,
+        "senioridade": 35,
+        "local": 60,
+        "ingles": 100,
+        "foco": 90,
+        "senioridade_txt": "nível gerencia",
+        "local_txt": "local de contratação não informado",
+        "faltam": [],
+        "parciais": [],
+        "estimado": false
+      }
+    }
+  ],
+  "eventos": [],
+  "papers": [],
+  "linkedin": [
+    {
+      "tipo": "linkedin",
+      "titulo": "Six records, how many customers? - LinkedIn",
+      "url": "https://www.linkedin.com/pulse/six-records-how-many-customers-venkatesh-muddu-fe8kc/",
+      "data": "",
+      "fonte": "LinkedIn",
+      "score": 3,
+      "juiz": "anthropic",
+      "motivo": "Post técnico que explica entity resolution como problema central de matching de registros para deduplicação e contagem de entidades únicas.",
+      "resumo": "Post educacional sobre entity resolution explicando como identificar e agrupar registros que representam a mesma entidade real, transformando contagem de registros em contagem de clientes.",
+      "confianca": 0.95
+    }
+  ],
+  "vagas_abertas_total": 119,
+  "vagas_arquivadas_total": 344,
+  "rede": {
+    "pessoas_novas": 2,
+    "empresas_novas": 0
+  },
+  "pilula_mercado": "FHIR",
+  "brasil": {
+    "novas": 0,
+    "abertas": 49,
+    "arquivadas": 126,
+    "rede": {
+      "pessoas_novas": 0,
+      "empresas_novas": 0
+    }
+  },
+  "aula": {
+    "dia": 87,
+    "semana": 13,
+    "tema": "Comparação exata e edit distance",
+    "tipo": "conceito",
+    "titulo": "Levenshtein e Damerau-Levenshtein",
+    "modulo": "Semana 13: Comparação exata e edit distance",
+    "versao": 2,
+    "objetivo": "Calcular manualmente a distância de Levenshtein e a de Damerau-Levenshtein entre duas strings e converter esses valores em similaridades normalizadas usáveis num comparador de campos.",
+    "conceito": "A distância de Levenshtein mede o número mínimo de operações de edição (inserção, deleção, substituição) necessárias para transformar uma string s1 em s2. Christen (2012, seç. 5.3, p. 101) formaliza isso via programação dinâmica: uma matriz d onde d[i,0]=i e d[0,j]=j, e cada célula interna é d[i-1,j-1] se os caracteres coincidem, ou o mínimo entre d[i-1,j]+1, d[i,j-1]+1 e d[i-1,j-1]+1 caso contrário. O valor final, no canto inferior direito, é a distância total. É simétrica e satisfaz abs(|s1|-|s2|) <= dist, o que permite filtrar pares com tamanhos muito diferentes sem calcular a matriz completa.\n\nA variante Damerau-Levenshtein (Christen, 2012, p. 101-102) adiciona a transposição de dois caracteres adjacentes como quarta operação básica, pensada para capturar erros de digitação comuns (ex: 'Sydeny' em vez de 'Sydney'). Como é um operador extra que só pode reduzir o custo, dist_damerau <= dist_levenshtein sempre, e por consequência sim_damerau >= sim_levenshtein. Ambas têm complexidade quadrática no tamanho das strings (O(|s1|x|s2|) tempo, O(min(|s1|,|s2|)) espaço na versão otimizada), o que motiva truncamento de strings longas ou pré-filtros de blocking antes de aplicar a comparação.",
+    "como_funciona": "1. Construa a matriz d com |s1|+1 linhas e |s2|+1 colunas.\n2. Preencha a primeira linha e coluna com os índices (0,1,2,...).\n3. Para cada célula (i,j): se s1[i]=s2[j], copie d[i-1,j-1]; senão, d[i,j] = min(d[i-1,j]+1, d[i,j-1]+1, d[i-1,j-1]+1).\n4. Para Damerau-Levenshtein, adicione uma quarta opção: se s1[i]=s2[j-1] e s1[i-1]=s2[j], então d[i,j] também pode ser d[i-2,j-2]+1 (transposição).\n5. dist(s1,s2) = d[|s1|,|s2|].\n6. Converta em similaridade: sim = 1 - dist/max(|s1|,|s2|) (Eq. 5.6, Christen 2012, p. 101).",
+    "exemplo": "Comparando 'MARTA' e 'MARTHA' (|s1|=5, |s2|=6). A matriz de Levenshtein (linhas MARTA, colunas MARTHA) resulta em dist=1 (uma inserção do 'H'). sim_levenshtein = 1 - 1/max(5,6) = 1 - 1/6 = 0.833.\n\nAgora 'SYDEN Y' vs 'SYDNEY' (letras adjacentes E e N trocadas): Levenshtein precisa de 2 substituições (E->N e N->E em posições adjacentes), dist_levenshtein=2, sim=1-2/6=0.667. Já Damerau-Levenshtein reconhece a transposição como 1 operação única: dist_damerau=1, sim_damerau=1-1/6=0.833. Isso confirma dist_damerau <= dist_levenshtein e sim_damerau >= sim_levenshtein, como previsto por Christen (2012, p. 102).",
+    "na_pratica": "No RapidFuzz, Levenshtein.distance e Levenshtein.normalized_similarity já implementam a Eq. 5.6; para transposições, usa-se a distância de Jaro-Winkler ou DamerauLevenshtein do módulo rapidfuzz.distance. Em pipelines de deduplicação com Splink, cl.LevenshteinAtThresholds('nome', [1,2]) aplica thresholds discretos de distância como níveis de comparação dentro do modelo Fellegi-Sunter.",
+    "armadilha": "Aplicar Levenshtein diretamente em strings longas (endereços completos) sem truncar ou sem usar o filtro de diferença de tamanho (abs(|s1|-|s2|) como lower bound) gera custo quadrático desnecessário; sempre combine com blocking e, se possível, pré-filtre por diferença de comprimento antes de rodar a matriz completa.",
+    "desafio": "Calcule a distância de Levenshtein e a de Damerau-Levenshtein entre 'CAULA' e 'CALUA' (apenas os caracteres 'U' e 'L' estão trocados de posição, adjacentes). Depois converta ambas em similaridade usando a Eq. 5.6 e diga qual das duas teria peso maior (w = log2(m/u)) num modelo Fellegi-Sunter, assumindo m e u fixos para o campo.",
+    "gabarito": "As strings têm o mesmo comprimento (5). Levenshtein: 'CAULA' -> 'CALUA' precisa de 2 substituições (posições 3 e 4: U->L e L->U), dist_levenshtein=2, sim=1-2/5=0.6. Damerau-Levenshtein reconhece a transposição adjacente como 1 operação, dist_damerau=1, sim_damerau=1-1/5=0.8. Como sim_damerau > sim_levenshtein para este par e, supondo que essa string representa um true match típico (erro de digitação por transposição), ela teria maior probabilidade m (mais frequente em matches verdadeiros) sem aumentar proporcionalmente u, logo o peso w=log2(m/u) tende a ser maior usando a similaridade Damerau-Levenshtein como evidência de comparação.",
+    "fontes": [
+      "Christen (2012), Data Matching, seç. 5.3, p. 101-102",
+      "Cohen, Ravikumar & Fienberg (2003), A comparison of string distance metrics for name-matching tasks, IIWeb"
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        101,
+        106
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 3058,
+      "pos_palavras_chave": 3,
+      "aprovados": 0
+    },
+    "eventos": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 187,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "linkedin": {
+      "brutos": 11,
+      "pos_palavras_chave": 3,
+      "aprovados": 1
+    }
+  },
+  "saude": "atencao"
+}

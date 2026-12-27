@@ -1,5 +1,50 @@
 [
  {
+  "data": "2026-12-27",
+  "habilidade": "FHIR",
+  "pct_vagas": 1,
+  "nivel_atual": "nao",
+  "o_que_e": "FHIR (Fast Healthcare Interoperability Resources) é um padrão internacional da HL7 para troca de dados clínicos e administrativos em saúde, usando recursos estruturados (Patient, Observation, Encounter etc.) representados em JSON ou XML, trocados via APIs REST. É hoje o padrão dominante para interoperabilidade em sistemas de saúde (EHRs, hospitais, planos de saúde, governos).",
+  "por_que_pedem": "Em vagas de entity resolution e MDM aplicadas à saúde, especialmente as que mencionam 'Patient Identity Management', FHIR aparece porque o recurso Patient é o ponto central de identidade do paciente, e sistemas de saúde modernos trocam dados via FHIR APIs. Conhecer a estrutura ajuda a mapear campos de identidade (nome, documento, endereço, data de nascimento) que alimentam o seu pipeline de matching, e mostra que você entende o ecossistema de dados de saúde além do seu pipeline interno.",
+  "ponte_com_o_que_voce_sabe": "Você já lida com normalização, blocking e matching de registros de pessoas em saúde pública, exatamente o problema que FHIR tenta padronizar na origem. Seu conhecimento de modelagem de entidades, chaves de identidade e qualidade de dados se traduz diretamente para entender o recurso Patient e seus identificadores (identifier, name, birthDate, address). A curva de aprendizado é mais sobre nomenclatura e formato de API do que sobre conceitos novos de matching.",
+  "minimo_para_ficar_apto": [
+   "Saber explicar o que é FHIR, por que existe e como se relaciona com HL7 v2 e CDA",
+   "Conhecer a estrutura básica de um recurso (Resource), especialmente Patient, Identifier, Observation e Encounter",
+   "Entender como funciona uma API REST FHIR (GET /Patient/{id}, search parameters, bundles)",
+   "Saber o que é um Identifier (system + value) e como isso se conecta com entity resolution/MPI (Master Patient Index)",
+   "Ter feito pelo menos um teste prático com um servidor FHIR público (ex: HAPI FHIR test server)"
+  ],
+  "plano_rapido": [
+   "1h: ler visão geral do FHIR no site oficial hl7.org/fhir (introdução e 'Patient Resource')",
+   "2h: fazer o tutorial interativo do HAPI FHIR (servidor público de testes) fazendo GET/POST de Patient via Postman ou curl",
+   "1h: estudar o conceito de Identifier e como ele se relaciona com Master Patient Index e matching probabilístico",
+   "1h: ler sobre FHIR Bulk Data Export e como isso se conecta com pipelines batch tipo Spark",
+   "1h: montar um documento/slide comparando campos FHIR Patient com os campos que você já usa no Splink, mostrando que sabe fazer a ponte"
+  ],
+  "mini_projeto": "Baixe um conjunto pequeno de recursos Patient em JSON (do servidor público HAPI FHIR ou sintéticos gerados com Synthea, ferramenta conhecida para dados de saúde sintéticos), escreva um script Python que extraia campos relevantes (name, birthDate, address, identifier) e alimente esse resultado no seu pipeline Splink existente para rodar um matching determinístico simples. Isso mostra, de forma concreta, que você sabe transformar dados FHIR em input para record linkage.",
+  "como_colocar_no_curriculo": "Familiaridade com o padrão FHIR (HL7) para interoperabilidade em saúde, incluindo modelagem de recursos Patient/Identifier e integração com pipelines de entity resolution.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "O que é FHIR e por que ele é importante na interoperabilidade de saúde?",
+    "resposta": "FHIR é um padrão HL7 para troca de dados de saúde via recursos estruturados e APIs REST. Ele resolve problemas de padrões antigos como HL7 v2, sendo mais fácil de implementar, usando JSON/XML e web standards, o que acelera integração entre sistemas de saúde diferentes."
+   },
+   {
+    "pergunta": "Como o recurso Patient do FHIR se relaciona com Master Patient Index e entity resolution?",
+    "resposta": "O recurso Patient contém identificadores (Identifier) e atributos demográficos (nome, data de nascimento, endereço) que são exatamente os campos usados em matching determinístico/probabilístico. Um MPI usa esses dados para decidir se dois registros Patient de sistemas diferentes representam a mesma pessoa, aplicando técnicas de record linkage como as que já uso no Splink."
+   },
+   {
+    "pergunta": "Você já trabalhou diretamente com FHIR em produção?",
+    "resposta": "Não, meu foco tem sido em pipelines de record linkage em saúde pública e outros domínios sem usar FHIR diretamente, mas tenho familiaridade com a estrutura do padrão e sei como mapear seus recursos para os pipelines de matching que já construo, incluindo testes práticos com servidores FHIR públicos."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial HL7 FHIR (hl7.org/fhir)",
+   "HAPI FHIR (servidor de referência open source e documentação)",
+   "Synthea (gerador de dados sintéticos de pacientes em FHIR)",
+   "Curso 'FHIR Fundamentals' disponível na plataforma HL7 FHIR Foundation"
+  ]
+ },
+ {
   "data": "2026-12-26",
   "habilidade": "Trino",
   "pct_vagas": 1,
