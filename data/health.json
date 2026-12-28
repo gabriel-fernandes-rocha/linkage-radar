@@ -1,33 +1,38 @@
 {
- "data": "2026-12-27",
- "status": "atencao",
+ "data": "2026-12-28",
+ "status": "ok",
  "checks": [
   {
-   "status": "atencao",
-   "nome": "LinkedIn logado",
-   "detalhe": "sem varredura com sucesso há 4 dias (computador desligado ou sem login: python scripts/linkedin_local.py --login)"
+   "status": "ok",
+   "nome": "Juiz usado",
+   "detalhe": "anthropic"
+  },
+  {
+   "status": "ok",
+   "nome": "Cota SerpAPI",
+   "detalhe": "234 buscas restantes para 4 dias (~58/dia; LinkedIn e pessoas têm prioridade)"
   }
  ],
  "fontes": {
   "jobs/adzuna": 0,
   "jobs/remoteok": 100,
   "jobs/remotive": 165,
-  "jobs/greenhouse": 1155,
+  "jobs/greenhouse": 1151,
   "jobs/lever": 315,
   "jobs/ashby": 67,
   "jobs/hn_who_is_hiring": 2,
-  "jobs/serpapi_google_jobs": 3,
-  "jobs/gupy": 143,
+  "jobs/serpapi_google_jobs": 0,
+  "jobs/gupy": 141,
   "jobs/himalayas": 90,
   "jobs/jobicy": 150,
   "jobs/workable": 180,
-  "jobs/weworkremotely": 647,
-  "jobs/social_posts": 11,
-  "jobs/linkedin_guest": 30,
-  "papers/arxiv": 12,
+  "jobs/weworkremotely": 614,
+  "jobs/social_posts": 4,
+  "jobs/linkedin_guest": 36,
+  "papers/arxiv": 11,
   "papers/openalex": 175,
-  "linkedin/posts": 11,
-  "network/perfis": 11
+  "linkedin/posts": 5,
+  "network/perfis": 4
  },
  "falhas": [
   "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)"

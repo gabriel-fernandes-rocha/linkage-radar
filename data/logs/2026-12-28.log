@@ -1,0 +1,84 @@
+===== coleta 2026-12-28 00:02 =====
+INFO serpapi: 242 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 165
+INFO jobs/greenhouse: 1151
+INFO jobs/lever: 315
+INFO jobs/ashby: 67
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'entity resolution engineer contractor': 0 vagas (Google hasn't returned any results for this query.)
+INFO google_jobs 'master data management engineer remote Brazil': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 0
+INFO jobs/gupy: 141
+INFO jobs/himalayas: 90
+INFO jobs/jobicy: 150
+INFO jobs/workable: parou em 'data linkage analyst' (429 Client Error: Too Many Requests for url: https://jobs.wo); 180 vagas aproveitadas
+INFO jobs/workable: 180
+INFO jobs/weworkremotely: 614
+INFO jobs/social_linkedin/ddg: 4 aceitos de 4
+INFO jobs/social_posts: 4
+INFO linkedin_guest: 36 vagas, 25 descrições abertas, 32 consultas no total
+INFO jobs/linkedin_guest: 36
+INFO judge: tokens in=1413 out=384
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO requisitos: tokens in=2295 out=314
+INFO vagas: {'brutos': 3015, 'pos_palavras_chave': 3, 'aprovados': 2}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 11
+INFO papers/openalex: 175
+INFO judge: tokens in=1366 out=185
+INFO papers: {'brutos': 186, 'pos_palavras_chave': 1, 'aprovados': 1}
+INFO linkedin/ddg: 5 aceitos de 5
+INFO linkedin: 5 candidatos
+INFO judge: tokens in=1161 out=169
+INFO requisitos: tokens in=2093 out=151
+INFO linkedin: {'brutos': 5, 'pos_palavras_chave': 1, 'aprovados': 0}
+INFO open_jobs: expirou (61d) Data Engineer at People Data Labs — United States - LinkedIn
+INFO open_jobs: 121 abertas (3 novas)
+INFO open_jobs: 3 vagas do LinkedIn completadas pela página pública, 0 encerradas
+INFO requisitos: tokens in=8201 out=556
+INFO mercado: 346 vagas no nicho, 400 no mercado amplo
+INFO network/ddg: 4 aceitos de 4
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 5/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 4 perfis após a consulta
+INFO judge: tokens in=1541 out=480
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 5/8)
+INFO network: 117 pessoas (1 novas), 79 empresas (0 novas)
+INFO carreira: tokens in=1415 out=2009
+INFO brasil/inhire 'play9contentgroup' indisponível (404 Client Error: Not Found for url: https://api.inhire.app/)
+INFO brasil/inhire: 220
+INFO brasil/gupy: 260
+INFO brasil/google_jobs_br: 7
+INFO brasil/linkedin/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 17 vagas, 17 descrições abertas, 67 consultas no total
+INFO brasil/linkedin_guest_br: 17
+INFO brasil/linkedin_local: 9
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 832
+INFO brasil/lever: 96
+INFO brasil/ashby: 97
+INFO brasil: 4553 brutas, 2 candidatas para o juiz
+INFO judge: tokens in=1786 out=346
+INFO requisitos: tokens in=4762 out=357
+INFO open_jobs: expirou (61d) Consultor(a) SAP SuccessFactors Data Migration (Infoporter) - Brasil
+INFO open_jobs: 50 abertas (2 novas)
+INFO mercado: 128 vagas no nicho, 400 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network: 53 pessoas (0 novas), 88 empresas (2 novas)
+INFO brasil: {'novas': 2, 'abertas': 50, 'arquivadas': 128, 'rede': {'pessoas_novas': 0, 'empresas_novas': 2}}
+INFO saúde: ok (0 alertas)
+INFO OK → data/2026-12-28.json
+

@@ -603,6 +603,11 @@
   "nivel": "nao",
   "nome": "CCBA"
  },
+ "cco": {
+  "motivo": "sem evidência de modelagem ontológica",
+  "nivel": "nao",
+  "nome": "CCO"
+ },
  "ccpa": {
   "motivo": "sem menção a compliance de privacidade EUA",
   "nivel": "nao",
@@ -1703,6 +1708,11 @@
   "nivel": "nao",
   "nome": "Flowable"
  },
+ "flyway": {
+  "motivo": "sem evidência de migrações de schema no currículo",
+  "nivel": "nao",
+  "nome": "Flyway"
+ },
  "freewheel": {
   "motivo": "sem evidência",
   "nivel": "nao",
@@ -2498,6 +2508,11 @@
   "nivel": "parcial",
   "nome": "Linux"
  },
+ "liquibase": {
+  "motivo": "sem evidência de uso no currículo",
+  "nivel": "nao",
+  "nome": "Liquibase"
+ },
  "litmos": {
   "motivo": "Nenhuma menção a plataformas de treinamento/LMS",
   "nivel": "nao",
@@ -2927,6 +2942,11 @@
   "motivo": "Tecnologia front-end não citada.",
   "nivel": "nao",
   "nome": "Next.js"
+ },
+ "niem": {
+  "motivo": "sem evidência de padrão NIEM",
+  "nivel": "nao",
+  "nome": "NIEM"
  },
  "nlp": {
   "motivo": "normalização textual e fuzzy matching próximos de NLP",
@@ -3878,6 +3898,11 @@
   "nivel": "nao",
   "nome": "Semarchy"
  },
+ "seo": {
+  "motivo": "sem evidência de SEO",
+  "nivel": "nao",
+  "nome": "SEO"
+ },
  "service cloud": {
   "motivo": "sem evidência de uso",
   "nivel": "nao",
@@ -4028,6 +4053,11 @@
   "nivel": "nao",
   "nome": "spaCy"
  },
+ "spanish": {
+  "motivo": "espanhol nível básico declarado",
+  "nivel": "parcial",
+  "nome": "Spanish"
+ },
  "spanner graph": {
   "motivo": "Sem evidência de Spanner ou grafos",
   "nivel": "nao",
@@ -4072,6 +4102,11 @@
   "motivo": "Framework Java não mencionado",
   "nivel": "nao",
   "nome": "Spring"
+ },
+ "spring batch": {
+  "motivo": "sem Java/Spring, só Python/Spark no currículo",
+  "nivel": "nao",
+  "nome": "Spring Batch"
  },
  "sql": {
   "motivo": "usa SQL em produção",
@@ -4317,6 +4352,11 @@
   "motivo": "sem evidência de uso",
   "nivel": "nao",
   "nome": "TypeScript"
+ },
+ "uco/case": {
+  "motivo": "sem evidência de ontologias UCO/CASE",
+  "nivel": "nao",
+  "nome": "UCO/CASE"
  },
  "uid2": {
   "motivo": "sem evidência",
