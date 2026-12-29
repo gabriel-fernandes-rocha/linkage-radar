@@ -93,6 +93,11 @@
   "nivel": "nao",
   "nome": "Agentic AI frameworks"
  },
+ "agentic systems": {
+  "motivo": "sem evidência de sistemas agentic no currículo",
+  "nivel": "nao",
+  "nome": "Agentic Systems"
+ },
  "agentic workflows": {
   "motivo": "sem evidência no currículo",
   "nivel": "nao",
@@ -232,6 +237,11 @@
   "motivo": "sem evidência de .NET no currículo",
   "nivel": "nao",
   "nome": "APIs .NET"
+ },
+ "apis rest": {
+  "motivo": "não citado, mas ETL/integração de dados implica familiaridade",
+  "nivel": "parcial",
+  "nome": "APIs REST"
  },
  "applied statistics": {
   "motivo": "estatística básica usada em matching probabilístico",
@@ -853,6 +863,11 @@
   "nivel": "nao",
   "nome": "CSS3"
  },
+ "csv": {
+  "motivo": "manipulação de dados heterogêneos em pipelines ETL implica uso",
+  "nivel": "tem",
+  "nome": "CSV"
+ },
  "ctv": {
   "motivo": "sem relação com connected TV",
   "nivel": "nao",
@@ -1148,6 +1163,11 @@
   "nivel": "parcial",
   "nome": "Data Structures"
  },
+ "data taxonomy": {
+  "motivo": "normalização/padronização de dados próxima de taxonomia",
+  "nivel": "parcial",
+  "nome": "Data Taxonomy"
+ },
  "data transformation": {
   "motivo": "ETL e normalização fazem parte do pipeline",
   "nivel": "tem",
@@ -1217,6 +1237,11 @@
   "motivo": "experiência com pipelines ETL similares, não GCP específico",
   "nivel": "parcial",
   "nome": "Dataflow"
+ },
+ "dataflux": {
+  "motivo": "sem evidência de uso de DataFlux",
+  "nivel": "nao",
+  "nome": "DataFlux"
  },
  "dataform": {
   "motivo": "sem evidência de uso dessa ferramenta",
@@ -2133,6 +2158,11 @@
   "nivel": "nao",
   "nome": "Hugging Face"
  },
+ "huggingface transformers": {
+  "motivo": "usa scikit-learn/Python, mas não NLP profunda",
+  "nivel": "parcial",
+  "nome": "HuggingFace Transformers"
+ },
  "hybrid retrieval": {
   "motivo": "Elasticsearch/matching próximo de retrieval",
   "nivel": "parcial",
@@ -2882,6 +2912,11 @@
   "motivo": "Certificação específica não possuída",
   "nivel": "nao",
   "nome": "MuleSoft Certified Developer"
+ },
+ "multilingual nlp": {
+  "motivo": "sem evidência de NLP multilíngue no currículo",
+  "nivel": "nao",
+  "nome": "Multilingual NLP"
  },
  "multimodal ai": {
   "motivo": "sem evidência de trabalho multimodal",
@@ -3888,6 +3923,11 @@
   "nivel": "nao",
   "nome": "Semantic Modeling"
  },
+ "semantic retrieval": {
+  "motivo": "usa Elasticsearch e matching, base próxima a busca semântica",
+  "nivel": "parcial",
+  "nome": "Semantic Retrieval"
+ },
  "semantic search": {
   "motivo": "usa Elasticsearch, próximo de busca semântica",
   "nivel": "parcial",
@@ -4057,6 +4097,11 @@
   "motivo": "espanhol nível básico declarado",
   "nivel": "parcial",
   "nome": "Spanish"
+ },
+ "spanner": {
+  "motivo": "sem experiência com Google Spanner",
+  "nivel": "nao",
+  "nome": "Spanner"
  },
  "spanner graph": {
   "motivo": "Sem evidência de Spanner ou grafos",

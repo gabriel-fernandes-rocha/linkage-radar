@@ -1,0 +1,85 @@
+===== coleta 2026-12-29 01:52 =====
+INFO serpapi: 234 restantes no mês; orçamento de hoje = 8 buscas
+INFO jobs/adzuna: sem chave, pulando
+INFO jobs/adzuna: 0
+INFO jobs/remoteok: 100
+INFO jobs/remotive: 150
+INFO jobs/greenhouse: 1134
+INFO jobs/lever: 315
+INFO jobs/ashby: 67
+INFO jobs/hn_who_is_hiring: 2
+INFO google_jobs 'master data management engineer remote Brazil': 0 vagas (Google hasn't returned any results for this query.)
+INFO jobs/google: 2 buscas SerpAPI
+INFO jobs/serpapi_google_jobs: 10
+INFO jobs/gupy: 141
+INFO jobs/himalayas: 89
+INFO jobs/jobicy: 150
+INFO jobs/workable: parou em 'data linkage analyst' (429 Client Error: Too Many Requests for url: https://jobs.wo); 180 vagas aproveitadas
+INFO jobs/workable: 180
+INFO jobs/weworkremotely: 519
+INFO jobs/social_linkedin/ddg: 6 aceitos de 6
+INFO jobs/social_posts: 6
+INFO linkedin_guest: 29 vagas, 25 descrições abertas, 34 consultas no total
+INFO jobs/linkedin_guest: 29
+INFO judge: tokens in=3057 out=1075
+INFO judge: usando anthropic (claude-haiku-4-5)
+INFO judge: tokens in=1410 out=431
+INFO requisitos: tokens in=5780 out=769
+INFO requisitos: tokens in=3254 out=596
+INFO vagas: {'brutos': 2892, 'pos_palavras_chave': 11, 'aprovados': 7}
+INFO events: hoje não é dia de buscar eventos (config web_search.events_weekdays)
+INFO eventos: {'brutos': 0, 'pos_palavras_chave': 0, 'aprovados': 0}
+INFO papers/arxiv: 10
+INFO papers/openalex: 175
+INFO judge: tokens in=1361 out=161
+INFO papers: {'brutos': 185, 'pos_palavras_chave': 1, 'aprovados': 1}
+INFO linkedin/ddg: 9 aceitos de 9
+INFO linkedin: 9 candidatos
+INFO judge: tokens in=1371 out=442
+INFO requisitos: tokens in=2261 out=310
+INFO linkedin: {'brutos': 9, 'pos_palavras_chave': 3, 'aprovados': 0}
+INFO open_jobs: fechou Senior Data Engineer ID107339 en AgileEngine — Puerto San José ...
+INFO open_jobs: expirou (61d) Senior ML Engineer — Impactful NLP & Entity Resolution
+INFO open_jobs: expirou (61d) Senior Solution Engineer, Master Data Management (MDM) - Reltio
+INFO open_jobs: expirou (61d) Senior Data Engineer at People Data Labs - LinkedIn Jobs
+INFO open_jobs: 126 abertas (9 novas)
+INFO open_jobs: 2 vagas do LinkedIn completadas pela página pública, 0 encerradas
+INFO requisitos: tokens in=5356 out=819
+INFO mercado: 355 vagas no nicho, 400 no mercado amplo
+INFO network/ddg: 6 aceitos de 6
+INFO network: 6 perfis após a consulta
+INFO judge: tokens in=1807 out=633
+INFO network: 117 pessoas (0 novas), 82 empresas (3 novas)
+INFO carreira: tokens in=1425 out=1805
+INFO brasil/inhire 'play9contentgroup' indisponível (404 Client Error: Not Found for url: https://api.inhire.app/)
+INFO brasil/inhire: 218
+INFO brasil/gupy: 259
+INFO google_jobs 'entity resolution': 0 vagas (Google hasn't returned any results for this query.)
+INFO brasil/google_jobs_br: 10
+INFO brasil/linkedin_posts/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO brasil/linkedin_posts/google: 0 aceitos de 0
+INFO brasil/linkedin_jobs_br: 0
+INFO linkedin_guest: 41 vagas, 40 descrições abertas, 93 consultas no total
+INFO brasil/linkedin_guest_br: 41
+INFO brasil/linkedin_local: 5
+INFO jobs/greenhouse 'thoughtworks' indisponível (404 Client Error: Not Found for url: https://boards-api.gree)
+INFO brasil/greenhouse: 831
+INFO brasil/lever: 100
+INFO brasil/ashby: 98
+INFO brasil: 4454 brutas, 3 candidatas para o juiz
+INFO judge: tokens in=2060 out=493
+INFO requisitos: tokens in=4772 out=355
+INFO open_jobs: expirou (61d) Engenheiro de dados
+INFO open_jobs: 51 abertas (2 novas)
+INFO mercado: 130 vagas no nicho, 400 no mercado amplo
+INFO serpapi: busca de prioridade alta pulada (orçamento do dia: 8/8)
+INFO network/ddg: 0 aceitos de 0
+INFO serpapi: busca de prioridade baixa pulada (orçamento do dia: 8/8)
+INFO network/google: 0 aceitos de 0
+INFO network: 0 perfis após a consulta
+INFO network: 53 pessoas (0 novas), 88 empresas (0 novas)
+INFO brasil: {'novas': 2, 'abertas': 51, 'arquivadas': 130, 'rede': {'pessoas_novas': 0, 'empresas_novas': 0}}
+INFO saúde: ok (0 alertas)
+INFO OK → data/2026-12-29.json
+
