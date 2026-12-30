@@ -3498,6 +3498,11 @@
   "nivel": "nao",
   "nome": "R"
  },
+ "r2rml": {
+  "motivo": "sem evidência de RDF/mapeamento relacional-RDF",
+  "nivel": "nao",
+  "nome": "R2RML"
+ },
  "rag": {
   "motivo": "sem evidência de retrieval-augmented generation",
   "nivel": "nao",
@@ -4167,6 +4172,11 @@
   "motivo": "não há evidência de modelagem Star Schema",
   "nivel": "nao",
   "nome": "Star Schema"
+ },
+ "stardog": {
+  "motivo": "sem evidência de uso de grafos/triplestore",
+  "nivel": "nao",
+  "nome": "Stardog"
  },
  "stata": {
   "motivo": "sem evidência no currículo",

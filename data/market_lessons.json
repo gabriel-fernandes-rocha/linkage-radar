@@ -1,5 +1,56 @@
 [
  {
+  "data": "2026-12-30",
+  "habilidade": "Iceberg",
+  "pct_vagas": 1,
+  "nivel_atual": "parcial",
+  "o_que_e": "Apache Iceberg é um formato de tabela aberto para data lakes, que adiciona transações ACID, versionamento de schema, time travel e evolução de partições sobre arquivos Parquet/ORC/Avro armazenados em S3/HDFS. Ele resolve problemas clássicos de data lakes como leituras inconsistentes durante escritas concorrentes e falta de controle de metadados. É usado por engines como Spark, Trino, Flink e Athena. Funciona como camada de metadados entre o engine de processamento e o armazenamento de objetos.",
+  "por_que_pedem": "Vagas de Staff Engineer em Data Platform para entity resolution lidam com bilhões de registros que precisam ser atualizados incrementalmente (merge/upsert) sem reprocessar tudo, e Iceberg é o padrão de mercado para isso em lakehouses modernos, substituindo Hive tables. Pedem porque essas plataformas de ER geralmente armazenam golden records, clusters de entidades e históricos de scoring que exigem upserts eficientes, controle de versão e auditoria (time travel), coisas que tabelas Hive tradicionais não fazem bem.",
+  "ponte_com_o_que_voce_sabe": "Você já usa Spark pesadamente em pipelines de matching com bilhões de registros, então a curva de aprendizado é baixa: Iceberg se integra nativamente ao Spark via catalog (Hadoop, Hive, REST, Glue) e as APIs de leitura/escrita são quase idênticas ao que você já faz com DataFrames. Sua experiência com QA e versionamento de resultados de matching mapeia diretamente para os casos de uso de time travel e schema evolution do Iceberg.",
+  "minimo_para_ficar_apto": [
+   "Entender o conceito de table format vs file format e por que Iceberg resolve problemas de Hive tables",
+   "Saber configurar um catálogo Iceberg (Hadoop ou Hive catalog) com Spark",
+   "Conseguir fazer create table, insert, upsert (MERGE INTO) e delete via Spark SQL",
+   "Entender partition evolution e por que isso evita reprocessamento de dados históricos",
+   "Saber usar time travel (SELECT AS OF) e entender snapshots/manifests na prática",
+   "Conhecer conceitos básicos de compaction e otimização de arquivos pequenos"
+  ],
+  "plano_rapido": [
+   "Ler a documentação oficial do Apache Iceberg, seção Spark, 2h",
+   "Rodar localmente um ambiente Spark + Iceberg com catálogo Hadoop usando Docker ou notebook, 2h",
+   "Praticar CREATE TABLE, INSERT, MERGE INTO e DELETE em uma tabela Iceberg simulando upsert de golden records, 3h",
+   "Testar time travel e schema evolution (adicionar/renomear coluna) em cima da mesma tabela, 2h",
+   "Ler sobre partition evolution e hidden partitioning, 1h",
+   "Assistir um vídeo técnico de visão geral (ex: palestras da Tabular/Databricks sobre Iceberg) para fechar lacunas conceituais, 1h"
+  ],
+  "mini_projeto": "Adapte um pipeline de entity resolution simulado: gere um dataset sintético de registros de pessoas, faça blocking e scoring com Splink/Spark como você já faz, mas grave os clusters resolvidos (golden records) em uma tabela Iceberg particionada por data de processamento. Depois simule uma atualização incremental (novos registros chegando) usando MERGE INTO para fazer upsert dos clusters, e demonstre time travel consultando o estado da tabela antes e depois da atualização. Documente no README como isso resolve o problema de reprocessamento completo em produção.",
+  "como_colocar_no_curriculo": "Experiência prática com Apache Iceberg via Spark para upsert incremental e versionamento (time travel) de resultados de entity resolution em ambiente de teste, aplicando conceitos de lakehouse a pipelines de record linkage.",
+  "perguntas_de_entrevista": [
+   {
+    "pergunta": "Qual a diferença entre Iceberg e tabelas Hive tradicionais?",
+    "resposta": "Hive tables usam listagem de diretórios e partições fixas no metastore, o que causa problemas de consistência em escritas concorrentes e exige reescrever partições inteiras em updates. Iceberg mantém metadados em arquivos de manifest com snapshots imutáveis, permitindo ACID, time travel, evolução de schema e de partições sem reescrever dados históricos."
+   },
+   {
+    "pergunta": "Como você faria um upsert de golden records de entity resolution numa tabela Iceberg?",
+    "resposta": "Usaria MERGE INTO via Spark SQL, comparando a tabela de destino (golden records) com o novo lote de clusters resolvidos pela chave do cluster_id, atualizando registros existentes e inserindo novos, aproveitando que Iceberg suporta merge-on-read ou copy-on-write conforme a necessidade de latência de leitura vs escrita."
+   },
+   {
+    "pergunta": "O que é partition evolution e por que é útil em pipelines de ER?",
+    "resposta": "É a capacidade de mudar o esquema de particionamento de uma tabela sem precisar reprocessar os dados antigos. Em ER, isso é útil quando o volume cresce e você quer mudar de particionar por mês para particionar por dia, por exemplo, sem migrar todo o histórico de matching já processado."
+   },
+   {
+    "pergunta": "Como o time travel do Iceberg ajuda em auditoria de QA de matching?",
+    "resposta": "Cada escrita gera um snapshot imutável, então é possível consultar o estado exato da tabela de clusters em um timestamp ou snapshot_id anterior, permitindo comparar decisões de matching antes e depois de uma mudança no modelo de scoring, o que é essencial para auditoria e rollback em produção."
+   }
+  ],
+  "fontes_para_estudar": [
+   "Documentação oficial do Apache Iceberg (iceberg.apache.org), seção Spark",
+   "Documentação da Apache Spark sobre DataSourceV2 e catálogos Iceberg",
+   "Curso gratuito da Databricks Academy sobre Lakehouse e formatos de tabela abertos",
+   "Repositório oficial do Apache Iceberg no GitHub, pasta de exemplos (docs/spark-quickstart)"
+  ]
+ },
+ {
   "data": "2026-12-29",
   "habilidade": "Vector Search",
   "pct_vagas": 1,

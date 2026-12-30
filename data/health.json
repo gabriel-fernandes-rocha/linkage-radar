@@ -1,5 +1,5 @@
 {
- "data": "2026-12-29",
+ "data": "2026-12-30",
  "status": "ok",
  "checks": [
   {
@@ -10,7 +10,7 @@
   {
    "status": "ok",
    "nome": "Cota SerpAPI",
-   "detalhe": "226 buscas restantes para 3 dias (~75/dia; LinkedIn e pessoas têm prioridade)"
+   "detalhe": "218 buscas restantes para 2 dias (~109/dia; LinkedIn e pessoas têm prioridade)"
   }
  ],
  "fontes": {
@@ -19,20 +19,20 @@
   "jobs/remotive": 150,
   "jobs/greenhouse": 1134,
   "jobs/lever": 315,
-  "jobs/ashby": 67,
+  "jobs/ashby": 66,
   "jobs/hn_who_is_hiring": 2,
   "jobs/serpapi_google_jobs": 10,
-  "jobs/gupy": 141,
-  "jobs/himalayas": 89,
+  "jobs/gupy": 140,
+  "jobs/himalayas": 90,
   "jobs/jobicy": 150,
-  "jobs/workable": 180,
-  "jobs/weworkremotely": 519,
-  "jobs/social_posts": 6,
-  "jobs/linkedin_guest": 29,
-  "papers/arxiv": 10,
+  "jobs/workable": 100,
+  "jobs/weworkremotely": 496,
+  "jobs/social_posts": 5,
+  "jobs/linkedin_guest": 36,
+  "papers/arxiv": 7,
   "papers/openalex": 175,
-  "linkedin/posts": 9,
-  "network/perfis": 6
+  "linkedin/posts": 11,
+  "network/perfis": 11
  },
  "falhas": [
   "Greenhouse: empresa 'thoughtworks' não responde mais (remova de config.yaml)"

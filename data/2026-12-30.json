@@ -1,0 +1,149 @@
+{
+  "data": "2026-12-30",
+  "gerado_em": "2026-12-30T00:30-03:00",
+  "llm": true,
+  "serpapi_orcamento": 8,
+  "vagas": [
+    {
+      "tipo": "vaga",
+      "titulo": "Ontology and Knowledge-Graph Engineer - LinkedIn",
+      "url": "https://sg.linkedin.com/jobs/view/ontology-and-knowledge-graph-engineer-at-sigmawave-ai-4503649527",
+      "texto": "Entity Resolution: Hands-on entity resolution or master-data work across several messy sources. Graph Stores & Pipelines: Experience with a graph store (for example GraphDB, Neptune, Neo4j, Stardog) and with Python data pipelines.",
+      "data": "",
+      "fonte": "LinkedIn Jobs",
+      "score": 3,
+      "juiz": "anthropic",
+      "motivo": "Entity resolution é responsabilidade hands-on explícita e central, associada a master data work em múltiplas fontes messy, alinhado com o perfil do leitor.",
+      "resumo": "Vaga de Ontology and Knowledge-Graph Engineer com entity resolution hands-on em fontes messy e master data como responsabilidade primária, plus graph stores e Python pipelines.",
+      "confianca": 0.92,
+      "requisitos": {
+        "obrigatorios": [
+          "Entity Resolution",
+          "Master Data Management",
+          "Python",
+          "Graph Databases"
+        ],
+        "desejaveis": []
+      },
+      "senioridade": "nao_informado",
+      "modalidade": "nao_informado",
+      "local_contratacao": {
+        "escopo": "nao_informado",
+        "paises": [],
+        "cidades": []
+      },
+      "patrocina_visto": null,
+      "contratacao": "nao_informado",
+      "anos_experiencia_min": null,
+      "ingles": "nao_informado",
+      "foco_er": 0.8,
+      "encaixe": 0.37,
+      "compat_detalhe": {
+        "habilidades": 62,
+        "senioridade": 85,
+        "local": 60,
+        "ingles": 100,
+        "foco": 97,
+        "senioridade_txt": "nível nao informado",
+        "local_txt": "local de contratação não informado",
+        "faltam": [
+          "Master Data Management"
+        ],
+        "parciais": [
+          "Graph Databases"
+        ],
+        "estimado": false
+      }
+    }
+  ],
+  "eventos": [],
+  "papers": [
+    {
+      "tipo": "paper",
+      "titulo": "How to Evaluate Entity Resolution Systems: An Entity‐Centric Framework With Application to Inventor Name Disambiguation",
+      "url": "https://doi.org/10.1111/insr.70086",
+      "autores": "Olivier Binette et al.",
+      "data": "2026-12-28",
+      "fonte": "OpenAlex",
+      "score": 4,
+      "juiz": "anthropic",
+      "motivo": "Paper central sobre avaliação de sistemas de entity resolution com framework completo para métricas de precisão, recall e análise de erros em clustering de registros.",
+      "resumo": "Propõe framework de avaliação para sistemas de entity resolution usando random cluster sampling e metodologia entity-centric de labeling, com aplicação em disambiguação de nomes de inventores. Aborda estimativa de pairwise e cluster precision/recall e root cause analysis de erros.",
+      "confianca": 0.95
+    }
+  ],
+  "linkedin": [],
+  "vagas_abertas_total": 124,
+  "vagas_arquivadas_total": 357,
+  "rede": {
+    "pessoas_novas": 1,
+    "empresas_novas": 0
+  },
+  "pilula_mercado": "Iceberg",
+  "brasil": {
+    "novas": 5,
+    "abertas": 55,
+    "arquivadas": 135,
+    "rede": {
+      "pessoas_novas": 0,
+      "empresas_novas": 0
+    }
+  },
+  "aula": {
+    "dia": 90,
+    "semana": 13,
+    "tema": "Comparação exata e edit distance",
+    "tipo": "laboratorio",
+    "titulo": "Laboratório: Implementar Levenshtein com programação dinâmica e comparar com RapidFuzz",
+    "modulo": "Semana 13: Comparação exata e edit distance",
+    "versao": 2,
+    "objetivo": "Implementar a distância de Levenshtein do zero usando programação dinâmica (seguindo exatamente a recorrência de Christen, 2012, Seção 5.3, p.101), validar a implementação contra RapidFuzz, e medir o ganho de desempenho de usar uma biblioteca em C otimizada.",
+    "contexto": "Gabriel está revisando um pipeline de deduplicação de clientes que hoje usa fuzzywuzzy em Python puro, e suspeita que a função de distância seja o gargalo de CPU no cluster Spark. Antes de propor a migração para RapidFuzz, ele precisa entender exatamente o que a função faz por dentro (a matriz de programação dinâmica) e provar, com números, que o resultado é idêntico e que o ganho de velocidade é real, não apenas suposição.",
+    "passos": [
+      "Implemente a função levenshtein_dp(s1, s2) retornando a matriz completa d[i,j] seguindo a recorrência da Eq. 5.5 (Christen, 2012, p.101): d[0,j]=j, d[i,0]=i, e nas demais células custo 0 se os caracteres forem iguais, senão 1 + min(deleção, inserção, substituição).",
+      "Teste a função à mão com o par ('gail','gayle') e confira se a distância final bate com a que você calcularia na matriz (anote d[4,5] manualmente antes de rodar o código).",
+      "Converta a distância em similaridade usando a Eq. 5.6 (sim = 1 - dist/max(|s1|,|s2|)) e compare com Levenshtein.normalized_similarity do RapidFuzz para o mesmo par.",
+      "Gere uma lista de 2000 pares de nomes sintéticos (use Faker ou um CSV com variações de digitação) e rode sua função DP versus rapidfuzz.distance.Levenshtein.distance, cronometrando ambas com time.perf_counter.",
+      "Verifique se as distâncias calculadas pelas duas implementações são idênticas para todos os pares (assert ou comparação elemento a elemento).",
+      "Calcule o speedup (tempo_python_puro / tempo_rapidfuzz) e registre a razão aproximada de crescimento do tempo da sua função com o tamanho médio das strings (deve ser compatível com O(|s1|x|s2|), quadrático, não exponencial)."
+    ],
+    "codigo": "import time\nimport pandas as pd\nfrom rapidfuzz.distance import Levenshtein\n\ndef levenshtein_dp(s1, s2):\n    n, m = len(s1), len(s2)\n    d = [[0]*(m+1) for _ in range(n+1)]\n    for i in range(n+1):\n        d[i][0] = i\n    for j in range(m+1):\n        d[0][j] = j\n    for i in range(1, n+1):\n        for j in range(1, m+1):\n            if s1[i-1] == s2[j-1]:\n                d[i][j] = d[i-1][j-1]\n            else:\n                d[i][j] = 1 + min(d[i-1][j], d[i][j-1], d[i-1][j-1])\n    return d[n][m]\n\npares = [('gail','gayle'), ('shackleford','shackelford'), ('jones','johnson'),\n         ('michelle','michael'), ('nichleson','nichulson')]\n\nfor s1, s2 in pares:\n    d_meu = levenshtein_dp(s1, s2)\n    d_rf = Levenshtein.distance(s1, s2)\n    sim = 1.0 - d_meu / max(len(s1), len(s2))\n    print(s1, s2, d_meu, d_rf, round(sim, 4))\n\nt0 = time.perf_counter()\nfor s1, s2 in pares * 400:\n    levenshtein_dp(s1, s2)\nt1 = time.perf_counter()\nfor s1, s2 in pares * 400:\n    Levenshtein.distance(s1, s2)\nt2 = time.perf_counter()\nprint('python puro:', round(t1-t0, 4), 's | rapidfuzz:', round(t2-t1, 4), 's')",
+    "como_avaliar": "A distância calculada por levenshtein_dp deve ser exatamente igual à do RapidFuzz para 100% dos pares testados (zero divergências). Para o par ('gail','gayle') espere distância 2 (substituir 'i' por 'y' e inserir 'e', ou caminho equivalente de custo 2) e similaridade 1 - 2/5 = 0.6. O speedup do RapidFuzz sobre sua implementação em Python puro deve ser de pelo menos uma ordem de grandeza (ele é implementado em C++), e o tempo da sua função deve crescer de forma compatível com o produto dos tamanhos das strings, não com uma taxa exponencial.",
+    "desafio": "Modifique sua função para calcular Damerau-Levenshtein, adicionando a operação de transposição de caracteres adjacentes conforme descrito por Christen (2012, p.101-102): se s1[i]==s2[j-1] e s1[i-1]==s2[j], o custo pode ser d[i-2][j-2]+1. Compare o resultado para o par ('sydney','sydeny') com o Levenshtein padrão e confirme numericamente que distDamerau <= distLevenshtein, como afirma o livro.",
+    "gabarito": "Para 'sydney' vs 'sydeny', o Levenshtein padrão enxerga a troca de posição das letras 'n' e 'e' como duas operações (uma substituição mais um ajuste, ou duas substituições dependendo do caminho ótimo), resultando em distância 2. Já o Damerau-Levenshtein reconhece a transposição adjacente como uma única operação de custo 1, então distDamerau=1 < distLevenshtein=2. Isso confirma a desigualdade distdamerau_levenshtein(s1,s2) <= distlevenshtein(s1,s2) apresentada por Christen (2012, p.101), e explica por que nomes de cidades como Sydney, um exemplo citado pelo próprio autor como erro comum de digitação, se beneficiam da variante Damerau em pipelines de matching de endereços.",
+    "fontes": [
+      "Christen, P. (2012). Data Matching. Springer. Seção 5.3, p.101-102.",
+      "Cohen, W. W., Ravikumar, P. & Fienberg, S. E. (2003). A comparison of string distance metrics for name-matching tasks. IIWeb (IJCAI Workshop)."
+    ],
+    "gerada": true,
+    "livro": [
+      [
+        101,
+        106
+      ]
+    ]
+  },
+  "estatisticas": {
+    "vagas": {
+      "brutos": 2794,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "eventos": {
+      "brutos": 0,
+      "pos_palavras_chave": 0,
+      "aprovados": 0
+    },
+    "papers": {
+      "brutos": 182,
+      "pos_palavras_chave": 1,
+      "aprovados": 1
+    },
+    "linkedin": {
+      "brutos": 11,
+      "pos_palavras_chave": 2,
+      "aprovados": 0
+    }
+  },
+  "saude": "ok"
+}
